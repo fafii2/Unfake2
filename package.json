@@ -1,6 +1,6 @@
 {
   "name": "unfake",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "private": true,
   "scripts": {
     "test": "node --test tests/extension.test.cjs",

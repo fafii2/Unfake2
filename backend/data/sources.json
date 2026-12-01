@@ -1,0 +1,145 @@
+{
+  "official_lgu": [
+    "gov.ph",
+    "doh.gov.ph",
+    "dswd.gov.ph",
+    "deped.gov.ph",
+    "comelec.gov.ph",
+    "dilg.gov.ph",
+    "bsp.gov.ph",
+    "dpwh.gov.ph",
+    "bacoor.gov.ph",
+    "quezoncity.gov.ph",
+    "cebu.gov.ph",
+    "davaocity.gov.ph",
+    "iloilocity.gov.ph",
+    "manila.gov.ph",
+    "makati.gov.ph",
+    "pasigcity.gov.ph"
+  ],
+  "fact_checker": [
+    "verafiles.org",
+    "tsek.ph",
+    "factcheck.afp.com"
+  ],
+  "state_media": [
+    "pna.gov.ph",
+    "pia.gov.ph",
+    "pco.gov.ph"
+  ],
+  "national_news": [
+    "rappler.com",
+    "gmanetwork.com",
+    "inquirer.net",
+    "cebudailynews.inquirer.net",
+    "philstar.com",
+    "bworldonline.com",
+    "abs-cbn.com",
+    "mb.com.ph",
+    "manilatimes.net"
+  ],
+  "other": [
+    "sunstar.com.ph",
+    "panaynews.net",
+    "mindanews.com",
+    "visayandailystar.com",
+    "palawan-news.com",
+    "bicolmail.net",
+    "baguiomidlandcourier.com.ph"
+  ],
+  "publisher_groups": {
+    "inquirer.net": "inquirer_group",
+    "cebudailynews.inquirer.net": "inquirer_group",
+    "philstar.com": "philstar_group",
+    "bworldonline.com": "philstar_group",
+    "gmanetwork.com": "gma_group",
+    "abs-cbn.com": "abs_cbn_group",
+    "rappler.com": "rappler_group",
+    "mb.com.ph": "mb_group",
+    "manilatimes.net": "manilatimes_group",
+    "pna.gov.ph": "state_media_group",
+    "pia.gov.ph": "state_media_group",
+    "pco.gov.ph": "state_media_group",
+    "verafiles.org": "vera_files",
+    "tsek.ph": "tsek_coalition",
+    "factcheck.afp.com": "afp_factcheck"
+  },
+  "publisher_group_citations": {
+    "inquirer_group": {
+      "owner": "Inquirer Group of Companies / Inquirer Interactive Inc. (Inquirer.net acquired CDN trademark and domain cebudailynews.inquirer.net)",
+      "domains": ["inquirer.net", "cebudailynews.inquirer.net"],
+      "citation_url": "https://newsinfo.inquirer.net/1064458/inquirer-net-pivots-cebus-only-independent-newspaper-to-fully-digital",
+      "citation_date": "2026-11-30"
+    },
+    "philstar_group": {
+      "owner": "Hastings Holdings Inc. (MediaQuest Holdings / PLDT Beneficial Trust Fund holds majority stakes in Philstar Daily/Global and BusinessWorld Publishing Corp.)",
+      "domains": ["philstar.com", "bworldonline.com"],
+      "citation_url": "https://philippines.mom-gmr.org/en/owners/companies/detail/company/company/show/hastings-holdings-inc/",
+      "citation_date": "2026-11-30"
+    },
+    "gma_group": {
+      "owner": "GMA Network, Inc. (Gozon, Jimenez, Duavit families / GMDI / GMA Holdings)",
+      "domains": ["gmanetwork.com"],
+      "citation_url": "https://philippines.mom-gmr.org/en/media/detail/outlet/gmanetworkcom/",
+      "citation_date": "2026-11-30"
+    },
+    "abs_cbn_group": {
+      "owner": "ABS-CBN Corporation (subsidiary of Lopez Holdings Corporation)",
+      "domains": ["abs-cbn.com"],
+      "citation_url": "https://data-corporate.abs-cbn.com/corp/medialibrary/dotcom/corporate%20governance/company%20policies/accs_cfs1218%20abscbn%20corporation%20and%20subs_filed.pdf?ext=.pdf",
+      "citation_date": "2026-11-30"
+    },
+    "rappler_group": {
+      "owner": "Rappler Holdings Corporation / Rappler, Inc.",
+      "domains": ["rappler.com"],
+      "citation_url": "https://philippines.mom-gmr.org/en/owners/companies/detail/company/company/show/rappler-holdings-corporation-4/",
+      "citation_date": "2026-11-30"
+    },
+    "mb_group": {
+      "owner": "Manila Bulletin Publishing Corporation (U.S. Automotive Co., Inc. / Yap family)",
+      "domains": ["mb.com.ph"],
+      "citation_url": "https://philippines.mom-gmr.org/en/media/detail/outlet/mbcomph/",
+      "citation_date": "2026-11-30"
+    },
+    "manilatimes_group": {
+      "owner": "The Manila Times Publishing Corp. (Ang family)",
+      "domains": ["manilatimes.net"],
+      "citation_url": "https://philippines.mom-gmr.org/en/media/detail/outlet/the-manila-times-online-1/",
+      "citation_date": "2026-11-30"
+    },
+    "state_media_group": {
+      "owner": "Presidential Communications Office (PCO; supervises News and Information Bureau / PNA and attached agency PIA)",
+      "domains": ["pna.gov.ph", "pia.gov.ph", "pco.gov.ph"],
+      "citation_url": "https://philippines.mom-gmr.org/en/owners/companies/detail/company/company/show/presidential-communications-operations-office-pcoo/",
+      "citation_date": "2026-11-30"
+    },
+    "vera_files": {
+      "owner": "VERA Files Inc. (non-profit investigative journalism and IFCN-certified fact-checking organization)",
+      "domains": ["verafiles.org"],
+      "citation_url": "https://verafiles.org/",
+      "citation_date": "2026-11-30"
+    },
+    "tsek_coalition": {
+      "owner": "Tsek.ph collaborative fact-checking coalition led by University of the Philippines and partner newsrooms",
+      "domains": ["tsek.ph"],
+      "citation_url": "https://www.tsek.ph/about/",
+      "citation_date": "2026-11-30"
+    },
+    "afp_factcheck": {
+      "owner": "Agence France-Presse (AFP Fact Check)",
+      "domains": ["factcheck.afp.com"],
+      "citation_url": "https://credibilitycoalition.org/credcatalog/project/afp-factuel/",
+      "citation_date": "2026-11-30"
+    }
+  },
+  "tsek_coalition": {
+    "hub_domain": "tsek.ph",
+    "partner_domains": [
+      "verafiles.org",
+      "rappler.com",
+      "abs-cbn.com",
+      "philstar.com",
+      "pressone.ph"
+    ]
+  }
+}

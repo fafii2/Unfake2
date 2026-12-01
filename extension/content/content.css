@@ -168,6 +168,85 @@
   border: 1px solid #bbf7d0;
 }
 
+.unfake-verdict-reported {
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+}
+
+.unfake-checked-as {
+  margin: 0 0 12px;
+  padding: 8px 12px;
+  border-left: 3px solid #94a3b8;
+  background: #f8fafc;
+  font-size: 13px;
+  color: #334155;
+}
+
+.unfake-headline-box {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+}
+
+.unfake-headline-altered,
+.unfake-headline-fact_check {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.unfake-headline-old {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.unfake-headline-link {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #0f172a;
+  text-decoration: underline;
+}
+
+.unfake-headline-meta {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #475569;
+}
+
+.unfake-headline-note {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #475569;
+}
+
+.unfake-diff-table {
+  width: 100%;
+  margin-top: 10px;
+  border-collapse: collapse;
+  font-size: 12.5px;
+}
+
+.unfake-diff-table th,
+.unfake-diff-table td {
+  padding: 5px 8px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.unfake-diff-claim {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.unfake-diff-published {
+  color: #15803d;
+  font-weight: 600;
+}
+
 .unfake-verdict-contradicted {
   background: #fee2e2;
   color: #b91c1c;
@@ -570,3 +649,36 @@
 }
 .unfake-system-notices { background: #f8fafc; border-left: 3px solid #94a3b8; padding: 8px 12px; margin: 12px 0; font: 12px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #475569; }
 .unfake-system-notices p { margin: 4px 0; }
+
+/* ── Phase G Explainability & Assumption Overrides ───────────────── */
+
+.unfake-slot-checklist { margin: 12px 0; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 12px; background: #f8fafc; }
+.unfake-section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.7px; color: #1e3a8a; margin: 0 0 8px 0; }
+.unfake-slot-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; font-size: 12px; border-top: 1px solid #eef2f7; }
+.unfake-slot-row:first-of-type { border-top: none; }
+.unfake-slot-name { font-weight: 600; color: #0f172a; min-width: 64px; text-transform: capitalize; }
+.unfake-slot-val { flex: 1; color: #334155; word-break: break-word; }
+.unfake-slot-badge { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px; text-transform: uppercase; white-space: nowrap; }
+.unfake-slot-match { background: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; }
+.unfake-slot-mismatch { background: #fee2e2; color: #b91c1c; border: 1px solid #fecaca; }
+.unfake-slot-contained, .unfake-slot-partial { background: #fef3c7; color: #b45309; border: 1px solid #fde68a; }
+.unfake-slot-unknown { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+.unfake-user-badge { font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 6px; background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; margin-left: 6px; }
+
+.unfake-assumptions-box { margin: 10px 0; padding: 9px 12px; border-radius: 8px; background: #eff6ff; border: 1px solid #bfdbfe; font-size: 12px; color: #1e3a8a; }
+.unfake-assumptions-box ul { margin: 4px 0 0 16px; padding: 0; }
+.unfake-assumptions-box li { margin: 3px 0; }
+
+.unfake-insufficient-box { margin: 10px 0; padding: 10px 12px; border-radius: 8px; background: #f8fafc; border: 1px solid #cbd5e1; font-size: 12px; color: #334155; }
+.unfake-insufficient-box p { margin: 4px 0; }
+
+.unfake-details { margin: 12px 0; padding: 8px 12px; border-radius: 8px; border: 1px solid #e2e8f0; background: #ffffff; font-size: 12px; color: #334155; }
+.unfake-details summary { cursor: pointer; font-weight: 600; color: #1e3a8a; font-size: 12px; }
+.unfake-details-body { margin-top: 8px; display: flex; flex-direction: column; gap: 8px; }
+.unfake-details ul { margin: 4px 0 0 16px; padding: 0; }
+
+.unfake-override-section { margin: 12px 0; }
+.unfake-override-form { margin-top: 10px; padding: 12px; border-radius: 10px; border: 1px solid #cbd5e1; background: #f8fafc; display: flex; flex-direction: column; gap: 8px; }
+.unfake-override-form label { font-size: 11px; font-weight: 600; color: #1e3a8a; display: flex; flex-direction: column; gap: 3px; }
+.unfake-override-input { padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; font-size: 12px; color: #0f172a; background: #ffffff; }
+.unfake-override-error { font-size: 11px; color: #b91c1c; margin: 0; }

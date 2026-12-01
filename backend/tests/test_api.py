@@ -220,3 +220,124 @@ class TestHealthCheck:
         data = response.json()
         assert data["status"] == "running"
         assert data["service"] == "unfake-api"
+
+
+class TestPhaseGExplainabilityAndOverrides:
+    """Tests for additive explainability fields and assumption overrides."""
+
+    def test_response_includes_phase_g_fields(self, client):
+        response = client.post("/api/v1/verify", json={
+            "claim": "Libreng bigas sa Bacoor Cavite 11/12/2026",
+            "input_type": "text",
+        })
+        assert response.status_code == 200
+        data = response.json()
+        assert set(data["slot_outcomes"].keys()) == {"what", "where", "when", "subject"}
+        for slot in data["slot_outcomes"].values():
+            assert slot["status"] in {"match", "mismatch", "contained", "unknown", "partial"}
+        assert isinstance(data["searched_queries"], list)
+        assert isinstance(data["missing_slots"], list)
+        assert data["discarded_summary"]["count"] >= 0
+        assert isinstance(data["discarded_summary"]["reasons"], list)
+        assert any(a["field"] == "when" and a["ambiguous"] is True for a in data["assumptions"])
+
+    def test_overrides_validation_skips_gemini_understanding_and_marks_user_specified(self, client, monkeypatch):
+        from config import settings
+        from services import claim_understanding, evaluator
+
+        bad = client.post("/api/v1/verify", json={
+            "claim": "Libreng bigas sa Bacoor Cavite Nov 14",
+            "input_type": "text",
+            "date_override": "11/12/2026",
+        })
+        assert bad.status_code == 422
+
+        too_long = client.post("/api/v1/verify", json={
+            "claim": "Libreng bigas sa Bacoor Cavite Nov 14",
+            "input_type": "text",
+            "place_override": "x" * 201,
+        })
+        assert too_long.status_code == 422
+
+        monkeypatch.setattr(settings, "GEMINI_API_KEY", "fake-gemini")
+
+        async def fail_understand(*args, **kwargs):
+            raise AssertionError("Gemini understanding must be skipped when user overrides are supplied")
+
+        monkeypatch.setattr(claim_understanding, "_gemini_understand", fail_understand)
+
+        async def fake_eval(*args, **kwargs):
+            return {
+                "verdict": "insufficient_evidence",
+                "explanation": "Evaluated with overrides.",
+                "confidence": None,
+                "confidence_kind": "unavailable",
+                "evidence": [],
+                "evaluation_method": "gemini",
+                "warnings": [],
+                "discarded": [],
+                "slot_comparisons": {},
+                "evidence_spans": {},
+            }
+
+        monkeypatch.setattr("api.router.evaluate_claim", fake_eval)
+
+        ok = client.post("/api/v1/verify", json={
+            "claim": "Marcos patay na",
+            "input_type": "text",
+            "subject_override": "Ferdinand Marcos Jr. <script>alert(1)</script>",
+            "place_override": "Quezon City",
+            "date_override": "2026-11-29",
+        })
+        assert ok.status_code == 200
+        body = ok.json()
+        assert body["slot_outcomes"]["where"]["user_specified"] is True
+        assert body["slot_outcomes"]["when"]["user_specified"] is True
+        assert body["slot_outcomes"]["subject"]["user_specified"] is True
+        assert any(
+            a["field"] == "where" and a["user_specified"] is True and "gazetteer" in a["note"].lower()
+            for a in body["assumptions"]
+        )
+        assert any(
+            a["field"] == "when" and a["user_specified"] is True and a["resolved"] == "2026-11-29"
+            for a in body["assumptions"]
+        )
+
+        # Unresolved free-text place override is marked free text
+        free_res = client.post("/api/v1/verify", json={
+            "claim": "Marcos patay na",
+            "input_type": "text",
+            "place_override": "Sitio Maligaya Hall",
+        })
+        assert free_res.status_code == 200
+        free_body = free_res.json()
+        assert any(
+            a["field"] == "where" and a["user_specified"] is True and "free text" in a["note"].lower()
+            for a in free_body["assumptions"]
+        )
+
+        # Health endpoint exposes live_pubdate_coverage and open-domain verify returns closest_matches + non-not_applicable subject
+        health = client.get("/api/v1/health").json()
+        assert "live_pubdate_coverage" in health
+
+        monkeypatch.setattr(settings, "GEMINI_API_KEY", "")
+        monkeypatch.setattr("api.router.retrieve_evidence", lambda *a, **kw: _async_val({"evidence": [], "discarded": [], "warnings": []}))
+        res_od = client.post("/api/v1/verify", json={
+            "claim": "Midwife slain, nurse injured in gun attacks in Central Mindanao",
+            "input_type": "text",
+        })
+        assert res_od.status_code == 200
+        od_body = res_od.json()
+        assert "closest_matches" in od_body
+        assert od_body["slot_outcomes"]["subject"]["status"] != "not_applicable"
+
+
+async def _async_val(val):
+    return val
+
+
+def test_verify_does_not_surface_archive_search_notices(client):
+    """The wording-vs-semantic archive note is developer detail, not part of the user's result."""
+    data = client.post('/api/v1/verify', json={'claim': 'The BSP stores gold in Manila.', 'input_type': 'text'}).json()
+    text = ' '.join(data.get('warnings', []))
+    assert 'wording matches' not in text and 'semantic matching' not in text.lower()

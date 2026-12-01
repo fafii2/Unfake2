@@ -1,0 +1,62 @@
+{
+  "version": "2026-11-30",
+  "staleness_days_by_claim_type": {
+    "person_status": 7,
+    "present_event": 7,
+    "event": 60,
+    "policy": 365,
+    "statistic": 180,
+    "quote": 365,
+    "ongoing_state": 30
+  },
+  "scheduled_announcement_max_lead_days": 7,
+  "debunk_exemption_max_days": 1825,
+  "archive_person_status_ttl_days": 7,
+  "archive_cache_person_status": false,
+  "open_domain_min_content_overlap": 0.5,
+  "gemini_max_calls": 3,
+  "gemini_max_calls_with_headline_judge": 4,
+  "headline_match": {
+    "exact_threshold": 0.92,
+    "near_threshold": 0.75,
+    "old_news_days": 30,
+    "use_llm_judge": true,
+    "min_exact_tokens": 5
+  },
+  "max_per_publisher_group": 2,
+  "high_stakes": {
+    "categories": [
+      "death",
+      "arrest",
+      "resignation",
+      "impeachment",
+      "hospitalization",
+      "election_results",
+      "disaster",
+      "martial_law",
+      "public_health_emergency"
+    ],
+    "event_prefixes": [
+      "status:death",
+      "status:arrest",
+      "status:resignation",
+      "status:hospitalization",
+      "disaster:",
+      "election:"
+    ],
+    "keywords": [
+      "patay", "namatay", "pumanaw", "yumao", "sumakabilang-buhay", "sumakabilang buhay",
+      "dead", "died", "dies", "deceased", "passed away", "killed", "assassinated",
+      "arestado", "arrested", "detained", "jailed", "imprisoned", "nakulong",
+      "nagbitiw", "nag-resign", "resigned", "stepped down", "ousted", "impeached",
+      "nasa ospital", "na-ospital", "hospitalized", "critically ill", "comatose",
+      "martial law", "state of emergency", "election results", "proclaimed winner",
+      "earthquake", "lindol", "typhoon", "tsunami", "eruption", "outbreak", "lockdown"
+    ]
+  },
+  "time_budget": {
+    "min_extract_seconds": 12.0,
+    "min_eval_seconds": 3.0,
+    "max_extract_calls_per_claim": 1
+  }
+}

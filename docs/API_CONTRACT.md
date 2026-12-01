@@ -2,7 +2,7 @@
 
 ## Version: v1
 
-Implementation version: 0.4.1. See [IMPLEMENTATION.md](IMPLEMENTATION.md) for provider setup
+Implementation version: 0.5.0. See [IMPLEMENTATION.md](IMPLEMENTATION.md) for provider setup
 and privacy. With empty keys, the backend uses reviewed exact archive matches; related
 sources alone never establish a verdict. No example citations or placeholder responses remain.
 
@@ -54,6 +54,8 @@ Submit a factual claim for evidence-based verification.
 |---|---|---|---|
 | `claim` | `string` | Yes | The factual statement to verify. Whitespace is trimmed. |
 | `input_type` | `string` | Yes | How the claim was captured. One of: `text`, `image_ocr`. |
+| `claim_interpretation_override` | `string` | No | Up to 300 characters: the user's corrected "Checked as" statement. Used instead of the model's rewrite. |
+| `page_context` | `object` | No | Page the text was selected on. Honored only for trusted news sites (an untrusted `url` is dropped, not rejected): `url`, `title`, `site_name`, `published_time`, `selection_in_article`. |
 
 #### Successful Response (200)
 
@@ -106,7 +108,30 @@ artifact is configured; OCR recognition confidence is a separate client-side val
 | `contradicted` | Available evidence contradicts the claim. |
 | `mixed` | Evidence is conflicting or disputed. |
 | `insufficient_evidence` | Not enough evidence found. |
+| `reported` | The text matches a report published by one trusted outlet (headline match). It shows the statement was published, not that every detail is true. Set only by code. Configurable: `HEADLINE_MATCH_VERDICT=supported` shows it as `supported`. |
 | `null` | Verdict not applicable (e.g., triage rejected). |
+
+#### Interpretation (`interpreted_claim`, `claim_kind`, `interpretation_source`)
+
+The clear restatement the claim was checked as, its kind (`event`, `ongoing_state`, `scheduled_announcement`,
+`person_status`, `statistic`, `quote`, `policy`) and where it came from (`gemini`, `deterministic`, `original`, `user`).
+
+#### Headline match (`headline_match`)
+
+When the text matches a headline published by a trusted outlet, `evaluation_method` is
+`headline_match_page`, `headline_match_index` or `headline_match_search` and the response carries:
+
+| Field | Meaning |
+|---|---|
+| `kind` | `exact`, `near`, `paraphrase` (verdict `reported`/`supported`); `old` (real but older than 30 days); `altered` (a published headline differs in one detail; verdict `contradicted`); `fact_check` (a fact-checker rated it false/misleading; verdict `contradicted`). |
+| `matched_title`, `matched_url`, `publisher`, `published_date`, `source_tier` | The published report. |
+| `differences[]` | For `altered`: `{field, claim_value, published_value}` with `field` one of `number`, `person`, `outcome`, `negation`, `date`, `place`. |
+| `also_reported_by[]` | Other independent outlets with a matching headline (2+ independent outlets give verdict `supported`). |
+| `via` | `page` (selection inside the article being read), `index` (local RSS headline index), `search` (one targeted live search). |
+
+A non-matching request falls through to the normal pipeline, unchanged. `GET /health` also returns
+`build` (`version`, `started_at`) and `headline_index` (`total`, `newest_published`, `by_publisher`,
+`last_refresh_at`, `failed_feeds`).
 
 #### Evidence Relevance Values
 

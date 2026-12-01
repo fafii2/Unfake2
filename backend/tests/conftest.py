@@ -17,6 +17,8 @@ def isolated_settings(tmp_path, monkeypatch):
     monkeypatch.setattr(settings, 'GEMINI_API_KEY', None)
     monkeypatch.setattr(settings, 'EMBEDDING_PROVIDER', 'none')
     monkeypatch.setattr(settings, 'CALIBRATION_PATH', tmp_path / 'calibration.json')
+    # The headline index starts empty and tests never download feeds.
+    monkeypatch.setattr(settings, 'FEEDS_ENABLED', False)
 
 
 @pytest.fixture

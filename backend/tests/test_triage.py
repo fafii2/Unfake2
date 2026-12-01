@@ -134,6 +134,11 @@ class TestTriageTooShort:
             "Marcos out!",
             "Ayoko na talaga.",
             "Yes indeed.",
+            "He died.",
+            "Patay na siya",
+            "Patay Na Siya",
+            "Arestado na",
+            "Resigned today.",
         ],
     )
     def test_too_short_rejected(self, claim):
@@ -141,3 +146,74 @@ class TestTriageTooShort:
         assert result["is_verifiable"] is False
         assert result["category"] == TriageCategory.TOO_SHORT.value
         assert "too short" in result["reason"].lower()
+
+
+class TestTriageStatusClaims:
+    """Short and full status claims with a named person and status predicate."""
+
+    @pytest.mark.parametrize(
+        "claim",
+        [
+            "Marcos patay na",
+            "marcos patay na",
+            "Duterte arestado",
+            "Pres. Marcos died",
+            "Pumanaw si Enrile",
+            "Alice Guo arrested",
+            "Mayor Dela Vega resigned",
+            "Bong Go nasa ospital",
+            "Juan Santos namatay",
+            "Senator Villanueva yumao",
+            "Sec. Recto nagbitiw",
+            "Isko Moreno dead",
+        ],
+    )
+    def test_named_person_status_claims_pass(self, claim):
+        result = triage_claim(claim)
+        assert result["is_verifiable"] is True
+        assert result["category"] in [
+            TriageCategory.FACTUAL_ASSERTION.value,
+            TriageCategory.UNCERTAIN_BORDERLINE.value,
+        ]
+
+    @pytest.mark.parametrize(
+        "claim",
+        [
+            "Marcos patay na?",
+            "Pumanaw ba si Enrile?",
+            "Is it true that Marcos died?",
+            "Is it true that Marcos resigned",
+        ],
+    )
+    def test_status_questions_remain_rejected(self, claim):
+        result = triage_claim(claim)
+        assert result["is_verifiable"] is False
+        assert result["category"] == TriageCategory.QUESTION.value
+
+    @pytest.mark.parametrize(
+        "claim",
+        [
+            "Patay malisya",
+            "Patay malisya siya",
+            "Marcos patay malisya",
+            "Patay malisya si Marcos sa isyu",
+            "Patay na patay",
+            "Patay na patay ako sa kanya",
+            "Patay na patay si Maria sa artista",
+            "Patay tayo diyan",
+            "Patay tayo diyan sa exam bukas",
+            "Patay-gutom siya",
+            "Siya ay patay-gutom",
+            "Patay-gutom lang yan sila",
+            "Patay-sindi ang ilaw",
+            "Patay-sindi ang ilaw sa kwarto",
+        ],
+    )
+    def test_tagalog_patay_idioms_are_excluded_and_rejected(self, claim):
+        result = triage_claim(claim)
+        assert result["is_verifiable"] is False
+        assert result["category"] in [
+            TriageCategory.TOO_SHORT.value,
+            TriageCategory.CASUAL_COMMENTARY.value,
+            TriageCategory.OPINION.value,
+        ]

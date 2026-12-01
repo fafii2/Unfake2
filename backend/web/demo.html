@@ -16,6 +16,12 @@
     button{font:inherit;cursor:pointer;background:#173e68;color:white;border:0;border-radius:8px;padding:10px 18px}button:disabled{cursor:wait;opacity:.65}
     .secondary{background:#e5edf6;color:#173e68;margin-left:8px}.result{border-left:4px solid #173e68;padding:16px;background:#f2f6fb;margin-top:20px}
     .result p{white-space:pre-wrap}.warning{font-size:14px;color:#6f4a12}.api-status{font-size:14px;color:#52627a}
+    .slot-list{list-style:none;padding:0;margin:8px 0}.slot-list li{margin:4px 0;font-size:15px}
+    .slot-badge{display:inline-block;padding:2px 8px;border-radius:12px;font-size:12px;font-weight:700;margin-left:8px;background:#e2e8f0;color:#1e293b}
+    .user-badge{display:inline-block;padding:1px 6px;border-radius:6px;font-size:11px;font-weight:700;margin-left:6px;background:#dbeafe;color:#1e40af}
+    .details-box{margin:12px 0;padding:8px 12px;background:white;border:1px solid #cbd5e1;border-radius:8px;font-size:14px}
+    .override-form{margin-top:12px;padding:12px;background:white;border:1px solid #cbd5e1;border-radius:8px;display:flex;flex-direction:column;gap:8px}
+    .override-form input{font:inherit;font-size:15px;padding:6px 10px;border:1px solid #94a3b8;border-radius:6px}
   </style>
 </head>
 <body><main>
@@ -68,46 +74,174 @@
     parent.appendChild(node);
     return node;
   }
-  document.getElementById('verify-form').addEventListener('submit', async event => {
-    event.preventDefault();
-    const claim = claimInput.value.trim();
-    if (!claim || checkButton.disabled) return;
+
+  function firstSentence(text) {
+    const clean = String(text || '').trim();
+    const m = clean.match(/^[^.!?]+[.!?]/);
+    return m ? m[0].trim() : clean;
+  }
+
+  function renderDemoResult(data, submittedClaim) {
+    resultBox.replaceChildren();
+    const labels = {supported:'Supported',contradicted:'Contradicted',mixed:'Mixed evidence',insufficient_evidence:'Insufficient evidence',unavailable:'Unavailable'};
+    addText('h3', data.status === 'triage_rejected' ? 'Not a factual claim' : (labels[data.verdict] || 'Assessment'));
+    addText('p', data.status === 'triage_rejected' ? data.explanation : firstSentence(data.explanation));
+    for (const warning of (data.warnings || [])) addText('p', warning).className = 'warning';
+
+    if (data.slot_outcomes && typeof data.slot_outcomes === 'object') {
+      addText('h4', 'Claim checks');
+      const slotUl = document.createElement('ul');
+      slotUl.className = 'slot-list';
+      for (const key of ['what', 'where', 'when', 'subject']) {
+        const s = data.slot_outcomes[key];
+        if (!s) continue;
+        const li = document.createElement('li');
+        li.textContent = `${key}: ${s.claim_value || '—'}`;
+        if (s.user_specified) addText('span', 'user-specified', li).className = 'user-badge';
+        addText('span', s.status || 'unknown', li).className = 'slot-badge';
+        slotUl.appendChild(li);
+      }
+      resultBox.appendChild(slotUl);
+    }
+
+    if (Array.isArray(data.assumptions) && data.assumptions.length) {
+      addText('h4', 'Assumptions');
+      const aUl = document.createElement('ul');
+      for (const a of data.assumptions) {
+        const li = document.createElement('li');
+        li.textContent = `${a.field || 'slot'}: ${a.resolved || a.raw || 'unknown'}${a.note ? ' — ' + a.note : ''}`;
+        if (a.user_specified) addText('span', 'user-specified', li).className = 'user-badge';
+        aUl.appendChild(li);
+      }
+      resultBox.appendChild(aUl);
+    }
+
+    if (data.verdict === 'insufficient_evidence') {
+      addText('p', 'Absence of reports is not proof that the claim is false.');
+      if (Array.isArray(data.closest_matches) && data.closest_matches.length > 0) {
+        const cm0 = data.closest_matches[0];
+        if (data.closest_matches.length === 1 && Array.isArray(cm0.why_not_qualifying) && cm0.why_not_qualifying.includes('single_independent_source')) {
+          addText('p', `Found 1 matching report: ${cm0.publisher || 'Unknown publisher'}, ${cm0.published_date || 'undated'}. A second independent source is needed for 'supported'.`);
+        }
+        addText('p', 'Closest matching reports:');
+        const cmUl = document.createElement('ul');
+        for (const cm of data.closest_matches.slice(0, 3)) {
+          const anchors = Array.isArray(cm.matched_anchors) && cm.matched_anchors.length ? cm.matched_anchors.join(', ') : 'none';
+          const why = Array.isArray(cm.why_not_qualifying) && cm.why_not_qualifying.length ? cm.why_not_qualifying.join(', ') : 'unverified';
+          addText('li', `${cm.publisher || 'Unknown'} (${cm.published_date || 'undated'}, ${cm.source_tier || 'other'}) — matched: ${anchors}; held back by: ${why}`, cmUl);
+        }
+        resultBox.appendChild(cmUl);
+      }
+      if (data.missing_slots?.length) addText('p', `Missing or unconfirmed anchors: ${data.missing_slots.join(', ')}`);
+      if (data.searched_queries?.length) addText('p', `Searched: ${data.searched_queries.join(' | ')}`);
+    }
+
+    if (data.status !== 'triage_rejected') {
+      const toggleBtn = addText('button', 'Edit assumptions & re-verify');
+      toggleBtn.type = 'button';
+      toggleBtn.className = 'secondary';
+      toggleBtn.style.marginLeft = '0';
+
+      const form = document.createElement('form');
+      form.className = 'override-form';
+      form.hidden = true;
+      const subIn = document.createElement('input');
+      subIn.type = 'text'; subIn.maxLength = 200; subIn.placeholder = 'Subject override (who)';
+      subIn.value = data.slot_outcomes?.subject?.claim_value || '';
+      const plcIn = document.createElement('input');
+      plcIn.type = 'text'; plcIn.maxLength = 200; plcIn.placeholder = 'Place override (where)';
+      plcIn.value = data.slot_outcomes?.where?.claim_value || '';
+      const dtIn = document.createElement('input');
+      dtIn.type = 'text'; dtIn.maxLength = 32; dtIn.placeholder = 'Date override (YYYY-MM-DD)';
+      const rawWhen = data.slot_outcomes?.when?.claim_value || '';
+      dtIn.value = /^\d{4}-\d{2}-\d{2}$/.test(rawWhen) ? rawWhen : '';
+      const errP = addText('p', '', form);
+      errP.className = 'warning'; errP.hidden = true;
+      const reBtn = addText('button', 'Re-verify with overrides', form);
+      reBtn.type = 'submit';
+      form.prepend(subIn, plcIn, dtIn);
+      resultBox.appendChild(form);
+      toggleBtn.addEventListener('click', () => { form.hidden = !form.hidden; });
+      form.addEventListener('submit', async ev => {
+        ev.preventDefault();
+        const dtVal = dtIn.value.trim();
+        if (dtVal && !/^\d{4}-\d{2}-\d{2}$/.test(dtVal)) {
+          errP.textContent = 'Date override must use YYYY-MM-DD format.';
+          errP.hidden = false;
+          return;
+        }
+        errP.hidden = true;
+        await submitVerification(submittedClaim, {
+          subject_override: subIn.value.trim() || null,
+          place_override: plcIn.value.trim() || null,
+          date_override: dtVal || null,
+        });
+      });
+    }
+
+    const details = document.createElement('details');
+    details.className = 'details-box';
+    addText('summary', 'Verification details (queries, filtered count, spans)', details);
+    if (data.explanation && data.explanation !== firstSentence(data.explanation)) {
+      addText('p', `Full note: ${data.explanation}`, details);
+    }
+    if (data.searched_queries?.length) addText('p', `Searched queries: ${data.searched_queries.join(' | ')}`, details);
+    if (data.discarded_summary) {
+      const r = data.discarded_summary.reasons?.length ? ` (${data.discarded_summary.reasons.join('; ')})` : '';
+      addText('p', `Filtered out: ${Number(data.discarded_summary.count || 0)}${r}`, details);
+    }
+    if (data.evidence_spans?.length) {
+      const spUl = document.createElement('ul');
+      for (const sp of data.evidence_spans) {
+        addText('li', `[${sp.evidence_id}] place=${sp.place}, date=${sp.event_date}, event=${sp.event_type}, subject=${sp.subject}`, spUl);
+      }
+      details.appendChild(spUl);
+    }
+    resultBox.appendChild(details);
+
+    if (data.evidence?.length) {
+      addText('h4', 'Sources');
+      const list = document.createElement('ol');
+      resultBox.appendChild(list);
+      for (const source of data.evidence) {
+        const item = document.createElement('li');
+        list.appendChild(item);
+        try {
+          const url = new URL(source.source_url);
+          if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password) throw new Error();
+          const link = addText('a', `${source.id}: ${source.title}`, item);
+          link.href = url.href; link.target = '_blank'; link.rel = 'noopener noreferrer';
+        } catch { addText('span', source.title || 'Source link unavailable', item); }
+        addText('small', ` ${source.publisher || ''}${source.published_date ? ' | '+source.published_date : ''}`, item);
+      }
+    }
+  }
+
+  async function submitVerification(claim, overrides = {}) {
     checkButton.disabled = true;
     resultBox.hidden = false;
     resultBox.replaceChildren();
     addText('p', 'Retrieving evidence and checking the claim...');
     try {
+      const payload = {claim, input_type: 'text', ...overrides};
       const response = await fetch('/api/v1/verify', {
         method: 'POST', headers: {'Content-Type': 'application/json'},
-        body: JSON.stringify({claim, input_type: 'text'}), signal: AbortSignal.timeout(28000)
+        body: JSON.stringify(payload), signal: AbortSignal.timeout(28000)
       });
       const data = await response.json();
       if (!response.ok) throw new Error(data.message || 'Verification failed. Please try again.');
-      resultBox.replaceChildren();
-      const labels = {supported:'Supported',contradicted:'Contradicted',mixed:'Mixed evidence',insufficient_evidence:'Insufficient evidence'};
-      addText('h3', data.status === 'triage_rejected' ? 'Not a factual claim' : (labels[data.verdict] || 'Assessment'));
-      addText('p', data.explanation);
-      for (const warning of (data.warnings || [])) addText('p', warning).className = 'warning';
-      if (data.evidence?.length) {
-        addText('h4', 'Sources');
-        const list = document.createElement('ol');
-        resultBox.appendChild(list);
-        for (const source of data.evidence) {
-          const item = document.createElement('li');
-          list.appendChild(item);
-          try {
-            const url = new URL(source.source_url);
-            if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password) throw new Error();
-            const link = addText('a', `${source.id}: ${source.title}`, item);
-            link.href = url.href; link.target = '_blank'; link.rel = 'noopener noreferrer';
-          } catch { addText('span', source.title || 'Source link unavailable', item); }
-          addText('small', ` ${source.publisher || ''}${source.published_date ? ' | '+source.published_date : ''}`, item);
-        }
-      }
+      renderDemoResult(data, claim);
     } catch (error) {
       resultBox.replaceChildren();
       addText('p', error.name === 'TimeoutError' ? 'Verification timed out. Please try again.' : error.message);
     } finally {checkButton.disabled = false;}
+  }
+
+  document.getElementById('verify-form').addEventListener('submit', async event => {
+    event.preventDefault();
+    const claim = claimInput.value.trim();
+    if (!claim || checkButton.disabled) return;
+    await submitVerification(claim);
   });
 </script>
 </body>

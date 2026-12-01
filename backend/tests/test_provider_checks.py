@@ -38,7 +38,8 @@ def test_evaluation_failure_preserves_evidence_and_explains_configuration(monkey
     monkeypatch.setattr(evaluator, 'model_assessment', AsyncMock(side_effect=error))
     evidence = [{'id': 'S1', 'snippet': 'Evidence remains visible.'}]
     result = asyncio.run(evaluator.evaluate_claim('claim', evidence))
-    assert result['verdict'] == 'insufficient_evidence'
+    assert result['verdict'] == 'unavailable'
+    assert result['explanation'] == "Couldn't complete verification. Try again."
     assert result['evidence'] == evidence
     assert phrase in result['warnings'][0]
     assert 'private-key' not in str(result)

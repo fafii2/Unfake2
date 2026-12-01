@@ -8,7 +8,7 @@
  * 4. Coordinate verification requests with the FastAPI backend.
  */
 
-importScripts('../shared/rules.js', '../shared/claims.js');
+importScripts('../shared/rules.js', '../shared/claims.js', '../shared/trusted-domains.js');
 
 const API_BASE = "http://127.0.0.1:8001";
 const VERIFY_ENDPOINT = `${API_BASE}/api/v1/verifications`;
@@ -41,7 +41,9 @@ chrome.contextMenus.onClicked.addListener(async (info, tab) => {
     const selectedText = info.selectionText;
     if (!selectedText || !selectedText.trim()) return;
 
-    await handleVerifyClaim({claim: selectedText.trim(), inputType: 'text'}, {tab}).catch(err => {
+    // Page context (headline, address, publication time) is read only on trusted news sites.
+    const pageContext = await collectPageContext(tab);
+    await handleVerifyClaim({claim: selectedText.trim(), inputType: 'text', pageContext}, {tab}).catch(err => {
       console.warn('[UnFake] Cannot verify on this page:', err.message);
     });
   } else if (info.menuItemId === "unfake-crop") {
@@ -51,6 +53,34 @@ chrome.contextMenus.onClicked.addListener(async (info, tab) => {
     });
   }
 });
+
+// ── Page context (trusted news sites only) ──────────────────────────
+
+function isTrustedUrl(url) {
+  try {
+    const parsed = new URL(url);
+    if (!['http:', 'https:'].includes(parsed.protocol) || parsed.username) return false;
+    const host = parsed.hostname.toLowerCase();
+    return (globalThis.UnFakeTrusted || []).some(domain => host === domain || host.endsWith('.' + domain));
+  } catch {
+    return false;
+  }
+}
+
+async function collectPageContext(tab) {
+  if (!tab || tab.id == null || !isTrustedUrl(tab.url)) return undefined;
+  try {
+    await chrome.scripting.executeScript({target: {tabId: tab.id}, files: ['content/page-context.js']});
+    const [injection] = await chrome.scripting.executeScript({
+      target: {tabId: tab.id},
+      func: () => (globalThis.UnFakePageContext ? globalThis.UnFakePageContext.collect() : null),
+    });
+    const context = injection && injection.result;
+    return context && typeof context.url === 'string' && isTrustedUrl(context.url) ? context : undefined;
+  } catch {
+    return undefined; // restricted page or no access: verify without page context
+  }
+}
 
 // ── Message Listener ───────────────────────────────────────────────
 
@@ -217,7 +247,7 @@ async function ensureOffscreenDocument() {
 // ── Claim Verification Handler ──────────────────────────────────────
 
 async function handleVerifyClaim(message, sender) {
-  const { claim, inputType } = message;
+  const { claim, inputType, overrides, pageContext } = message;
   // Resolve the initiating tab before waiting on any network request.
   let targetTabId = sender?.tab?.id ?? message.tabId;
   if (targetTabId == null) {
@@ -233,7 +263,7 @@ async function handleVerifyClaim(message, sender) {
   pendingRequests.set(targetTabId, requestId);
   try {
     await sendToContentScript(targetTabId, {action: 'show_loading', claim, requestId});
-    const result = await callVerifyAPI(claim, inputType || 'text');
+    const result = await callVerifyAPI(claim, inputType || 'text', overrides, pageContext);
     if (pendingRequests.get(targetTabId) !== requestId) return {success: false, error: 'A newer verification replaced this request.'};
     await sendToContentScript(targetTabId, {action: 'show_result', result, requestId});
     return {success: !result.error, result, error: result.error ? result.explanation : undefined};
@@ -244,7 +274,13 @@ async function handleVerifyClaim(message, sender) {
 
 // ── Backend API Communication ───────────────────────────────────────
 
-async function callVerifyAPI(claim, inputType) {
+function cleanOverrideField(value, maxLen) {
+  if (typeof value !== 'string') return undefined;
+  const cleaned = value.replace(/[\x00-\x1f\x7f]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, maxLen);
+  return cleaned || undefined;
+}
+
+async function callVerifyAPI(claim, inputType, overrides, pageContext) {
   const started = performance.now();
   const normalized = UnFakeClaims.normalize(claim);
   if (!normalized || typeof claim !== 'string' || claim.length > 5000) {
@@ -257,15 +293,41 @@ async function callVerifyAPI(claim, inputType) {
       original_claim: claim.trim(), processing_time_ms: Math.round(performance.now() - started),
       evaluation_method: 'client_triage', warnings: []};
   }
+  const bodyPayload = {
+    claim: claim,
+    input_type: inputType || "text",
+  };
+  // Only for trusted news sites and never together with user overrides (those request a deep re-check).
+  if (pageContext && isTrustedUrl(pageContext.url) && !(overrides && typeof overrides === 'object')) {
+    bodyPayload.page_context = {
+      url: String(pageContext.url).slice(0, 2048),
+      title: String(pageContext.title || '').slice(0, 500),
+      site_name: String(pageContext.site_name || '').slice(0, 120),
+      published_time: String(pageContext.published_time || '').slice(0, 40),
+      selection_in_article: pageContext.selection_in_article === true,
+    };
+  }
+  if (overrides && typeof overrides === 'object') {
+    const subOv = cleanOverrideField(overrides.subjectOverride ?? overrides.subject_override, 200);
+    const plcOv = cleanOverrideField(overrides.placeOverride ?? overrides.place_override, 200);
+    const dtOv = cleanOverrideField(overrides.dateOverride ?? overrides.date_override, 32);
+    const interpOv = cleanOverrideField(overrides.interpretationOverride ?? overrides.claim_interpretation_override, 300);
+    if (interpOv) bodyPayload.claim_interpretation_override = interpOv;
+    if (subOv) bodyPayload.subject_override = subOv;
+    if (plcOv) bodyPayload.place_override = plcOv;
+    if (dtOv) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(dtOv)) {
+        return {error: true, status: 'error', explanation: 'Date override must use YYYY-MM-DD format.', original_claim: claim};
+      }
+      bodyPayload.date_override = dtOv;
+    }
+  }
   try {
     const response = await fetch(VERIFY_ENDPOINT, {
       method: "POST",
       signal: AbortSignal.timeout(10000),
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        claim: claim,
-        input_type: inputType || "text",
-      }),
+      body: JSON.stringify(bodyPayload),
     });
 
     if (!response.ok) {
@@ -293,7 +355,22 @@ async function callVerifyAPI(claim, inputType) {
         explanation: 'Verification timed out. The live services may be busy; please try again.',
       };
       await new Promise(resolve => setTimeout(resolve, 1000));
-      const poll = await fetch(`${VERIFY_ENDPOINT}/${data.id}`, {signal: AbortSignal.timeout(10000)});
+      // A dropped connection during polling (Wi-Fi blip, sleep, busy backend) is retried a few times
+      // before giving up; the job keeps running on the backend meanwhile.
+      let poll = null;
+      for (let attempt = 0; attempt < 4 && !poll; attempt++) {
+        try {
+          poll = await fetch(`${VERIFY_ENDPOINT}/${data.id}`, {signal: AbortSignal.timeout(10000)});
+        } catch (pollErr) {
+          console.warn(`[UnFake] Status check failed (attempt ${attempt + 1}/4):`, pollErr);
+          if (attempt === 3 || performance.now() > deadline) return {
+            error: true, status: 'error', original_claim: claim,
+            explanation: `Lost connection to the UnFake backend at ${API_BASE} while the check was running. `
+              + 'Make sure the backend window is still open (do not restart it during a check), then try again.',
+          };
+          await new Promise(resolve => setTimeout(resolve, 1500 * (attempt + 1)));
+        }
+      }
       if (!poll.ok) return {
         error: true, status: 'error', original_claim: claim,
         explanation: 'Verification was interrupted or the backend restarted. Please try again.',

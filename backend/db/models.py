@@ -1,8 +1,9 @@
 """Validated archive interchange format. One record represents one checked assertion."""
+from datetime import date
 import hashlib
 import re
-from datetime import date
-from pydantic import BaseModel, Field, HttpUrl
+from typing import Optional
+from pydantic import BaseModel, Field, HttpUrl, field_validator
 from api.schemas import Verdict
 from services.preprocessor import normalize_claim
 
@@ -28,3 +29,12 @@ class EvidenceRecord(BaseModel):
     aliases: list[str] = Field(default_factory=list)
     original_rating: str
     provenance_url: HttpUrl | None = None
+    time_sensitive: Optional[bool] = None
+    review_after: Optional[date] = None
+
+    @field_validator("verdict")
+    @classmethod
+    def verdict_cannot_be_unavailable(cls, value: Verdict) -> Verdict:
+        if value in {Verdict.UNAVAILABLE, Verdict.REPORTED}:
+            raise ValueError("Unavailable or merely reported results must never be archived or cached.")
+        return value

@@ -3,7 +3,8 @@ import argparse
 import asyncio
 from config import settings
 from db.database import Archive, load_records
-from services.embeddings import embed_text, model_signature
+from services.embeddings import model_signature
+from services.retrieval import ensure_archive_vectors
 
 
 async def run(path, embed=False):
@@ -13,14 +14,10 @@ async def run(path, embed=False):
     if embed:
         if settings.EMBEDDING_PROVIDER == 'none':
             raise SystemExit('Set EMBEDDING_PROVIDER=gemini or local before indexing.')
-        for row in archive.records():
-            import json
-            doc = json.loads(row['document'])
-            vector = await embed_text(doc['claim_text'] + '\n' + doc['snippet'], query=False)
-            if vector is None:
-                raise SystemExit('No embedding provider is configured.')
-            archive.set_vector(row['id'], model_signature(), vector)
-        print(f'Indexed vectors using {model_signature()}')
+        updated, warning = await ensure_archive_vectors(archive)
+        if warning:
+            raise SystemExit(warning)
+        print(f'Indexed {updated} vectors using {model_signature()}')
 
 
 if __name__ == '__main__':

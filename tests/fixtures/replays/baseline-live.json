@@ -1,0 +1,1726 @@
+{
+  "mode": "live",
+  "entries": {
+    "3fd54d375366cfc73aaf0453a7fb2ab2215d078634e6b06a4badc73e7948aef7": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Libreng bigas sa Bacoor Cavite Nov 14",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://bacoor.gov.ph/videos/cgb-at-a-glance-november-14-2025-sa-bacoor-tuloy-tuloy-ang-aksyon-at-serbisyo-para-sa-bawat-bacooreno",
+            "title": "CGB at a Glance: November 14, 2025 Sa Bacoor, tuloy-tuloy ang ...",
+            "content": "... BACOOR, SUPPORTED BY CITY GOVERNMENT. ✓ UGNAYAN NG BARANGAY” NG PAMAHALAANG PANLALAWIGAN, NAMAHAGI NG BIGAS SA MGA RESIDENTE NG BACOOR. Ito",
+            "score": 0.53607005,
+            "raw_content": null,
+            "id": "5d6f17-00"
+          },
+          {
+            "url": "https://bacoor.gov.ph/author/m1smigz/page/474",
+            "title": "MIS-STAFF | Bacoor Government Center | Page 474",
+            "content": "1, 353 na pamilya sa Molino 1, Nakatanggap ng libreng bigas... · Lungsod ng Bacoor tinanghal bilang Breastfeeding Champion at nakatanggap ng Mother-Support",
+            "score": 0.38312188,
+            "raw_content": null,
+            "id": "37f5b1-01"
+          },
+          {
+            "url": "https://pia.gov.ph/press-releases/page/223?start=102",
+            "title": "Press Releases – Page 223 - Philippine Information Agency",
+            "content": "Bacoor City residents thank PBBM for Benteng Bigas ... A mother, a widow, and a former taxi driver were among those grateful to President Ferdinand R. Marcos Jr.",
+            "score": 0.24835184,
+            "raw_content": null,
+            "id": "4aaf17-02"
+          },
+          {
+            "url": "https://bacoor.gov.ph",
+            "title": "Bacoor Government Center | Official Website of The City of Bacoor",
+            "content": "#### About Bacoor\n\nThe City Government of Bacoor is the gateway to the province of Cavite. Bacoor is the first capital of the Revolutionary Government under General Emilio Aguinaldo. A historical landmark in our forebears’ quest for Philippine Independence was the hard-fought Battle of Zapote Bridge on February 17, 1897. “Gargano” was the revolutionary name given to Bacoor.\n\nHistory of Bacoor\n\n### Mission [...] City of Bacoor awarded as one of the high-performing Local Councils for the Protection of Children by DILG Cavite\n\n  READ MORE\n\n  Awards,Featured,Gallery,Latest News\n \n\n  Bacoor City among 22 Local Government Units in the Province of Cavite who are recognized to have a High Functional Peace and Order Councils for year 2023\n\n  READ MORE\n\n  Awards,Featured,Gallery,Latest News [...] 0\n\nPinapaalalahanan ang lahat ng mga motorista at gumagamit ng CAVITEX R-1 Expressway Extension (Zapote to Kawit) na ipinatupad na ang Second and Final Tranche of the Periodic Toll Rate Adjustment alinsunod sa Notice to Start Collection (NTSC) na inilabas...\n\n\n\n### ICYMI: Mass Wedding Rescheduled\n\n0",
+            "score": 0.14414886,
+            "raw_content": null,
+            "id": "8bd1f6-03"
+          },
+          {
+            "url": "https://www.da.gov.ph",
+            "title": "Home | Official Portal of the Department of Agriculture",
+            "content": "## Secretary Francisco P. Tiu Laurel Jr.\n\nSec. Francisco Tiu Laurel Jr.: leading PH agriculture to a new, bold direction\n\nOn November 3, 2023, Francisco P. Tiu Laurel Jr. took his oath as Secretary of the Department of Agriculture before President Ferdinand Marcos Jr. [...] One of his first big steps was to launch a long-term plan to fix problems that have held back Philippine agriculture. He knows the sector is the backbone of the economy and needs major support.\n\nHis roadmap includes:  \n• Modern machines and farming tools  \n• More land and water areas for agri-fishery use  \n• Stronger transport and storage systems  \n• Better access to local and foreign markets  \n• A balance between rules and growth  \n• Private sector partnerships [...] He played a key role in promoting sustainable fishing, better use of resources, and care for nature. These values continue to guide him as he leads the Department of Agriculture.\n\nNow in government, Sec. Tiu Laurel brings deep knowledge of the agriculture sector and its struggles. His goal is to improve farming and fishing in the country.\n\nHe wants farmers and fisherfolk to earn more. He aims to secure the country’s food supply and make farming attractive again to the youth.",
+            "score": 0.008445627,
+            "raw_content": null,
+            "id": "e20841-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "3f0ea35b-ed55-41ec-ae31-2254808ce47d"
+      }
+    },
+    "f92c1119b4adbfe49e9a2926bac1354753b5ae673ee756a07e11ff9082081cca": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"supported\",\n  \"explanation\": \"Official government records from bacoor.gov.ph confirm that a distribution of free rice took place in Bacoor, Cavite, associated with November 14 through the Ugnayan ng Barangay program by the provincial government.\",\n  \"raw_confidence\": 0.9,\n  \"citations\": [\n    {\n      \"evidence_id\": \"S1\",\n      \"relevance\": \"supporting\",\n      \"quote\": \"CGB at a Glance: November 14, 2025 Sa Bacoor, tuloy-tuloy ang ... BACOOR, SUPPORTED BY CITY GOVERNMENT. ✓ UGNAYAN NG BARANGAY” NG PAMAHALAANG PANLALAWIGAN, NAMAHAGI NG BIGAS SA MGA RESIDENTE NG BACOOR.\"\n    }\n  ]\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3uYF4t0wPANeH9SsNahtsvZ8EwBHxP68llKllxfh99ksPx60qc7z1xfVTI7afp0hF3v4kks1gPd6Ix6/uswlNEi5bPmruDgTXS07k4vEZI98VNLqZiUGMPlxEiPGX1m8uqlRFMa/QlAq/DyXN+FpzGZnJgUifXhTh1qxB/GjiJ52PqwK7IHo9j8I0oj+O0g"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 1296,
+          "candidatesTokenCount": 191,
+          "totalTokenCount": 1487,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1296
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "vy4Na_nRO5Wh1e8P6ZyoiA4"
+      }
+    },
+    "b96cbea3f2834b484ebd8943791c81833b4aa6f03633a07b2027697356acc423": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Free medical mission in Davao City on October 20, 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://drmc.doh.gov.ph",
+            "title": "Davao Regional Medical Center | Caring for Life, Changing Lives.",
+            "content": "- DRMC JOINS THE 2026 DOH HOSPITAL STAR AWARDS VALIDATIONby PSMO Office\n  \n  The Davao Regional Medical Center (DRMC) successfully underwent the 2026 DOH Hospital Star Awards Validation on October 14, 2026, following its inclusion in the shortlist of health facilities for this year’s awards. [...] We stand united with the national government in fostering a streamlined and citizen friendly healthcare system, contributing to a more responsive and business enabling environment for every Filipino. [...] As part of the workshop, PSMO assisted SGH in reviewing its Strategy Map and provided insights on the hospital’s proposed targets for 2026 to 2028. The discussions focused on ensuring that the identified targets are realistic and achievable, while also considering the availability of the necessary budget, human resources, and other organizational requirements to successfully implement the planned strategies and initiatives.",
+            "score": 0.12304913,
+            "raw_content": null,
+            "id": "a8c7b9-00"
+          },
+          {
+            "url": "https://www.philhealth.gov.ph/partners/providers/facilities/accredited/YAKAP.pdf",
+            "title": "List of Accredited YAKAP Clinics for CY 2026 - PhilHealth",
+            "content": "TEL_NO EMAIL STREET MUNICIPALITY EXPIRE DATE SEC YAKAP CLINICS WITH GAMOT PRESCRIPTION AVAILABLE 2971 CITY GOVERNMENT OF DAVAO-SASA HEALTH CENTER (082) 224-6498 sasahc2021@gmail.com KM 9, SASA, DAVAO CITY 31/12/2026 G 2972 CITY GOVERNMENT OF DAVAO-TALOMO SOUTH (PUAN) HEALTH CENTER (082) 233-1167 talomo.south@gmail.com LIBBY RD., TALOMO DIST., PUAN, DAVAO CITY 31/12/2026 G 2973 DAVAO MEDICAL SCHOOL FOUNDATION, INC. [...] P 4293 ST. FELIX MEDICAL HOSPITAL (082) 321-8568 stfelixmedicalhospital@yahoo.com CATOTAL SUBDIVISION, BAGO APLAYA DAVAO CITY 31/12/2028 P 4294 UNITED DAVAO SPECIALISTS HOSPITAL AND MEDICAL CENTER,INC. [...] SEC YAKAP CLINICS WITH GAMOT PRESCRIPTION AVAILABLE DAVAO CITY 2951 ACCU-MED LABORATORY AND DIAGNOSTIC CENTER (082)241-2276 / 0936-9915534 accumed.davao@gmail.com PINK WALTERS BLDG. GROUNDFLOOR, BESIDE ICE GIANTS, DAVAO CITY 31/12/2028 P 2952 ADVENTIST HOSPITAL - DAVAO, INC.",
+            "score": 0.11676402,
+            "raw_content": null,
+            "id": "58378f-01"
+          },
+          {
+            "url": "https://www.pchrd.dost.gov.ph",
+            "title": "Home - Philippine Council for Health Research and Development",
+            "content": "The Department of Science and Technology - Philippine Council for Health Research and Development (DOST - PCHRD) showcased technologies supported by the in the HANDA PILIPINAS SA BAGONG PILIPINAS: Innovations in Climate and Disaster Resilience Nationwide Exposition 2026 held on 07-09 October 2026 in Tacloban City, 15-17 October in Davao City, and 26-28 October 2026 in Angeles City.\n\n15Oct2026\n\nDOST-PCHRD accepts 6 new MD-PhD in Molecular Medicine scholars",
+            "score": 0.10356715,
+            "raw_content": null,
+            "id": "3ebe0a-02"
+          },
+          {
+            "url": "https://www.prc.gov.ph/room-assignment",
+            "title": "Room Assignment | Professional Regulation Commission",
+            "content": "| Pharmacists | October 15 & 16, 2026 | Zamboanga |  |\n| Chemist | October 13 & 14, 2026 | Manila |  |\n| Chemist | October 13 & 14, 2026 | Manila - PWD |  |\n| Chemist | October 13 & 14, 2026 | Baguio |  |\n| Chemist | October 13 & 14, 2026 | Butuan - Advisory |  |\n| Chemist | October 13 & 14, 2026 | Butuan |  |\n| Chemist | October 13 & 14, 2026 | Cagayan De Oro |  |\n| Chemist | October 13 & 14, 2026 | Cebu |  |\n| Chemist | October 13 & 14, 2026 | Davao |  | [...] | Physician | October 3, 4, 10 & 11, 2026 | Baguio |  |\n| Physician | October 3, 4, 10 & 11, 2026 | Cagayan De Oro |  |\n| Physician | October 3, 4, 10 & 11, 2026 | Cebu |  |\n| Physician | October 3, 4, 10 & 11, 2026 | Davao |  |\n| Physician | October 3, 4, 10 & 11, 2026 | Iloilo |  |\n| Physician | October 3, 4, 10 & 11, 2026 | Koronadal |  |\n| Physician | October 3, 4, 10 & 11, 2026 | Legazpi |  |\n| Physician | October 3, 4, 10 & 11, 2026 | Lucena |  | [...] | Electronics Engineers | October 17 & 18, 2026 | Zamboanga |  |\n| Pharmacists | October 15 & 16, 2026 | Manila |  |\n| Pharmacists | October 15 & 16, 2026 | Manila - PWD |  |\n| Pharmacists | October 15 & 16, 2026 | Manila - Added to List |  |\n| Pharmacists | October 15 & 16, 2026 | Baguio |  |\n| Pharmacists | October 15 & 16, 2026 | Cagayan De Oro |  |\n| Pharmacists | October 15 & 16, 2026 | Cebu |  |\n| Pharmacists | October 15 & 16, 2026 | Davao |  |",
+            "score": 0.07423137,
+            "raw_content": null,
+            "id": "37db9e-03"
+          },
+          {
+            "url": "https://www.prc.gov.ph/2026-schedule-examination",
+            "title": "2026 Schedule of Examination | Professional Regulation Commission",
+            "content": "Thu and Fri\n\nNCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Iloilo, Koronadal, Legazpi, Lucena, Pampanga, Rosales, Tacloban, and Tuguegarao\n\nAugust 21, 2026\n\nOctober 20, 2026\n\nNovember 24, 2026\n\nClick Here\n\nProfessional Electronics Engineers (Oral Examination)November 19 and 20, 2026Thu and FriDavaoOctober 29, 2026November 12, 2026December 11, 2026\n\n78\n\nDentists (Written)\n\nNovember 22, 23, and 24, 2026\n\nSun, Mon, and Tue\n\nNCR, Baguio, Cebu, and Davao\n\nAugust 24, 2026\n\nOctober 23, 2026 [...] Click Here\n\n81\n\nSpeech-Language Pathologists (CBLE)\n\nNovember 29 and 30, 2026\n\nSun and Mon\n\nNCR, Cagayan de Oro, Cebu, Davao, Lucena, and Pampanga\n\nAugust 24, 2026\n\nOctober 20, 2026\n\nDecember 03, 2026\n\nClick Here\n\nProfessional Electrical Engineers (Oral Examination)\n\nNovember 29 to December 06, 2026\n\nSun, Mon, Tues, Wed, Thu, Fri, Sat and Sun\n\nDubai, United Arab Emirates\n\nOctober 15, 2026\n\nNovember 15, 2026 [...] 68\n\nMetallurgical Engineers (CBLE)\n\nOctober 20, 21, and 22, 2026\n\nTue, Wed, and Thu\n\nNCR, Cagayan de Oro, Cebu, Lucena, and Pampanga\n\nResolution No. 2262 - Removing Davao as a Testing Center for the October 2026 Metallurgical Engineers Licensure Examination\n\nJuly 22, 2026\n\nSeptember 21, 2026\n\nOctober 26, 2026\n\nClick Here\n\n69\n\nMining Engineers (CBLE)\n\nOctober 20, 21, and 22, 2026\n\nTue, Wed, and Thu\n\nNCR, Baguio, Butuan, Cagayan de Oro, Cebu, Davao, Koronadal, Lucena, Legazpi, and Tuguegarao",
+            "score": 0.06348236,
+            "raw_content": null,
+            "id": "99e7bd-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "d0c032d4-8305-4897-b319-fdbef1d0503e"
+      }
+    },
+    "03c4b67ee4d04309887b4774201835f429b73649ee311d28229a67d340d8eded": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"There is no available evidence in the provided sources mentioning a free medical mission in Davao City on October 20, 2026. The sources only mention other events in Davao City around October 2026, such as health facility validations, expositions, and professional licensure examinations, but do not contain any information regarding a free medical mission.\",\n  \"raw_confidence\": 1,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3uQdWT1iWQXfMNpdEp+89776A9r/uK1xcZ2a+bHiwvAOcG7M5hcG3N68Bib8YqJeULkL1tuTzYe5aGy+aoWxgNMcSnv7M9ghPaVErWZS4S8KIQvsM053GpJ2ajlaSGPTrlkIroLYqxVqJ8ZQ1DrhRR6WUH3tnbnQBCOUWi3p1MsfXBUJMZJ8WLR2ejcvrlP"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 2638,
+          "candidatesTokenCount": 108,
+          "totalTokenCount": 2746,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 2638
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "wy4Na6i_BLbv2roPosLQmAE"
+      }
+    },
+    "8af36d088650c380a8489cd545de92deaf4bace160c10f8ddd1ee8c38fdd5e60": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Nagpamigay ng libreng binhi sa Laguna kahapon.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.philstar.com/pilipino-star-ngayon/probinsiya/2026/04/21/2522483/bagong-chemotherapy-center-para-sa-mahihirap-sa-laguna-binuksan",
+            "title": "Bagong chemotherapy center para sa mahihirap sa Laguna, binuksan | Pilipino Star Ngayon",
+            "content": "Title: Bagong chemotherapy center para sa mahihirap sa Laguna, binuksan | Pilipino Star Ngayon\n# Bagong chemotherapy center para sa mahihirap sa Laguna, binuksan. LAGUNA, Philippines — Magandang balita para sa mga Lagunense! Ang mga cancer patients ng Sta. Rosa City at pati na rin ang mga residente ng buong Laguna ay maaari nang mag-avail ng mga libreng serbisyo sa chemotherapy na may “top of the line” na ka­gamitan sa AML Life-Care Chemotherapy Center na matatagpuan sa One Sta. Rosa prime establishment sa Sta. Rosa City, Laguna, kahapon ng umaga. Inilunsad ang prog­rama nina Laguna G­overnor Sol Argones at Lokal na pamahalaan ng Sta. Rosa City Mayor Arlene Arcillas at Dr. John Paul Aclan, isang Pilipinong negosyante, at ang Chairman/CEO ng Aclan Group of Companies (AGC) at We Hope Medical Group. Ayon kay Aclan, ang programa ay naglalayon na palawakin ang access sa life-saving treatment, partikular na para sa mga mahihirap na pasyente na madalas na nahihirapan sa mataas na halaga ng chemotherapy at upang magbigay ng pag-asa at suporta sa mga Lagu­nense na matapang na lumalaban sa mga kanser. Ang bagong pasilidad sa Sta. Rosa City ay binuksan kahapon ng umaga habang sa San Pablo District Hospital ay opisyal na magbubukas sa Abril 28, habang ang isa pang sentro sa Bay District Hospital ay nakatakdang simulan ang operasyon sa Mayo 7. At gayundin sa Lungsod ng San Pedro, Calamba City at Biñan, habang sa Sta. Cruz ay kasalukuyan nagsimula, lahat ng mga centers at ospital ay tumatanggap na ngayon ng pagpaparehistro ng ­pasyente bilang paghahanda para sa paglulunsad, na tinitiyak na ang mga serbisyo ay maihahatid nang mahusay sa mga nangangailangan. Aniya, ang pagtatayo ng karagdagang mga chemotherapy center ay bahagi ng mas malawak na istratehiya para palakasin ang mga serbisyong pangkalusugan ng mamamayan. Cobra at 20: Honoring the âliwanagâ and winning spirit of the Filipinos. ### Cobra at 20: Honoring the ‘liwanag’ and winning spirit of the Filipinos. ## Kakak sa mga Duterte. ## Kakak sa mga Duterte. Yes  No    X    Login  Philstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. Get Updated: Signup for the News Round now  E-mail Address:  Password  REMEMBER ME FORGOT PASSWORD? Philstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace.",
+            "score": 0.24944726,
+            "raw_content": null,
+            "id": "5c40f9-00"
+          },
+          {
+            "url": "https://www.philstar.com/probinsiya/2026/04/21/2522483/bagong-chemotherapy-center-para-sa-mahihirap-sa-laguna-binuksan",
+            "title": "Bagong chemotherapy center para sa mahihirap sa Laguna, binuksan | Pilipino Star Ngayon",
+            "content": "Title: Bagong chemotherapy center para sa mahihirap sa Laguna, binuksan | Pilipino Star Ngayon\n# Bagong chemotherapy center para sa mahihirap sa Laguna, binuksan. LAGUNA, Philippines — Magandang balita para sa mga Lagunense! Ang mga cancer patients ng Sta. Rosa City at pati na rin ang mga residente ng buong Laguna ay maaari nang mag-avail ng mga libreng serbisyo sa chemotherapy na may “top of the line” na ka­gamitan sa AML Life-Care Chemotherapy Center na matatagpuan sa One Sta. Rosa prime establishment sa Sta. Rosa City, Laguna, kahapon ng umaga. Ayon kay Aclan, ang programa ay naglalayon na palawakin ang access sa life-saving treatment, partikular na para sa mga mahihirap na pasyente na madalas na nahihirapan sa mataas na halaga ng chemotherapy at upang magbigay ng pag-asa at suporta sa mga Lagu­nense na matapang na lumalaban sa mga kanser. Ang bagong pasilidad sa Sta. Rosa City ay binuksan kahapon ng umaga habang sa San Pablo District Hospital ay opisyal na magbubukas sa Abril 28, habang ang isa pang sentro sa Bay District Hospital ay nakatakdang simulan ang operasyon sa Mayo 7. At gayundin sa Lungsod ng San Pedro, Calamba City at Biñan, habang sa Sta. Cruz ay kasalukuyan nagsimula, lahat ng mga centers at ospital ay tumatanggap na ngayon ng pagpaparehistro ng ­pasyente bilang paghahanda para sa paglulunsad, na tinitiyak na ang mga serbisyo ay maihahatid nang mahusay sa mga nangangailangan. Aniya, ang pagtatayo ng karagdagang mga chemotherapy center ay bahagi ng mas malawak na istratehiya para palakasin ang mga serbisyong pangkalusugan ng mamamayan. Baby Poco is back with new faces and a chance to get free fries for a year! Toyotas 10.10 deals are worth your 'a-ten-ten-tion' this October! Magandang balita dahil simula sa Oktubre 26 ay makatatanggap na ang mga kasambahay sa Calabarzon ng P750 na umento sa kanilang... By Ed Amoroso | 16 hours ago. Nasa 19 na alkalde at pinuno ng komunidad ng mga kapatid na Muslim sa lalawigang ito ang nagpahayag ng kanilang suporta na may paggalang at pagtitiwala sa patuloy na pakikipaglaban ni Laguna Gobernador Sol Aragones... Nagdeklara ng state of calamity ang apat na bayan sa lalawigan ng Quezon dahil sa mga epekto ng El Niño kasabay...",
+            "score": 0.23109324,
+            "raw_content": null,
+            "id": "2303a7-01"
+          },
+          {
+            "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/04/17/2521560/80k-working-class-tumanggap-ng-libreng-bigas-sa-manila-lgu/amp",
+            "title": "80K working class tumanggap ng libreng bigas sa Manila LGU - Pilipino Star Ngayon",
+            "content": "Title: 80K working class tumanggap ng libreng bigas sa Manila LGU - Pilipino Star Ngayon\n# 80K working class tumanggap ng libreng bigas sa Manila LGU. Mer Layson(Pilipino Star Ngayon). MANILA, Philippines — Nasa 80,000 mang­gagawang Manilenyo ang nakinabang sa libreng bigas mula sa programang “Biyayang Bigas para sa Maynila” ng pamahalaan. Mismong sina Pangu­long Ferdinand Marcos Jr. at Manila Mayor Francisco “Isko Moreno” Domagoso, kasama si Vice Mayor Chi Atienza,­ ang nanguna sa pamamahagi ng libreng bigas sa mga manggagawang Manilenyo. Ang programa ay ginanap sa SM City Manila kahapon ng umaga bilang agarang tulong sa mga manggagawa, sa gitna ng patuloy na pagtaas ng presyo ng mga bilihin. Ayon kay Domagoso naglaan ang Pangulo ng P286 milyon para sa Manila City Government mula sa Local Go­vernment Support Fund (LGSF) ng Office of the President na gagamitin sa pamamahagi ng libreng bigas para sa mga higit na nangangai­langan. Napili din bilang benepisyaryo ang mga taxpayer upang makatulong na maibsan ang kanilang pasanin sa gitna ng patuloy na pagtaas ng presyo ng mga bilihin. #### SPONSORED ARTICLES. ### Explore Taiwan: Michelin dining, old streets, hot spring escapes and things to do on a layover. ### Need a secure crypto app? GCash offers seamless transfers and quick registration via GCrypto. ### Grab for Business announces integration with Concur Expense to modernize business travel management across Southeast Asia. ### Path to new peaks: Tumi unveils Fall/Winter 2026 collection in refreshed Newport store. ### After 303 nurses in five years, Towne Kids takes 'Step Up' into a new chapter with US growth. ### Taiwan Excellence connects innovation with Philippine business opportunities at Taiwan Expo 2026. ### Cancer taught a teacher a hard lesson in caring for herself. ### The Philippines leads Fortune’s 100 Best Companies to Work For™ in Southeast Asia list with 54 companies. ### Solmera Beach Park Resort by DMCI Resorts to bring together leisure and events in one beachfront destination.",
+            "score": 0.058453243,
+            "raw_content": null,
+            "id": "f9b97b-02"
+          },
+          {
+            "url": "https://qa.philstar.com/pang-masa/police-metro/2026/03/14/2514225/libreng-sakay-plano-ng-dotr/amp",
+            "title": "Libreng sakay plano ng DOTr - Pang-Masa",
+            "content": "Title: Libreng sakay plano ng DOTr - Pang-Masa\n# Libreng sakay plano ng DOTr. ## **P2.5-B ayuda sa PUV drivers**. MANILA, Philippines — Inihayag kahapon ng Department of Transportation (DOTr) na plano nila na magbigay ng libreng sakay sa ilalim ng kanilang Libreng Sakay program para sa mga commuters. Ang pamahalaan ang siyang magbabayad sa transport operators at dri­vers, na magbibigay ng libreng sakay, sa pamamagi-tan ng service contracting. Ayon kay Transportation Secretary ‘Banoy’ Giovanni Lopez na ang kanilang ahensiya ay magbibigay ng P2.5 bil­yong alokasyon para sa posibleng fuel subsidy program sa mga transport drivers sa gitna nang pagtaas ng presyo ng mga produktong petrolyo dulot ng kaguluhan sa Gitnang Silangan. Ang naturang subsidy fund ay ilalabas ng DOTr, sakaling ang global oil pri­ces ay umabot ng hanggang $80 kada bariles sa isang calendar month, subject sa sertipikasyon ng Department of Energy (DOE). Sa ngayon aniya ang Department of Social Welfare and Development (DSWD) ay magsisimula nang mamahagi ng kanilang P5,000 cash aid habang ang DOTr ay maghihintay pa ng formal trigger para sa kanilang fuel subsidy program. #### SPONSORED ARTICLES. ### Make your MOA trip more exciting: Check-in and Swipe for exclusive deals and rewards. ### Hands on: vivo V70 is a compelling camera-forward phone with fresh look, big battery. ### AI dreams: How tech boom is redefining work, creativity and daily life. ### Redefining beauty for busy days and late nights with Restylane. ### vivo V70 now available nationwide starting at P31,999. ### New to freelancing? Here are 3 ways to set yourself up for success. ### New to freelancing? Here are 3 ways to set yourself up for success. ### ‘Be a girl’s girl’: Turning Women’s Month into a celebration of real radiance. ### ‘Be a girl’s girl’: Turning Women’s Month into a celebration of real radiance.",
+            "score": 0.057599206,
+            "raw_content": null,
+            "id": "577ce5-03"
+          },
+          {
+            "url": "https://www.philstar.com/metro/2026/04/17/2521560/80k-working-class-tumanggap-ng-libreng-bigas-sa-manila-lgu",
+            "title": "80K working class tumanggap ng libreng bigas sa Manila LGU | Pilipino Star Ngayon",
+            "content": "Title: 80K working class tumanggap ng libreng bigas sa Manila LGU | Pilipino Star Ngayon\n# 80K working class tumanggap ng libreng bigas sa Manila LGU. MANILA, Philippines — Nasa 80,000 mang­gagawang Manilenyo ang nakinabang sa libreng bigas mula sa programang “Biyayang Bigas para sa Maynila” ng pamahalaan. Mismong sina Pangu­long Ferdinand Marcos Jr. at Manila Mayor Francisco “Isko Moreno” Domagoso, kasama si Vice Mayor Chi Atienza,­ ang nanguna sa pamamahagi ng libreng bigas sa mga manggagawang Manilenyo. Ang programa ay ginanap sa SM City Manila kahapon ng umaga bilang agarang tulong sa mga manggagawa, sa gitna ng patuloy na pagtaas ng presyo ng mga bilihin. Ayon kay Domagoso naglaan ang Pangulo ng P286 milyon para sa Manila City Government mula sa Local Go­vernment Support Fund (LGSF) ng Office of the President na gagamitin sa pamamahagi ng libreng bigas para sa mga higit na nangangai­langan. Napili din bilang benepisyaryo ang mga taxpayer upang makatulong na maibsan ang kanilang pasanin sa gitna ng patuloy na pagtaas ng presyo ng mga bilihin. The Philippines leads Fortunes 100 Best Companies to Work For¢ in Southeast Asia list with 54 companies. ### The Philippines leads Fortune’s 100 Best Companies to Work For™ in Southeast Asia list with 54 companies. By Mer Layson | 11 hours ago. Senate President Pro Tempore Vicente Sotto III has filed a resolution seeking definitive rules to address the absences of... The gap between Vice President Sara Duterte and Naga City Mayor Leni Robredo in a hypothetical presidential matchup in 2028... Democratic Representative Chris Pappas won election on Tuesday to the US Senate and will become the first openly gay man to... Senate President Pro Tempore Vicente \"Tito\" Sotto has filed a resolution seeking clearer rules on the prolonged... The gap between Vice President Sara Duterte and Naga City Mayor Leni Robredo in a hypothetical presidential matchup in 2028 has narrowed to its closest in the latest OCTA Research group poll. Democratic Representative Chris Pappas won election on Tuesday to the US Senate and will become the first openly gay man to serve in the upper chamber of Congress. Senate President Pro Tempore Vicente \"Tito\" Sotto has filed a resolution seeking clearer rules on the prolonged and unauthorized absences of senators, citing complaints filed before the Committee on Ethics.",
+            "score": 0.050893717,
+            "raw_content": null,
+            "id": "14ac78-04"
+          }
+        ],
+        "response_time": 0.81,
+        "request_id": "d9e9d2ca-432b-4878-9fad-f190c09f243b"
+      }
+    },
+    "a4a8df6865c442ec4749a533b8b10e3912a50faddd203334069246543ac600e3": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"Wala sa mga ibinigay na ebidensya ang nagbabanggit o nagpapatunay na may nagpamigay ng libreng binhi sa Laguna kahapon. Ang mga ulat ay tumatalakay lamang sa pagbubukas ng isang bagong chemotherapy center sa Laguna, pamamahagi ng libreng bigas sa Maynila, at mga plano sa transportasyon.\",\n  \"raw_confidence\": 1,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3v501kP8IQ1uG6k6sRcrE56HioyoSiuohsVH5yV7hiDvM0TJifu04DYlB150+u9UNEvq89Hv4uSuKXH4PD2uOpzGF68Kzt9Sy831gScjtSiHGVTCvQMdnOIoyb+zUVS36718oJSNnbL0+ciN8vs/QYXtmYqS1CFbKjhJj0w3QnFKBZGYdRvzyAjPSzxeleo"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 3432,
+          "candidatesTokenCount": 117,
+          "totalTokenCount": 3549,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 3432
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "xy4Na5DiA6eerfcPmu3ogAw"
+      }
+    },
+    "319bc519c0665af5993369e73da9d493d4b33a27956e3b6489241f6369d1c73c": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Bacoor City distributed free rice on November 14, 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.rappler.com/philippines/luzon/bacoor-city-cavite-fire-june-7-2025",
+            "title": "Fire razes nearly 200 houses in Bacoor City",
+            "content": "Meanwhile, the fire victims are currently being housed in temporary shelters in Talaba’s covered court and at Talaba Elementary School. The city’s Social Welfare and Development Office is assisting the families with food and some assorted needs as well. – Rappler.com\n\nHow does this make you feel? [...] According to reports, the fire started at 10:40 pm in Paraiso Compound Zone 6 of Barangay Talaba 3 in Bacoor City.\n\nThe first alarm was declared at 10:51 pm and the fire spread due to strong winds. A second alarm was raised at around 11:01 pm.\n\nIt took more than 3 hours for firefighters to extinguish the blaze.\n\nAccording to the Bacoor Fire Protection investigator, they are still investigating the possible source of the fire and determining the extent of the damage from the fire. [...] AT A GLANCE\n\n- A fire in Barangay Talaba 3, Bacoor City, destroyed up to 200 houses on June 7.\n- The fire started at 10:40 pm and took over 3 hours to extinguish, spreading rapidly due to strong winds.\n- Fire victims are being housed in temporary shelters, with assistance provided by the city's Social Welfare and Development Office.\n\nBACOOR CITY, Philippines – Up to 200 houses were destroyed in a fire that broke out in a compound in Barangay Talaba 3 in Bacoor, Cavite on Saturday, June 7.",
+            "score": 0.06632687,
+            "raw_content": null,
+            "id": "aa2d79-00"
+          },
+          {
+            "url": "https://ph.rappler.com/elections/2025/local-race/cavite/bacoor-city",
+            "title": "RESULTS: Bacoor City, Cavite election 2025",
+            "content": "Bacoor City is a 1st-class component city in the Philippines. It is part of Cavite in Calabarzon, located in Luzon. Bacoor City has a population of 664,625 as of the 2020 Census, and a land area of 46.17 square kilometers. It consists of 73 barangays. In the 2025 elections, the city has 309,462 registered voters.\n\n# LATEST ELECTION NEWS\n\n## Editors' Pick\n\nSenate panels back September 2026 BARMM elections\n\n## Mayor\n\n##### Bacoor City, Cavite [...] 100.00% precincts reporting as of May 15, 2025, 2:41 PM. These are partial, unofficial results for the 2025 national and local elections based on data from the Comelec Media Server. The % of votes shown below is based on the total number of registered voters in the area.\n\n## Vice Mayor\n\n##### Bacoor City, Cavite [...] 100.00% precincts reporting as of May 15, 2025, 2:41 PM. These are partial, unofficial results for the 2025 national and local elections based on data from the Comelec Media Server. The % of votes shown below is based on the total number of registered voters in the area.\n\n## Provincial Government\n\n## Governor\n\n##### Bacoor City, Cavite",
+            "score": 0.03904829,
+            "raw_content": null,
+            "id": "393a00-01"
+          },
+          {
+            "url": "https://www.rappler.com/philippines/luzon/l76701747-cavite-bacoor-city",
+            "title": "Bacoor City",
+            "content": "fires in the Philippines Fire razes nearly 200 houses in Bacoor City The Bacoor Fire Protection investigator is still investigating the possible source of the fire and determining the extent of the damage from the fire Jun 8, 2025 2:17 PM PHT\n\nNeighbors When Indigenous peoples survive, the rest of us do too We cannot control when El Niño arrives, but we can control how much of our natural defense — forests, watersheds, water, rivers — we destroy before it does Nov 23, 2026 11:00 AM PHT [...] Human Interest Beyond the classroom, UPLB skaters carve out space in town with no skatepark Nov 21, 2026 5:00 PM PHT\n\nGlobal Affairs Pope Leo calls COP31 failure ‘troubling,’ urges action on climate change Nov 25, 2026 6:41 PM PHT\n\nHuman Interest More connected but lonelier than ever: How do we navigate an AI-reliant world? Nov 25, 2026 5:31 PM PHT",
+            "score": 0.029090757,
+            "raw_content": null,
+            "id": "90dc07-02"
+          },
+          {
+            "url": "https://www.philstar.com/entertainment/2013/09/13/1203671/grandest-marching-band-parade-bacoor",
+            "title": "‘Grandest’ marching band parade in Bacoor | Philstar.com",
+            "content": "# ‘Grandest’ marching band parade in Bacoor\n\nSeptember 13, 2013 | 12:00am\n\nMANILA, Philippines - Bacoor City, in celebration of its 342nd founding anniversary this month, holds its annual Bakood Festival with Musiko: The Grandest Marching Band Parade in the Philippines.\n\nOn Sept. 28, the city govern- ment will hold the nationâ€™s grandest marching band parade. [...] For details, contact Mae- stro Avelino Mendoza (Ba- coor Unity Band coordinator) at 0907-2546884, City Tour- ism Development Office at (046)434-4466 local 401 or the Public Information Office at (046)434-4466 local 110.\n\nBrandSpace Articles [...] Recommended\n\nSenate wraps up budget debates; bloodbath loomsSara won&rsquo;t campaign for any senatorial betProsecutors preparing for VP showdownSenate concludes marathon debates on P7.2-trillion 2027 budgetSara Duterte doubts fairness of father's ICC trial, says court wants to 'make a statement'",
+            "score": 0.021004366,
+            "raw_content": null,
+            "id": "93671d-03"
+          },
+          {
+            "url": "https://newsinfo.inquirer.net/2344256/lto-summons-lady-motorcycle-rider-over-road-stunts-in-bacoor-city",
+            "title": "LTO summons lady motorcycle rider over road stunts in Bacoor City",
+            "content": "CDN\n\nNEWSLETTER\n\n had issued a show-cause order (SCO) on Thursday (November 19) against a female motorcycle rider who allegedly performed dangerous stunts along Molino Boulevard.\n\nThe area is a public road in Cavite’s Bacoor City.\n\n“Based on a video received by the agency, the rider was seen overtaking a group of big motorcycles while standing on her moving motorcycle,” the LTO said in a post on its official Facebook page.\n\n_Article continues after this advertisement_ [...] [](\n\nWATCH: Sara Duterte impeachment trial | Nov. 20, 2026\n\nEDITORS' PICK\n\n[](\n\nMarcos to Congress: Work through Christmas to finish 2027 budget on time\n\n[](\n\nChildren on motorcycles: What parents and riders should know\n\n[](\n\nSara Duterte to testify in impeachment trial, lawyers’ filing shows\n\n[](\n\nPadilla backs Cayetano’s P170-K debt donation plan\n\n[](\n\nBalancing innovation, protection cited in making AI work for people\n\n[](\n\nDuterte’s alleged Philippines drug war ‘co-perpetrators’\n\nMOST READ [...] [](\n\nglobalnation\n\nPalace: Gov’t locates Filipinos recruited for military work in Russia\n\n[](\n\nsports\n\nPacquiao's son Eman Bacosa loses by TKO in Bukidnon title bout\n\n[](\n\nnewsinfo\n\nNaia reopens main runway after removing damaged PAL plane\n\n[](\n\nnewsinfo\n\nSara Duterte to testify in impeachment trial, lawyers' filing shows\n\n[](\n\nsports\n\nGilas falls to Iran after poor 4th quarter in Fiba qualifiers\n\nTAGS: Bacoor City, LTO, motorcycle rider",
+            "score": 0.01812472,
+            "raw_content": null,
+            "id": "e02e0b-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "c9cb4214-172d-4579-baa4-c7bd75b297a9"
+      }
+    },
+    "5ca62593208e88fafe9d7a0d3716f499a44222a43ff27c223a05624da96da4d6": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"There are no provided sources mentioning whether Bacoor City distributed free rice on November 14, 2026. The available evidence discusses unrelated events such as a past fire incident in Bacoor City, local election results, marching band parades, and a traffic violation, but contains no information regarding free rice distribution.\",\n  \"raw_confidence\": 1,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3t8eouxXxbM29/eZamLlU1bT1DHBPFbxZyWcpdzA+b30ul0nUN2mLXh9al14yLD8SdZAaPQIEmpjm4E+J4Rqw7jHnJvTYWMaZpEH7KFBayhgBq7JtVRhepzFay4MxAJcqiTKjkJbjI7H2dB6Cyf7hL+KReQaSP+7/NBeQyawuXq4QMV99I8uSB1DSq/u590"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 2198,
+          "candidatesTokenCount": 102,
+          "totalTokenCount": 2300,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 2198
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "yi4Na8XpBsaXosUP69HQ4Ao"
+      }
+    },
+    "907929150d223c304a5c15d734fecb7c785cae02385b3d0dd0321fee2e201b33": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Nagsuspinde ng klase sa Quezon City noong Nov 14, 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.gmanetwork.com/news/balitambayan/balita/1001202/ilang-lugar-sa-ncr-kabilang-sa-mga-nagsuspinde-ng-klase-sa-sabado-september-5-2026/story",
+            "title": "Ilang lugar sa NCR, kabilang sa mga nagsuspinde ng klase sa Sabado, September 5, 2026 | Balitambayan",
+            "content": "Title: Ilang lugar sa NCR, kabilang sa mga nagsuspinde ng klase sa Sabado, September 5, 2026 | Balitambayan\nWe use cookies to ensure you get the best browsing experience. By continued use, you agree to our privacy policy and accept our use of such cookies. For further information, click FIND OUT MORE. #### BALITA#### PROMDI#### UMG!#### CHIKA MUNA#### TALAKAYAN#### PINOY ABROAD#### TRENDING. # Ilang lugar sa NCR, kabilang sa mga nagsuspinde ng klase sa Sabado, September 5, 2026. Setyembre 4, 2026 10:04pm GMT+08:00. Suspendido ang klase sa mga paaralan sa ilang bahagi ng bansa sa Sabado, September 5, 2026, dahil sa masamang lagay ng panahon na dulot ng Habagat, at epekto ng pagbaha. * Caloocan City - face-to-face classes suspended, all levels, public and private. * Navotas City - face-to-face classes suspended, all levels, public and private. * Valenzuela City-- face-to-face classes suspended, all levels, public and private. * Quezon City-- no face-to-face classes, all levels, public and private, shift to Alternative Delivery Modes. * City of Manila-- no face-to-face classes, all levels, public and private, shift to Alternative Delivery Modes. * Marikina City-- face-to-face classes suspended, all levels, public and private. * Malabon City-- no face-to-face classes, all levels, public and private, shift to Alternative Delivery Modes. * Mandaluyong City- no face-to-face classes, all levels, public and private, shift to Alternative Delivery Modes. * Pasay City-- no face-to-face classes, all levels, public and private, shift to Alternative Delivery Modes. * Tarlac City: all levels, public and private. * San Fernando: All levels, public and private. * Guagua: All levels, public and private. * Sta. Ana: no face-to-face classes, all levels, public and private, shift to Alternative Delivery Modes. * Calatagan - face-to-face classes suspended, all levels, public and private. * Nasugbu - face-to-face classes suspended all levels public and private. * Buong lalawigan- all levels, public and private, shift to Alternative Learning Modalities (ALMs). I-refresh ang page para sa update-- **FRJ GMA News**. ## RELATED STORIES. Face to face classes sa NCR at 15 lalawigan, suspendido sa Biyernes, September 4, 2026 -- Malacañang WALANG PASOK: Mga suspendidong klase sa Biyernes, September 4, 2026 Bumaril sa 14-anyos na lalaki sa Maynila, nasakote sa Q.C.; suspek, naiinis daw sa mga kabataang nagra-riot sa lugar.",
+            "score": 0.3431216,
+            "raw_content": null,
+            "id": "e9706d-00"
+          },
+          {
+            "url": "https://www.philstar.com/metro/2026/02/11/2507236/ilang-catholic-schools-nagsuspinde-ng-klase-sa-february-25",
+            "title": "Ilang Catholic schools, nagsuspinde ng klase sa February 25 | Pilipino Star Ngayon",
+            "content": "Title: Ilang Catholic schools, nagsuspinde ng klase sa February 25 | Pilipino Star Ngayon\n# Ilang Catholic schools, nagsuspinde ng klase sa February 25. MANILA, Philippines — Ilang Catholic schools na ang nagsuspinde ng klase sa Pebrero 25, 2026 upang bigyang-daan ang paggunita sa ika-40 taong anibersaryo ng EDSA People Power Revolution. Nabatid na kabilang sa mga naturang paaralan na nag-anunsiyo na ng walang klase sa nasabing araw ay ang De La Salle Philippines, Ateneo de Manila University, at University of Santo Tomas. Nauna rito, naglabas ng joint statement ang Catholic Educational Association of the Philippines (CEAP) at CBCP Episcopal Commission on Catholic Education (ECCE), na nananawagan sa mga Catholic schools at educational institutions na ideklara ang Pebrero 25 bilang isang academic holiday. “Forty years later, the lessons of EDSA remain urgent. Governance must be anchored in accountability, respect for human rights, transparency, and service to the common good,” bahagi ng pahayag. #### SCHOOLS. Make the switch to the newest MacBook Neo and power through everyday tasksâstarting at P44 a day with Home Credit. Power, performance and protection in one drive: AISIN and ADVICS deliver complete car confidence at MIAS 2026. United Kingdom wins 13th Pyromusical at SM Mall of Asia. SM Supermalls opens doors to jobs, skills and new beginnings this Labor Day. ### SM Supermalls opens doors to jobs, skills and new beginnings this Labor Day. Transforming care in Visayas: Next-generation cancer and heart technologies at Chong Hua Hospital Mandaue. ### Transforming care in Visayas: Next-generation cancer and heart technologies at Chong Hua Hospital Mandaue. #### 2 suspek sa Timog ambush, tukoy na! #### Open Data Dashboards inilunsad ng Quezon City LGU. ## MPD magpapatupad ng road closure, re-routing sa Labor Day. Ex-club operators president, driver kritikal sa ambush. ## Ex-club operators president, driver kritikal sa ambush. Police Major protektor ng iligal na yosi - DILG. ## Tumatanggap ng ‘protection money’ 2 empleyado ng Marikina City hall, inaresto. Yes  No    X    Login  Philstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. Get Updated: Signup for the News Round now  E-mail Address:  Password  REMEMBER ME FORGOT PASSWORD? Philstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. Signup for the News Round now.",
+            "score": 0.13352817,
+            "raw_content": null,
+            "id": "49f28a-01"
+          },
+          {
+            "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/02/11/2507236/ilang-catholic-schools-nagsuspinde-ng-klase-sa-february-25",
+            "title": "Ilang Catholic schools, nagsuspinde ng klase sa February 25 | Pilipino Star Ngayon",
+            "content": "Title: Ilang Catholic schools, nagsuspinde ng klase sa February 25 | Pilipino Star Ngayon\n# Ilang Catholic schools, nagsuspinde ng klase sa February 25. MANILA, Philippines — Ilang Catholic schools na ang nagsuspinde ng klase sa Pebrero 25, 2026 upang bigyang-daan ang paggunita sa ika-40 taong anibersaryo ng EDSA People Power Revolution. Nabatid na kabilang sa mga naturang paaralan na nag-anunsiyo na ng walang klase sa nasabing araw ay ang De La Salle Philippines, Ateneo de Manila University, at University of Santo Tomas. Nauna rito, naglabas ng joint statement ang Catholic Educational Association of the Philippines (CEAP) at CBCP Episcopal Commission on Catholic Education (ECCE), na nananawagan sa mga Catholic schools at educational institutions na ideklara ang Pebrero 25 bilang isang academic holiday. “Forty years later, the lessons of EDSA remain urgent. It demands vigilance, active participation, and fidelity to truth. Governance must be anchored in accountability, respect for human rights, transparency, and service to the common good,” bahagi ng pahayag. #### SCHOOLS. Make the switch to the newest MacBook Neo and power through everyday tasksâstarting at P44 a day with Home Credit. Power, performance and protection in one drive: AISIN and ADVICS deliver complete car confidence at MIAS 2026. United Kingdom wins 13th Pyromusical at SM Mall of Asia. SM Supermalls opens doors to jobs, skills and new beginnings this Labor Day. ### SM Supermalls opens doors to jobs, skills and new beginnings this Labor Day. Transforming care in Visayas: Next-generation cancer and heart technologies at Chong Hua Hospital Mandaue. ### Transforming care in Visayas: Next-generation cancer and heart technologies at Chong Hua Hospital Mandaue. #### 2 suspek sa Timog ambush, tukoy na! #### Open Data Dashboards inilunsad ng Quezon City LGU. #### QCitizens patuloy sa pagsusuot ng face mask. ## MPD magpapatupad ng road closure, re-routing sa Labor Day. Ex-club operators president, driver kritikal sa ambush. ## Ex-club operators president, driver kritikal sa ambush. House tatapusin na impeachment vs VP Sara. Yes  No    X    Login  Philstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. Get Updated: Signup for the News Round now  E-mail Address:  Password  REMEMBER ME FORGOT PASSWORD? Philstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. Signup for the News Round now.",
+            "score": 0.12678517,
+            "raw_content": null,
+            "id": "534422-02"
+          },
+          {
+            "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2026/02/11/2507236/ilang-catholic-schools-nagsuspinde-ng-klase-sa-february-25/amp",
+            "title": "Ilang Catholic schools, nagsuspinde ng klase sa February 25 - Pilipino Star Ngayon",
+            "content": "Title: Ilang Catholic schools, nagsuspinde ng klase sa February 25 - Pilipino Star Ngayon\n# Ilang Catholic schools, nagsuspinde ng klase sa February 25. MANILA, Philippines — Ilang Catholic schools na ang nagsuspinde ng klase sa Pebrero 25, 2026 upang bigyang-daan ang paggunita sa ika-40 taong anibersaryo ng EDSA People Power Revolution. Nabatid na kabilang sa mga naturang paaralan na nag-anunsiyo na ng walang klase sa nasabing araw ay ang De La Salle Philippines, Ateneo de Manila University, at University of Santo Tomas. Nauna rito, naglabas ng joint statement ang Catholic Educational Association of the Philippines (CEAP) at CBCP Episcopal Commission on Catholic Education (ECCE), na nananawagan sa mga Catholic schools at educational institutions na ideklara ang Pebrero 25 bilang isang academic holiday. “Forty years later, the lessons of EDSA remain urgent. Democracy is never self-sustaining. It demands vigilance, active participation, and fidelity to truth. Governance must be anchored in accountability, respect for human rights, transparency, and service to the common good,” bahagi ng pahayag. #### SPONSORED ARTICLES. ### Make the switch to the newest MacBook Neo and power through everyday tasks—starting at P44 a day with Home Credit. ### National Pet Month: Experts urge swapping table scraps for science-backed nutrition. ### Media Display Solutions wins Silver at NEXT Awards. ### Solar panel project helps both customers, communities nationwide. ### Power, performance and protection in one drive: AISIN and ADVICS deliver complete car confidence at MIAS 2026. ### All-out Tara Techbo: Cyberzone and Digital Walker team up to reward your running era. ### PCPI urges government to strengthen local pharmaceutical manufacturing. ### United Kingdom wins 13th Pyromusical at SM Mall of Asia. ### SM Supermalls opens doors to jobs, skills and new beginnings this Labor Day.",
+            "score": 0.06524657,
+            "raw_content": null,
+            "id": "23993d-03"
+          },
+          {
+            "url": "https://bandera.inquirer.net/category/balitahttp:/bandera.inquirer.net/category/balita/page/745",
+            "title": "Balita Archives | Page 745 of 1707 | Bandera | Bandera",
+            "content": "Kabilang sa nagsuspinde ang mga sumusunod: Calabarzon: Calauag, Quezon — lahat ng antas General Luna, Quezon — lahat ng antas Guinayangan, Quezon — lahat ng",
+            "score": 0.039416388,
+            "raw_content": null,
+            "id": "85526d-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "3d635640-a644-445a-82bd-ce817c592964"
+      }
+    },
+    "2f73d616965d3dec042a2164d2a91eda622b12bc2b39ab90208a764ea584f212": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"Wala sa mga ibinigay na ebidensya ang naglalaman ng impormasyon tungkol sa suspensiyon ng klase sa Quezon City noong Nobyembre 14, 2026.\",\n  \"raw_confidence\": 1,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3vE42zYoh1OfZn92PW2JsXNOzU6sjaVoNlmsfJgj+7oWT/TJp+WL9/oLMZRS6zGvutJlHk4/7i1aWPpzmsX+CVDGgF4CuzhCWKAdTwuOa5S63b7V1HuU+gUIylFrRiUg312mQmv4+b6JW2HTrtV1SUbJHAOp7xDPT8hMkDkKUemykBFGbPR6ewy4iC1t9PH"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 2991,
+          "candidatesTokenCount": 84,
+          "totalTokenCount": 3075,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 2991
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "zC4Na9iQK6u91e8P7rDI4AQ"
+      }
+    },
+    "335e0395f9d2c80391486ab1c01074b2af4f149da54c79da81736cd2bdd43a42": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Bacoor Cavite nagbigay ng libreng laptop sa Nov 14, 2026",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://bacoor.gov.ph",
+            "title": "Bacoor Government Center | Official Website of The City of Bacoor",
+            "content": "25 C\n\nThursday, November 12, 2026\n\nSign in\n\nWelcome! Log into your account\n\nForgot your password? Get help\n\nPassword recovery\n\nRecover your password\n\nA password will be e-mailed to you.\n\n# City of Bacoor Bacoor Government Center\n\nCity of Bacoor   City of Bacoor [...] #### About Bacoor\n\nThe City Government of Bacoor is the gateway to the province of Cavite. Bacoor is the first capital of the Revolutionary Government under General Emilio Aguinaldo. A historical landmark in our forebears’ quest for Philippine Independence was the hard-fought Battle of Zapote Bridge on February 17, 1897. “Gargano” was the revolutionary name given to Bacoor.\n\nHistory of Bacoor\n\n### Mission [...] 0\n\nPlease be informed that the scheduled Mass Wedding has been moved to December 14, 2026. Participants and interested applicants may contact the Local Civil Registrar Office for inquiries and further information. 481-4122 local 217 lcro.bacoor@gmail.com Please continue to monitor the official pages of...\n\n#### Videos\n\nvideo\n\n### Tsunami Ready: Invest in Tsunami PreparednessTsunami Drill\n\nVideos\n\n#### About Bacoor",
+            "score": 0.101767845,
+            "raw_content": null,
+            "id": "5b6e6c-00"
+          },
+          {
+            "url": "https://bacoor.gov.ph/category/announcement?filter_by=popular",
+            "title": "Announcement",
+            "content": "November 11, 2026. Comprehensive Development Plan (CDP) 2026-2031 of the City of Bacoor. September 14, 2026. NOTICE TO THE PUBLIC: Proposed Schedule of Fair",
+            "score": 0.09434342,
+            "raw_content": null,
+            "id": "365caa-01"
+          },
+          {
+            "url": "https://bacoor.gov.ph/category/announcement/page/3",
+            "title": "Announcement | Bacoor Government Center | Page 3",
+            "content": "November 11, 2026. Comprehensive Development Plan (CDP) 2026-2031 of the City of Bacoor. September 14, 2026. NOTICE TO THE PUBLIC: Proposed Schedule of Fair",
+            "score": 0.08404061,
+            "raw_content": null,
+            "id": "0a5845-02"
+          },
+          {
+            "url": "https://bacoor.gov.ph/category/upcoming-events?filter_by=popular",
+            "title": "Upcoming Events",
+            "content": "November 11, 2026. Comprehensive Development Plan (CDP) 2026-2031 of the City of Bacoor. September 14, 2026. NOTICE TO THE PUBLIC: Proposed Schedule of Fair",
+            "score": 0.08166611,
+            "raw_content": null,
+            "id": "615bd0-03"
+          },
+          {
+            "url": "https://bacoor.gov.ph/latest-news/libreng-tuli-para-sa-mga-batang-bacooreno",
+            "title": "Libreng Tuli para sa mga Batang Bacooreño",
+            "content": "Isinagawa ang programa sa tulong ng Office of the City Health Services (OCHS) na pinamumunuan ni Dr. Ivy Marie Yrastorza, kasama ang mga doktor",
+            "score": 0.035211135,
+            "raw_content": null,
+            "id": "8931dc-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "a955b983-9361-4d3e-add2-101c05b68963"
+      }
+    },
+    "2e18dcd1b16aba4fa25ccb086ae4f859dc0bed7e84c918f7c2d1f0e33a62c69d": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"Wala sa mga ibinigay na ebidensya ang nagpapatunay o tumatanggi sa claim na nagbigay ng libreng laptop ang Bacoor, Cavite noong Nobyembre 14, 2026. Ang mga dokumento ay naglalaman lamang ng iba pang mga anunsyo at impormasyon tulad ng petsa ng Mass Wedding at mga nakaraang dokumento tulad ng Comprehensive Development Plan.\",\n  \"raw_confidence\": 0,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3s+EFIr6rbqBmKmkAZ2Q7+1Y1ISwK2INig6VKD5OTovR5laB7YP3VPWYgRderlzTOSyjPOeypWlqLhUl6R4hFQAeuiYPpywHOnhRqSTzPZ/qlOmzI/9/N90s4kN3p30bdVIN9J8kT5MNhqwTfhOUwn/mKXuwku+ASlHHxs5PsiYPIwMycFo59h4SLz5NsuK"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 1076,
+          "candidatesTokenCount": 131,
+          "totalTokenCount": 1207,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1076
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "zy4Na9qNB8-M0-kP65LQ8QM"
+      }
+    },
+    "18eaa1815a6460add2c7703a8ab979a927ae989701488ca173461308457dc026": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Mayor Dela Vega resigned",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.cesboard.gov.ph/2018/index.php?title=Documents%2FResults+and+Schedules%2Fnew_eli.php",
+            "title": "Career Executive Service Board",
+            "content": "| CRUZ, ROMELA M. | Education Program Supervisor Department of Education - National Capital Region - | 04/20/17 | 1336 |\n| DELA VEGA, ANA FE S. | Secretary to the Sangguniang Bayan Local Government of Trento, Agusan del Surt - | 04/20/17 | 1336 |\n| FLORES, ELVIRA R. | City Human Resource Development Officer II City Government of San Juan - | 04/20/17 | 1336 | [...] |  |  |\n --- |\n| 1. BARCENA, JOHANN CARLOS S. | Acting Director IV Governance Commission for GOCCs (GCG) - |\n| 2. CAPISTRANO, FRANCIS Y. | Individual Consultant (Knowledge Management) United Nations Development Program - |\n| 3. CRUZ, ROMELA M. | Education Program Supervisor Department of Education - National Capital Region - |\n| 4. DELA VEGA, ANA FE S. | Secretary to the Sangguniang Bayan Local Government of Trento, Agusan del Surt - | [...] | CO, GREGORIO JR. A. | Education Program Supervisor / Officer-in-Charge Office of the Assistant Schools Division Superintendent Department of Education - Division of Quezon | 10/21/21 | 1616 |\n| DELA VEGA, ANNIE S. | Assistant District Engineer Department of Public Works and Highways - | 10/21/21 | 1616 |\n| DELOS REYES, FRANCIS SJ. | Vice President Development Bank of the Philippines - | 10/21/21 | 1616 |",
+            "score": 0.18862271,
+            "raw_content": null,
+            "id": "556bb1-00"
+          },
+          {
+            "url": "https://mail.pinamalayan.gov.ph/wp-content/uploads/2023/04/MUNICIPAL-GOVERNMENT-OF-PINAMALAYAN-CITIZENS-CHARTER-2023-1ST-EDITION-1.pdf",
+            "title": "Page 1 of 531 - Pinamalayan",
+            "content": "PLARIDEL S. CUPIADO Municipal Treasurer Municipal Treasury Office Page 155 of 531 3.1 Prepare the Special Mayor's Permit None 5 Minutes RIZZA S. DELA VEGA Administrative Aide VI Business Permits and Licensing Office 3.2 Sign the Special Mayor's Permit None 5 Minutes EDWIN C. MICIANO Municipal Government Department Head I Business Permits and Licensing Office 4. Claim the Special Mayor's Permit at BPLO Window 2 4. Release the approved Special Mayor's Permit None 2 Minutes RIZZA S. DELA VEGA [...] VI Business Permits and Licensing Office 4.1 Sign and approve the certificate None 5 Minutes EDWIN C. MICIANO Municipal Government Department Head I Business Permits and Licensing Office 4.2 Affix dry seal on the certificate None 3 Minutes RIZZA S. DELA VEGA Administrative Aide VI Business Permits and Licensing Office Page 132 of 531 5.Claim the approved Certificate at Window 2 5. Release the certificate None 2 Minutes TOTAL PHP 60.00 52 Minutes 3. Issuance of Certified True Copy of Mayor’s [...] Aide I Business Permits and Licensing Office 4.1 Sign and approve the Permit None 5 Minutes EDWIN C. MICIANO Municipal Government Department Head I Business Permits and Licensing Office 5. Claim the Approved Tricycle Franchise at BPLO Window 1 or 2 - For the release of the plate and fare matrix for new franchise holder, attend the TFRB orientation at the date, time and venue advise by the BPLO 5. Release the approved Tricycle Franchise Permit None 5 Minutes RIZZA S. DELA VEGA Administrative",
+            "score": 0.15418488,
+            "raw_content": null,
+            "id": "6ed3b0-01"
+          },
+          {
+            "url": "https://baybaycity.gov.ph/resolutions",
+            "title": "Resolutions — City of Baybay, Leyte",
+            "content": "158A RESOLUTION REQUESTING MS. EILEEN L. DELA VEGA, ADMINISTRATOR, OFFICER IN-CHARGE , LOCAL WATER UTILITIES ADMINISTRATION , FINANCIAL ASSISTANCE FOR THE UPGRADING OF MAIN SOURCE PIPES AND INSTALLATION OF SECONDARY PIPELINE INPOBLACION AND BRGY. IGANG , BAYBAY CITY LEYTE AMOUNTING TO THIRTY-SIX MILLION NINE HUNDRED HUNDRED THOUSAND PESOS (P36,900,000.00).Hon. Jorge V. Rebucas, ALL SP MEMBERSFebruary 9, 2023 6th Regular Session Feb 16, 2023Water Works [...] 2025-407 7th SPA RESOLUTION CONCURRING THE HONORABLE CITY MAYOR JOSE CARLOS L. CARI, TO ENTER INTO A CONTRACT OF SERVICE WITH REJIE DELA TORRE IMPAS, AS SERVICE PROVIDER TASKED TO PROVIDE SECURITY SERVICES AT THE PREMISES OF THE RIZAL PARK, BAYBAY CITY FOUNTAIN, AND THE BAYBAY CITY BIG HEART, FOR THE PERIOD COVERING FROM OCTOBER 1, 2025 TO DECEMBER 31, 2025 WITH A MONTHLY CONTRACT FEE OF FIVE THOUSAND PESOS (P5,000.00).Hon. Kyla Shannen T. Vidal, Hon. Ramon Ronald J. VelosoOctober 30, 2025 15th [...] 2025-219 6th SPA RESOLUTION CONCURRING THE AUTHORITY OF THE HONORABLE CITY MAYOR JOSE CARLOS L. CARI, TO ENTER INTO A CONTRACT OF SERVICE WITH REJIE DELA TERRO IMPAS , AS SERVICE PROVIDER, TASKED TO GUARD AND PROTECT THE PREMISES OF RIZAL PARK, BAYBAY CITY FOUNTAIN AND THE BIG HEART, FOR THE PERIOD COVERING FROM JANUARY 1, 2025 TO JUNE 30, 2025 WITH A MONTHLY CONTRACT FEE OF FIVE THOUSAND PESOS (P5,000.00).Hon. Kyla Shannen T. Vidal, Hon. Filemon F. AvilaFeb. 27, 2025 8th Regular Session",
+            "score": 0.14499426,
+            "raw_content": null,
+            "id": "9c106d-02"
+          },
+          {
+            "url": "https://csjdm.gov.ph/wp-content/uploads/2024/03/CSJDM-CC-2023-5TH-EDITION-COMPLETE-2-1.pdf",
+            "title": "CITIZEN'S CHARTER 2023 (5th Edition)",
+            "content": "I Mary An M. Gerona Assessment Clerk III (as per Scheduled Date ) (as per Scheduled Date ) Reynante G. delos Santos Job Order Edgar S. Pariña Job Order Gerson A. Borcena Job Order Rommel A. Jaena Job Order Marr ence dela Vega Job Order Michael A. Bryan Gugulan Job Order Kyle Angelo SB Eugenio Job Order Tax Mapping Division (TMD) City Assessor's Office 2.5. FAAS Preparation: a.) Prepares Inspection Reports/Results and update FAAS latest informations None 1 day Jerico R. Payumo Draftsman I Mary [...] - Reference Maps - Tax Map Roll 2.4. Conducts ocular inspection as per scheduled date. None 1 day Francis Xavier D. Villano Tax Mapper I Jerico R. Payumo Draftsman I Mary An M. Gerona Assessment Clerk III Reynante G. delos Santos Job Order Edgar S. Pariña Job Order Gerson A. Borcena Job Order Rommel A. Jaena Job Order Marrence dela Vega Job Order Kyle Angelo SB Eugenio Job Order Tax Mapping Division (TMD) City Assessor's Office (as per Scheduled Date ) 2.5. Prepares Inspection Report. None 1 [...] - Reference Maps - Tax Map Roll 2.4. Conducts ocular inspection as per scheduled date. None 1 day Francis Xavier D. Villano Tax Mapper I Jerico R. Payumo Draftsman I 264 Mary An M. Gerona Assessment Clerk III Reynante G. delos Santos Job Order Edgar S. Pariña Job Order Gerson A. Borcena Job Order Rommel A. Jaena Job Order Marrence dela Vega Job Order Michael A. Bryan Gugulan Job Order Kyle Angelo SB Eugenio Job Order Tax Mapping Division (TMD) City Assessor's Office (as per Scheduled Date )",
+            "score": 0.09894659,
+            "raw_content": null,
+            "id": "6a8503-03"
+          },
+          {
+            "url": "https://www.batangascity.gov.ph/web/images/SCD/2023/February/DBP-GF-Proper.pdf",
+            "title": "Proper DISBURSEMENTS For February 1-28, 2023 D - Batangas City",
+            "content": "|2212||22-Feb-23||80872166||Ohmar Ace Dela Vega||Payment for subsidy allowance of scholars enrolled at Pedro S. Tolentino Memorial Integrated School, SY:2022-2023.||||5,000.00|\n|2213||22-Feb-23||80872167||Mikylla Shannel Dela Roca||Payment for subsidy allowance of scholars enrolled at Pedro S. Tolentino Memorial Integrated School, SY:2022-2023.||||3,000.00|",
+            "score": 0.075858176,
+            "raw_content": null,
+            "id": "0185ff-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "cdc8048c-c5f8-488c-8298-c87cdd4e89f2"
+      }
+    },
+    "90dea291cf6963e8c6c2a591315753f048068b8eb7320d550ba55a0b25ab57ce": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"The provided evidence contains no information regarding any Mayor Dela Vega or whether such a person has resigned. Therefore, there is insufficient evidence to evaluate the claim.\",\n  \"raw_confidence\": 1,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3taiG9h+JnDFPg/WJZ6IGVAzc6l6XxI2X+ip8QTvVeVke6DTmijq+gi0zhz+FOM4/9/IOZneYqv63JV/8EKZHpclt9B7p4uPdd5KAumtydHN8HvGxYYdBRGMagyu4qB2Kl5HxT5toPcf2qFChswhpykpNIZ5+AxgS8UUR14Ap0zxRZ8fFijCiC8VK7wPHei"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 2324,
+          "candidatesTokenCount": 67,
+          "totalTokenCount": 2391,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 2324
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "0S4Na4-VO8HurfcPs9Cl4Q4"
+      }
+    },
+    "2b91acd898a8becadd2e99fa05bd5f662079717a130c95e7af269dff87cc3c2a": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Pumanaw si Senator Villanueva",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.gmanetwork.com/news/balitambayan/promdi/740356/sen-joel-villanueva-sinabing-ninais-ng-kapatid-niyang-si-mayor-joni-na-maglingkod-kahit-may-karam/story",
+            "title": "Sen. Joel Villanueva, sinabing ninais ng kapatid niyang si Mayor ...",
+            "content": "Pumanaw nitong Huwebes ang alkalde dahil sa \"sepsis secondary to bacterial pneumonia.\" BASAHIN: Alkalde ng Bocaue, Bulacan na si Joni Villanueva",
+            "score": 0.47003713,
+            "raw_content": null,
+            "id": "ed083c-00"
+          },
+          {
+            "url": "https://bandera.inquirer.net/255043/anak-ni-bro-eddie-pumanaw",
+            "title": "Anak ni Bro. Eddie pumanaw | Bandera - Inquirer.net",
+            "content": "PUMANAW na ang anak ni House Deputy Speaker at CIBAC Rep. Bro. Eddie Villanueva. Bumuhos ang pakikiramay sa pagpanaw ni Bocaue Mayor Joni",
+            "score": 0.3208213,
+            "raw_content": null,
+            "id": "54d047-01"
+          },
+          {
+            "url": "https://bandera.inquirer.net/255201/i-never-thought-na-posible-pa-lang-kidlatan-ng-dalawang-beses-ang-isang-puso",
+            "title": "'I never thought na posible pa lang kidlatan ng dalawang beses ang ...",
+            "content": "HINDI umano napigilan ng sakit ang pumanaw na si Mayor Joni Villanueva-Tugna sa pagtulong sa mga taga-Bocaue, Bulacan. Ayon kay Sen.",
+            "score": 0.27669054,
+            "raw_content": null,
+            "id": "db0066-02"
+          },
+          {
+            "url": "https://www.gmanetwork.com/news/balitambayan/balita/614743/60-anyos-na-pinay-nawawala-matapos-ang-sunog-sa-london/story",
+            "title": "60-anyos na Pinay, nawawala matapos ang sunog sa London ...",
+            "content": "Sa ulat ng GMA News, kinilala ang Pinay na si Ligaya Moore, 60-anyos, batay sa pahayag ni Senator Joel Villanueva. Miyembro si ... Aktres na si Erlinda Villalobos",
+            "score": 0.25312182,
+            "raw_content": null,
+            "id": "0a0a27-03"
+          },
+          {
+            "url": "https://www.gmanetwork.com/news/balitambayan/promdi/740266/alkalde-ng-bocaue-bulacan-na-si-joni-villanueva-pumanaw-na/story",
+            "title": "Alkalde ng Bocaue, Bulacan na si Joni Villanueva, pumanaw na",
+            "content": "Pumanaw nitong Huwebes ang alkalde ng Bocaue, Bulacan na si Eleanor “Joni” Villanueva. beloved partymate Mayor Joni Villanueva-Tugna.",
+            "score": 0.20212802,
+            "raw_content": null,
+            "id": "0e1d93-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "e4c3019d-889f-41db-83d3-e8c9781813b5"
+      }
+    },
+    "62c73d315915551ac165c70baedae35887b0dac3ad0967261df77fff25895c44": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"The provided evidence mentions the passing of Mayor Joni Villanueva, the sister of Senator Joel Villanueva and child of Bro. Eddie Villanueva, but does not provide any evidence that Senator Joel Villanueva himself has passed away. Therefore, the evidence is insufficient to verify the claim.\",\n  \"raw_confidence\": 0.95,\n  \"citations\": [\n    {\n      \"evidence_id\": \"S1\",\n      \"relevance\": \"contextual\",\n      \"quote\": \"Sen. Joel Villanueva, sinabing ninais ng kapatid niyang si Mayor\"\n    },\n    {\n      \"evidence_id\": \"S2\",\n      \"relevance\": \"contextual\",\n      \"quote\": \"Anak ni Bro. Eddie pumanaw\"\n    }\n  ]\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3t5SZBwWzf68+QrV/9lG2qrONGqrzAq5cFOzv2Ka1/7K62RyDk5e9JE4xiVKVeWIuXViIWh2EtF+BNPDTang4/e8+Kc6iia3Lw5svXqA3LdQ/2tZY6kO+fkkQmOX4TVay+CC0rssLzaDCP6mzr6oDH3hx4fmJu71xiHzUDAYr/Cf7tS6WXfD7qHoft+3d9b"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 799,
+          "candidatesTokenCount": 188,
+          "totalTokenCount": 987,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 799
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "1C4Na4yPEI_c2roP74jI4Q8"
+      }
+    },
+    "e181a9672fcb5019406b7a33c02c945dac94b89224aa41d4e6bddb1d264f9760": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Governor Reyes arestado kahapon",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://qa.philstar.com/probinsiya/2006/01/13/316436/governor-bodyguard-kinasuhan-ng-pambubugbog",
+            "title": "Governor, bodyguard kinasuhan ng pambubugbog | Philstar.com",
+            "content": "Kinasuhan kahapon. Kinasuhan kahapon. Boy Reyes dahil sa pambubugbog. Reyes saka mabilis na umalis ang sasakyan ng gobernador.",
+            "score": 0.44954365,
+            "raw_content": null,
+            "id": "e8bdfe-00"
+          },
+          {
+            "url": "https://www.gmanetwork.com/news/topstories/ulatfilipino/254333/hagedorn-inugnay-ang-palawan-blasts-kay-ex-gov-joel-reyes/story",
+            "title": "Hagedorn, inugnay ang Palawan blasts kay ex-Gov. Joel Reyes ...",
+            "content": "Nitong Easter Sunday, arestado ang suspek na si Jerri Hassan, na nagpadala umano ng warning text message tungkol sa blast sa may-ari ng Puerto Princesa Express.",
+            "score": 0.26759952,
+            "raw_content": null,
+            "id": "cfe2be-01"
+          },
+          {
+            "url": "https://www.philstar.com/authors/1427570/joy-cantos-at-angie-dela-cruz",
+            "title": "Authors | Philstar.com",
+            "content": "Ipinaaaresto ng Sandiganbayan ang kontrobersyal na si dating Palawan Governor Joel Reyes matapos siyang hatulan sa maanomalyang renewal ng permit sa small scale",
+            "score": 0.20450072,
+            "raw_content": null,
+            "id": "ae6ef6-02"
+          },
+          {
+            "url": "https://www.philstar.com/tags/investigation-and-detection-group",
+            "title": "INVESTIGATION AND DETECTION GROUP - Tags | Philstar.com",
+            "content": "Sa loob ng tatlong taon na pagtatago sa batas ay namuhay ng marangya ang magkapatid na sina dating Palawan Governor Joel Reyes at dating Coron, Palawan Mayor",
+            "score": 0.14021848,
+            "raw_content": null,
+            "id": "0b8c15-03"
+          },
+          {
+            "url": "https://www.inquirer.net/article-index?d=2016-06-23",
+            "title": "Article Index - Inquirer.net",
+            "content": "... arestado sa anti-illegal drugs operation sa Maguindanao 10 years ago; Mt. Bulusan, muling nagbuga ng abo 10 years ago; Mga bagong kongresista ng 17th Congress",
+            "score": 0.047337715,
+            "raw_content": null,
+            "id": "c9a021-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "eca45d4c-e763-4833-9cb5-bf17ecc7c109"
+      }
+    },
+    "6433b71c9139a423d58527d1411bd7bb3cc9825e95296078dbe3c66e44b138fd": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"The available evidence reports on various legal cases, charges, and arrest incidents involving figures named Reyes, such as a case involving a governor and bodyguard or past search and arrest orders for former Palawan Governor Joel Reyes. However, the evidence does not provide sufficient, specific confirmation that a Governor Reyes was arrested yesterday as claimed, as publication dates are largely missing or refer to unrelated contexts. Therefore, the evidence is insufficient to verify the claim.\",\n  \"raw_confidence\": 0.2,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3titM/ftJr4ovdSTvWDVQ7o3ehVh8mmWvZPPO+RWnPq/OtafgNKvzfW3flxNNuL78bTjnJeL8hmtP/hbINLc0z4DYni4a9PybOX7ER/nNsoInag5sf5+64mnRY3kacbANo5Dns92j5hOF4yU4A+Zqr/S5Zww9s6YuVbXK80yKdOdKUMANBHMpULbqV7gf2s"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 767,
+          "candidatesTokenCount": 125,
+          "totalTokenCount": 892,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 767
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "1y4Na4m0E7Tcvr0PjMeQkQ8"
+      }
+    },
+    "0fd9e05208490332fe914f5bec0b0eea7d6c5a3d06cea21c74be30e0b0927596": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "DOH launched a vaccination drive in Iloilo City on November 10, 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://pia.gov.ph/news/parents-back-doh-rollout-of-free-measles-vaccine-drive-nationwide",
+            "title": "Parents back DOH rollout of free measles vaccine drive nationwide",
+            "content": "Department of Health's (DOH) free measles and rubella vaccination program, campaign will run until February 13, 2026. Iloilo 27th November",
+            "score": 0.4366821,
+            "raw_content": null,
+            "id": "e64ec7-00"
+          },
+          {
+            "url": "https://pia.gov.ph/news/nir-wraps-up-measles-rubella-immunization-drive",
+            "title": "NIR wraps up measles-rubella immunization drive",
+            "content": "Aug. 10 to 28, 2026. The Department of Health-Negros Island Region (DOH-NIR) vaccinated 149,640 children against measles and rubella in the",
+            "score": 0.10302442,
+            "raw_content": null,
+            "id": "e72e2d-01"
+          },
+          {
+            "url": "https://pia.gov.ph/news/central-visayas-battles-misinformation-as-mr-sia-vaccine-drive-winds-down",
+            "title": "Central Visayas battles misinformation as MR-SIA vaccine ...",
+            "content": "The MR-SIA ran from Aug. 10 to 28, and DOH-7 extended the campaign to Sept. 4 to allow more parents and guardians to have their children",
+            "score": 0.06705629,
+            "raw_content": null,
+            "id": "f73a45-02"
+          },
+          {
+            "url": "https://pia.gov.ph/news/139-schoolchildren-get-jabbed-vs-vaccine-preventable-disease",
+            "title": "139 schoolchildren get jabbed vs. vaccine-preventable disease",
+            "content": "Launched on Sept. 30, the school-based immunization drive aims to make life-saving vaccines such as measles-rubella (MR), tetanus-diphtheria (Td)",
+            "score": 0.06669065,
+            "raw_content": null,
+            "id": "fdee3a-03"
+          },
+          {
+            "url": "https://pia.gov.ph/news/iligan-city-kicks-off-mr-sia-vaccination-drive",
+            "title": "Iligan City kicks off MR-SIA vaccination drive",
+            "content": "The city aims to vaccinate 36,783 children aged six months to 59 months across 44 barangays until February 13. Dr. Ardel Padayhag, District IV",
+            "score": 0.058024745,
+            "raw_content": null,
+            "id": "f1c9ea-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "63a1c420-363f-4836-a513-99637b5a634a"
+      }
+    },
+    "5cebe582c8d448954f55cbeb15c69445a67ef8f7c242637745994b642ba7e2e5": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"The provided evidence mentions various Department of Health vaccination drives, such as a nationwide measles and rubella campaign running until February 13, 2026, and regional drives in August and September 2026, but none of the sources document a vaccination drive launched specifically in Iloilo City on November 10, 2026.\",\n  \"raw_confidence\": 0.8,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3sKQXL1NdF/V5O8n7GDVk+MbHYRwAQkd+0sY2B7EfFo+vCTspItnV8HX+xX4+kNxIMG5lIqa3vKi+iAUgxGvUBVYiVTOacKXZ0G22L1DmqmPe9QMxC9vm+4IAL7S4vBoUB77Gj0UWjt8UWXGqenUaAZI/PLb1Ws1f1CegpSTB3bEIekunHCNGbc2g3bc2LV"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 778,
+          "candidatesTokenCount": 113,
+          "totalTokenCount": 891,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 778
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "2S4Na_yJLJn-1e8PpI69oAo"
+      }
+    },
+    "8029fdf4a0dbe17d3cb33cbec27336a64fbf4614ef05b77243bed83b4bf38be9": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Nagbigay ng libreng bakuna ang DOH sa Cebu City noong Nobyembre 5, 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://stateofthenation.gov.ph/sona/2025",
+            "title": "SONA 2025 - State of the Nation Address",
+            "content": "Sa DOH: kumpletuhin na natin ang bakuna … sila ng libreng medical check-up, libreng lab test tulad ng cancer screening, at libre na gamot.",
+            "score": 0.1377643,
+            "raw_content": null,
+            "id": "0d201f-00"
+          },
+          {
+            "url": "https://car.dilg.gov.ph/%F0%9D%91%BB%F0%9D%91%B0%F0%9D%91%B5%F0%9D%91%AE%F0%9D%91%B5%F0%9D%91%A8%F0%9D%91%B5-%F0%9D%91%B5%F0%9D%92%82%F0%9D%92%88%F0%9D%92%94%F0%9D%92%82%F0%9D%92%88%F0%9D%92%82%F0%9D%92%98%F0%9D%92%82",
+            "title": "𝑵𝒂𝒈𝒔𝒂𝒈𝒂𝒘𝒂 𝒂𝒏𝒈 𝑫𝑰𝑳𝑮-𝑰𝒇𝒖𝒈𝒂𝒐 𝒏𝒈 𝑳𝑮𝑼 𝑷𝒓𝒐𝒇𝒊𝒍𝒊𝒏𝒈 ...",
+            "content": "Nagsagawa ang Department of the Interior and Local Government (DILG) Agosto 26, 2026, Cebu City Mayor Michael L.",
+            "score": 0.054098696,
+            "raw_content": null,
+            "id": "6aa99a-01"
+          },
+          {
+            "url": "https://www.philstar.com/headlines/2026/07/27/2545109/full-text-marcos-2026-state-nation-address",
+            "title": "FULL TEXT: Marcos' 2026 State of the Nation Address | Philstar.com",
+            "content": "kahit singko sa kanilang pagpapagamot, gawa ng ating Zero-Balance Billing sa mga ward ng mga ospital ng DOH. Siyempre, hindi natin makakaligtaan ang maaasahang Medical Assistance o MAIFIP. Mas marami na ngang ospital ang sakop nito, mas pinadali pa ang proseso. [...] nating binaba ang sari-saring mga bayarin sa paggamit ng mga pasilidad. Gaya ng terminal fee, landing and take-off fee, harbor fee, anchorage at berthing fee, pati mga storage fee. Halimbawa, sa Cebu Port, naging libre ang terminal fee. [...] Katambal ng paglaban sa katiwalian kaugnay ng mga ghost at substandard na flood control projects, naglunsad din tayo ng Oplan Kontra Baha sa buong bansa. Dito sa Metro Manila, masigasig ang ginagawang paglilinis ng mga estero’t imburnal sa pangunguna ng MMDA. Nakatulong ang mga cash-for-work programs sa malawakang paglilinis ng mahigit dalawandaang estero at waterways mula Luzon hanggang Mindanao — sa Ilocos Sur, Cagayan, CamSur, Negros Occidental, Cebu, Capiz, Iloilo, Lanao Del Norte,",
+            "score": 0.0349467,
+            "raw_content": null,
+            "id": "23229b-02"
+          },
+          {
+            "url": "https://talapamana.ncca.gov.ph/index.php/component/content/article/talapamana-metro-manila?Itemid=101&catid=12",
+            "title": "TALAPAMANA - TALAPAMANA Metro Manila",
+            "content": "sa pagseseguro sa Pilipinas. Itinatag bilang Insular Life Assurance, Co, Ltd. Sa Maynila, 25 Nobyembre 1910. Antonio Ma. Barreto, unang pangulo. Unang opisina, Lack & Davis Bldg., Echague, Santa Cruz, Maynila. Nagkaroon ng sariling gusali, Plaza Moraga, Binondo, 1931. Nagbukas ng Sangay, Honolulu, 1934. Lungsod ng Cebu, unang tanggapang pangdistrito nito, 1938. Sinakop ang Filipinas Life Assurance Co., 1943. Nagpatuloy ang operasyon noong Ikalawang Digmaang Pandaigdig, 1941-1945. Sinakop ang [...] Pagsasaka at Komersiyo hanggang sa pagsiklab ng Ikalawang Digmaang Pandaigdig. Tagapangalaga ng Malasariling Pamahalaan na may lubos na kapangyarihan bilang Pangulo mula 19 Pebrero 1942 hanggang nang siya ay madakip ng mga Hapon sa Carcar, Cebu, 11 Abril 1942. Binaril sa harap ng kanyang anak na si Pepito sa Malabang, Lanao noong 2 Mayo 1942 dahil sa kanyang pagtangging makiisa sa hukbong imperyal ng Hapon. | [...] | Rotary Club of Manila Marker | NCR | Manila | Metro Manila | Historical Marker, NHCP | Marker Text:    Rotary Club of Manila    Ang unang club sa Pilipinas at sa Asya. Itinatag ni Leon Lambert at ng apat na iba pang Amerikano, 1919. Mula sa 38 orihinal ng mga kasapi. Ginanap ang unang pagpupulong sa Fiesta Pavilion ng Manila Hotel, Enero 29, 1919. Itinatag ang unang Daughter-Club sa Cebu, 1932; ang unang Daughter-Club sa ibayong dagat, sa Guam, 1939. Naging unang pilipinong Pangulo si Arsenio",
+            "score": 0.004520818,
+            "raw_content": null,
+            "id": "2cc215-03"
+          },
+          {
+            "url": "https://www.inquirer.net/article-index?d=2021-01-14",
+            "title": "Article Index",
+            "content": "Pope Francis, Pope Emeritus Benedict XVI nabigyan na ng bakuna vs COVID-19 6 years ago; Mayor Sara, hindi tatakbo bilang pangulo – Pres. Duterte 6 years ago",
+            "score": 0.004198795,
+            "raw_content": null,
+            "id": "d67382-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "8acaa3cb-ac96-411c-9070-cc8d78bb5e1e"
+      }
+    },
+    "9627a2548e7661d106ca50a1c2c7d16b351a24fa9b4b2685d3f9016583cc5814": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"Wala sa mga ibinigay na ebidensya ang nagbanggit kung nagbigay ba ng libreng bakuna ang Department of Health (DOH) sa Cebu City noong Nobyembre 5, 2026.\",\n  \"raw_confidence\": 1,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3tLf8UCpyN4qkc0BgT+6XbOPuWe++bBSIbbjHVKrkpcLX7mTue2vooVwwnq13t9RBgbvE5a+LrGQkcdhnxZOI/wFS2hKuhP/rvMYbOWvImaJbK5AVad7BbZFDx0+Yk3I8sJybX8upxcyuiIvMTU5fQuRy2Upyg1dK57Dw29nFWEr5l1U4F5sjuKS4kMOHGl"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 1486,
+          "candidatesTokenCount": 88,
+          "totalTokenCount": 1574,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1486
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "3C4Na83wGvWz1e8PwoOlkAU"
+      }
+    },
+    "5e4e20350e65f1c4ba7b14b911e6fcd23aee93995b785da515748442e26b9333": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Comelec opened voter registration in Manila on October 1, 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.rappler.com/philippines/elections/local-vote-voter-registration-2028-frequently-asked-questions",
+            "title": "[Local Vote] Voter registration for 2028: Answers to your common questions",
+            "content": "The voter registration, which reopened on November 10, 2026, will close by end of day on July 30, 2027.\n\nThat’s a good eight months and 20 days, so I hope we can avoid any last-minute rush and, with it, the usually unfair criticism against the Comelec and its processes.\n\n##### What is the schedule during the voter registration period?\n\nRegistration days are from Tuesday to Friday, 8 am to 5 pm. [...] - The voter registration for the 2028 elections in the Philippines reopened on November 10, 2026, and will close on July 30, 2027, with registration available from Tuesday to Friday and select Saturdays and holidays.\n- Eligible voters must be Filipino citizens, at least 18 years old by election day, and residents of the Philippines and their locality for specified durations, while certain individuals, such as those convicted of serious crimes, are disqualified from registering. [...] - On November 24, a Comelec team will be at the Far Eastern University’s (FEU) Manila campus. The registration will be for FEU students only, from 8 am to 5 pm.\n  - You can check future SRAP locations and dates here.",
+            "score": 0.30642325,
+            "raw_content": null,
+            "id": "baec95-00"
+          },
+          {
+            "url": "https://pia.gov.ph/news/comelec-resumes-voter-registration-for-2028-polls-on-nov-10",
+            "title": "COMELEC resumes voter registration for 2028 polls on Nov. 10 – Philippine Information Agency",
+            "content": "QUEZON CITY, Nov. 3 (PIA) — The Commission on Elections (COMELEC) will resume voter registration on Nov. 10, 2026, giving prospective voters and registered voters an opportunity to register or update their records ahead of the 2028 National and Local Elections.\n\nThe registration period will run until July 30, 2027, from Tuesdays to Fridays, including Saturdays and holidays when registration activities are scheduled. [...] COMELEC said applicants may register at the Office of the Election Officer, satellite or mall registration sites, through the Register Anywhere Program (RAP), and the Special Register Anywhere Program (SRAP).\n\nThe resumption covers various applications, including registration for first-time voters, transfer of registration records within the locality, reactivation of deactivated records, and change of name or correction of entries. [...] The registration period provides an opportunity for eligible Filipinos to ensure that their voter records are accurate and updated before the next national and local elections.\n\nCOMELEC urged the public to register or update their records early to help ensure their readiness to participate in the 2028 polls. (PIA-NCR/AVS)",
+            "score": 0.2639787,
+            "raw_content": null,
+            "id": "796877-01"
+          },
+          {
+            "url": "https://www.comelec.gov.ph?r=VoterRegistration%2FVoterRegProgSched",
+            "title": "Official COMELEC Website :: Commission on Elections",
+            "content": "The COMELEC Website only uses necessary cookies to improve usability by enabling basic functions, such as page navigation and access to its secure areas. It cannot function properly without these cookies and are therefore necessary for its use.",
+            "score": 0.024516335,
+            "raw_content": null,
+            "id": "cce2c7-02"
+          },
+          {
+            "url": "https://www.comelec.gov.ph?r=VoterRegistration%2FWhatisVoterRegistration%2FVoterRegistrationSchedule",
+            "title": "Official COMELEC Website :: Commission on Elections",
+            "content": "The COMELEC Website only uses necessary cookies to improve usability by enabling basic functions, such as page navigation and access to its secure areas. It cannot function properly without these cookies and are therefore necessary for its use.",
+            "score": 0.024516335,
+            "raw_content": null,
+            "id": "291a2b-03"
+          },
+          {
+            "url": "https://www.comelec.gov.ph?r=home",
+            "title": "Official COMELEC Website :: Commission on Elections",
+            "content": "The COMELEC Website only uses necessary cookies to improve usability by enabling basic functions, such as page navigation and access to its secure areas. It cannot function properly without these cookies and are therefore necessary for its use.",
+            "score": 0.024516335,
+            "raw_content": null,
+            "id": "d9f367-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "2b792ce5-bc73-48c0-825c-0a6035d2ccbe"
+      }
+    },
+    "7fd98b415f4a8fb859ed380ddc937f5557ba06c33afa61b38f247266e769f431": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"contradicted\",\n  \"explanation\": \"The available evidence shows that the Commission on Elections (Comelec) resumed voter registration for the 2028 polls on November 10, 2026, not on October 1, 2026.\",\n  \"raw_confidence\": 0.95,\n  \"citations\": [\n    {\n      \"evidence_id\": \"S1\",\n      \"relevance\": \"contradicting\",\n      \"quote\": \"The voter registration, which reopened on November 10, 2026, will close by end of day on July 30, 2027.\"\n    },\n    {\n      \"evidence_id\": \"S2\",\n      \"relevance\": \"contradicting\",\n      \"quote\": \"The Commission on Elections (COMELEC) will resume voter registration on Nov. 10, 2026, giving prospective voters and registered voters an opportunity to register or update their records ahead of the 2028 National and Local Elections.\"\n    }\n  ]\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3tGDLMZIZI2p9Ys7MUYgG8NCvT6wGgH5Umy02bXErnByNoFZ8paszXduYlQ0og7zE79PZx14bthVi0DCCZRGbwhTRU18QSEhruqaHhgKHfZrEjLG4GdGDo4R0jRiWShxdvpHSlmljurp0rOQUwNrzlkefG1CJsjKBdZhBz6jDTceicWqKSoddIAh6RCEMOZ"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 1224,
+          "candidatesTokenCount": 245,
+          "totalTokenCount": 1469,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1224
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "3i4Na4b1NcaXosUP4NHQ4Ao"
+      }
+    },
+    "9debf4e7de4973b5a43edb1db591373965379eb2ed9aff11f5df0ed615e3cb46": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Inaprubahan ng Senado ang ₱12 billion calamity fund noong Nobyembre 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.philstar.com/headlines/2025/11/26/2489929/p1-trillion-2026-deped-budget-address-learning-crisis",
+            "title": "P1 trillion 2026 DepEd budget to address learning crisis - Philstar.com",
+            "content": "Funding for the Disaster Preparedness and Response Program jumped from P665 million to P3.77 billion to support emergency operations centers",
+            "score": 0.050611433,
+            "raw_content": null,
+            "id": "00451b-00"
+          },
+          {
+            "url": "https://www.gmanetwork.com/news/balitambayan/balita/987248/senado-ni-lockdown-sa-harap-ng-planong-arestuhin-si-sen-bato-dela-rosa/story",
+            "title": "Senado, ni-lockdown sa harap ng planong arestuhin si Sen. Bato dela Rosa | Balitambayan",
+            "content": "Title: Senado, ni-lockdown sa harap ng planong arestuhin si Sen. Bato dela Rosa | Balitambayan\n# Senado, ni-lockdown sa harap ng planong arestuhin si Sen. Bato dela Rosa. Isinailalim sa lockdown ang Senado ngayong Lunes na nagsimula dakong 3:00 pm matapos tangkaing arestuhin ng mga tauhan ng National Bureau of Investigation (NBI) si Senador Ronald “Bato” dela Rosa. Ayon sa ulat ni John Consulta sa GMA News “24 Oras,” sinabing iniutos ng Office of the Senate Sergeant-at-Arms ang lockdown dakong 3:00 pm matapos mabigo ang mga tauhan ng NBI na dakpin si dela Rosa. \"We want to restore order here in the Senate,\" sabi ng bagong Senate President na si Alan Peter Cayetano. Matapos na hindi pumasok sa Senado mula noong nakaraang Nobyembre, muling nagpakita sa plenaryo si Dela Rosa ngayong Lunes. Hindi siya dumalo sa mga sesyon ng Senado dahil sa mga ulat na naglabas umano ang International Criminal Court (ICC) ng warrant of arrest laban sa kaniya. Kaugnay ito ng kaniyang pagkakasangkot sa kontrobersyal na war on drugs noong administrasyon ni dating Pangulong Rodrigo Duterte, kung saan nagsilbing PNP Chief noon si dela Rosa. Makikita sa CCTV footage ng Senado na sinubukan ng mga tauhan ng NBI na harangin si Dela Rosa sa pagpasok sa gusali. Makikita na tumatakbo paakyat ng hagdan si Dela Rosa at ilang lalaki ang humahabol sa kaniya.. Nagpatuloy ang habulan mula sa mga pasilyo hanggang sa fire exit ng Senado. Sa isang pagkakataon, nadapa si dela Rosa sa hagdan habang hinahabol ng mga ahente ng NBI. Nakarating si dela Rosa sa plenary session at bumoto para kay Cayetano, na pumalit kay Senador Vicente Sotto III, bilang lider ng kapulungan. Pinatawan naman ng contempt at iniutos na manatili sa loob ng gusali ng Senad ang mga tauhan ng NBI na humabol kay dela Rosa. Inaprubahan din ng Senado ang mosyon na isailalim si Dela Rosa sa protective custody ng kapulungan. May mga pulis din na dumating sa Senado at binantayan ang gate ng kapulungan. ### ICC arrest warrant vs Sen. Bato Dela Rosa, isisilbi ng NBI kaya nasa Senado, ayon kay Trillanes. ### Bong Go, sunod kay Bato dela Rosa na iisyuhan ng ICC arrest warrant, ayon kay Trillanes. De Lima at Trillanes, inaresto noon sa Senado; pero giit ni Padilla, iba ang sitwasyon kay Dela Rosa.",
+            "score": 0.03061778,
+            "raw_content": null,
+            "id": "2aceab-01"
+          },
+          {
+            "url": "https://newsinfo.inquirer.net/708247/full-text-president-aquinos-2015-state-of-the-nation-address",
+            "title": "FULL TEXT: President Aquino’s 2015 State of the Nation Address",
+            "content": "These were the headlines that greeted us every time we had breakfast in the years before we came into office. The moment we assumed the presidency, we began to unearth anomaly after anomaly. In my previous SONAs, I have already mentioned some of them: In the National Food Authority, they allowed the debt to bloat from P12.3 billion pesos in 2001, to P176.8 billion in June 2010. Even worse: they continued to import rice, only to have it rot in warehouses. In PAGCOR, a billion pesos went to [...] Ito po ang mga headline na araw-araw nating inalmusal bago tayo manungkulan. Pag-upo naman natin sa puwesto, sunod-sunod nating nadiskubre ang kalokohan ng ating pinalitan. Nabanggit ko na po sa mga nakaraang SONA: Sa NFA, pinalobo ang utang mula 12.3 billion pesos noong 2001, patungong 176.8 billion pesos noong Hunyo 2010. Sinabayan ito ng sobra-sobrang pag-angkat ng bigas na nabulok lang sa kamalig. Sa PAGCOR, isang bilyong piso para sa kape. Sa MWSS: Patong-patong na pabonus. Sa Laguna Lake: [...] There have also been times when assistance was not only denied; roadblocks were also put in our path by officials on the local level. For example, there was an area devastated by a calamity. We went there as soon as possible; I was greeted by the Congressman and the Mayor, but it was the City Administrator and Vice Mayor who spoke with me. We told them: The DPWH has the necessary equipment, and we are ready to put up temporary shelters; all we need is land on which to construct them. Their",
+            "score": 0.022542967,
+            "raw_content": null,
+            "id": "8b6fa1-02"
+          },
+          {
+            "url": "https://www.philstar.com/bansa/2025/08/06/2463381/trust-rating-ng-senado-bagsak-octa",
+            "title": "Trust rating ng Senado, bagsak! - OCTA | Pilipino Star Ngayon",
+            "content": "Title: Trust rating ng Senado, bagsak! - OCTA | Pilipino Star Ngayon\n# Trust rating ng Senado, bagsak! MANILA, Philippines — Bagsak ang trust at performance ratings ng Senado sa ikalawang quarter ng Tugon ng Masa (TNM) survey ng OCTA Research na isinagawa noong Hulyo 12 hanggang 17. Ayon sa OCTA, nasa 49% lamang ang trust rating ng Senado noong Hulyo, mas mababa sa 57% noong Nobyembre 2024. Lumagapak din ang performance rating ng Senado mula sa 53% at naging 47% na lamang. Samantala, tumaas naman ang ratings ng Kamara sa 57% noong Hul­yo, mas mataas sa 49% noong Nobyembre 2024. Tumaas din sa 55% ang performance rating ng Kamara sa nasabing buwan kumpara sa 47% noong nakaraang TNM survey. Cobra at 20: Honoring the âliwanagâ and winning spirit of the Filipinos. ### Cobra at 20: Honoring the ‘liwanag’ and winning spirit of the Filipinos. ### How an office ‘salad’ joke led to a smarter way to fund an MBA. #### Pangulong Marcos tumaas trust, performance; VP Sara bumaba. #### Pangulong Marcos, sinuri implementasyon ng Service Contracting Program sa Quezon City. Pangulong Marcos tiniyak na maiuuwi si Zaldy Co. ## Pangulong Marcos tiniyak na maiuuwi si Zaldy Co. Remulla, Trillanes, AMLC haharap sa VP Sara impeachment. ## Remulla, Trillanes, AMLC haharap sa VP Sara impeachment. PANOORIN: Dizon inaabangan na ang pagbalik ni Zaldy Co sa Pilipinas. ## PANOORIN: Dizon inaabangan na ang pagbalik ni Zaldy Co sa Pilipinas. Performance ratings: Marcos up, VP down in OCTA poll. ## Performance ratings: Marcos up, VP down in OCTA poll. Marcos regains majority ratings as Duterte slips in OCTA poll. ## Marcos regains majority ratings as Duterte slips in OCTA poll. #### BONGBONG MARCOSFERDINAND MARCOS JR.INDAY SARA DUTERTE. Performance ratings: Marcos up, VP down in OCTA poll. ## Performance ratings: Marcos up, VP down in OCTA poll. Marcos regains majority ratings as Duterte slips in OCTA poll. ## Marcos regains majority ratings as Duterte slips in OCTA poll. Yes  No    X    Login  Philstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace. Get Updated: Signup for the News Round now  E-mail Address:  Password  REMEMBER ME FORGOT PASSWORD? Philstar.com is one of the most vibrant, opinionated, discerning communities of readers on cyberspace.",
+            "score": 0.014785407,
+            "raw_content": null,
+            "id": "28b464-03"
+          },
+          {
+            "url": "https://www.inquirer.net/article-index?d=2019-01-23",
+            "title": "Article Index - Inquirer.net",
+            "content": "Pagbaba ng edad ng criminal liability inaprubahan ng Kamara, pero ibababa sa 12 hindi 9 8 years ago; Medical marijuana pasado na sa ikalawang pagbasa 8 years",
+            "score": 0.0022783307,
+            "raw_content": null,
+            "id": "2ffa49-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "437704e6-f546-4e1b-830d-9e2be6dd89a8"
+      }
+    },
+    "d5a0d004984022b9af88ab15f6c601f6caebaae6f5388efa7358457e98a39065": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"Walang sapat na ebidensya o dokumento sa mga ibinigay na ulat na nagpapatunay o nagpabulaan kung inaprubahan ng Senado ang ₱12 billion calamity fund noong Nobyembre 2026.\",\n  \"raw_confidence\": 1,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3tUvYs1akd3tQkgIsy7E8P8Ue3Jcxyo9WNn0AHHMvHRLiBQE2qKxBzcSgZiix3YrZAbvSRdt/oKBWeVBA20P0+uIHjQrMmnNKi/DlWynJzAu26aD23HeSuixYsedXPk6GimD5KJRPcrBbqrTfsYzY96S7e4P4eMT3cr8FRu6jKgqkhoCMjuv2x7H3/CMG3q"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 2339,
+          "candidatesTokenCount": 93,
+          "totalTokenCount": 2432,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 2339
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "4S4Na5egDbWWosUP--_ZiA8"
+      }
+    },
+    "d08867d4cdb9300f077db8dabc04bb99aa56861bdc7b80500e62f43ec95c2af3": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "DSWD is giving ₱10,000 student cash aid in Makati on November 20, 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://fo10.dswd.gov.ph/services/assistance-in-crisis-situation/to-individuals",
+            "title": "To Individuals | DSWD Field Office X Official Website",
+            "content": "The Social Worker and/or the authorized personnel may recommend assistance beyond Php10,000 but not to exceed Php25,000, subject to availability of funds and the approval of the Regional Director of the PSB or the delegated office for the DSWD Central Office. [...] Financial assistance amounting to not more than Php5,000 may be released immediately in the form of cash to the beneficiary, duly approved by the head of the CIU in the Central Office (Manila), Field Offices, or the SWAD team leader at the satellite office. [...] Assistance amounting to more than Php5,000 but not to exceed to Php10,000 shall be approved by the Assistant Bureau Director (ABD) of Protective Services Bureau (PSB) or the delegated office in the Central Office or the Assistant Regional Director (ARD) of the Field Offices. Amount of assistance beyond Php5,000.00 will be released through the issuance of a Guarantee Letter to service providers such as transport companies, medical institutions, pharmacies, funeral services, etc., or by check to",
+            "score": 0.2354598,
+            "raw_content": null,
+            "id": "3b1380-00"
+          },
+          {
+            "url": "https://www.philstar.com/headlines/2022/08/22/2204317/dswd-adapt-after-chaotic-first-day-student-aid-distribution",
+            "title": "DSWD to 'adapt' after chaotic first day of student aid distribution | Philstar.com",
+            "content": "\"Unfortunately, everyone came the first day...The problem that we saw there was that we opened up this ayuda, this cash assistance, because before, the DSWD was giving it out but only to limited individuals and beneficiaries,\" he said.\n\nLabor group Partido Manggagawa on Monday said that targeted aid will always be prone to \"administrative gridlock if not chaos\" as it pushed for more accessible and more long-term social protections. [...] Speaking on CNN Philippines' \"The Source\", Social Welfare Secretary Erwin Tulfo said the DSWD is hoping to tap local government units and considering use of an alphabetical list for the payouts.\n\nREAD: Filipino students return to in-person classes after 2 years of distance learning [...] # DSWD to 'adapt' after chaotic first day of student aid distribution\n\nDSWD to 'adapt' after chaotic first day of student aid distribution\n\nMANILA, Philippines — After crowding and long lines during the payout of cash aid last Saturday, the Department of Social Welfare and Development said it will adjust how it will distribute money for indigent students over the next six weekends.",
+            "score": 0.23423143,
+            "raw_content": null,
+            "id": "f02aed-01"
+          },
+          {
+            "url": "https://bangsamoro.gov.ph/llms.txt",
+            "title": "llms.txt",
+            "content": "- ISABELA CITY, Basilan — Pitumpung dating combatant sa Basilan ang nakatanggap ng tulong pinansyal at lumahok sa isang peacebuilding training na inorganisa ng Ministry of Public Order and Safety (MPOS) noong Hunyo 11–12, sa Querexeta Formation Center sa lungsod na ito. Ang bawat kalahok ay tumanggap ng P10,000 na tulong pinansyal bilang suporta sa kanilang - \\951 indigent students in Lanao del Sur receive cash aid from MSSD - MARAWI CITY — A total of 951 indigent students in Lanao del Sur [...] in this city. Each participant received P10,000 in cash aid to support their livelihood and reintegration into society. The - \\CM Macacua administers oath to newly elected Tawi-Tawi officials, calls for unity beyond politics - BONGAO, Tawi-Tawi — Bangsamoro Chief Minister Abdulraof Macacua administered the oath of office to the newly elected officials of Tawi-Tawi on Tuesday, June 24, urging them to serve as pillars of peace and development in the Bangsamoro region. Re-elected Governor Yshmael [...] 23 to 27, 2026. Beneficiaries were granted aid ranging from P10,000 to P50,000, depending - \\OCM-MRP releases cash aid to non-Kathanor IDPs in Marawi - A beneficiary receives and documents his P5,000 financial assistance during the Marawi Rehabilitation Program (MRP) payout for non-Kathanor IDPs, conducted in partnership with the Ministry of Social Services and Development (MSSD) in Marawi City. (Mubarak Limug/BIO) MARAWI CITY, Lanao del Sur — The Office of the Chief Minister’s Marawi",
+            "score": 0.09186979,
+            "raw_content": null,
+            "id": "98a7ad-02"
+          },
+          {
+            "url": "https://www.sss.gov.ph/wp-content/uploads/2024/10/2022-SSS-Annual-Report-Final.pdf",
+            "title": "about the cover mission vision",
+            "content": "SHARING POSITIVITIESSS – Gathers feedback, comments or shared experiences of employees on a specific theme or subject. Among the volunteer activities organized by the HRSD through the years include: CHRISTMAS DONATION DRIVE – Held in coordination with the SSS Volunteer Group, the HRSD spearheaded the 2022 Christmas Outreach Activity that was conducted simultaneously nationwide. Both in-kind and cash donations from officials and employees were turned over to chosen DSWD-accredited charitable [...] B. FERNANDEZ Parañaque-Tambo Branch FE MARIE S. FERNANDEZ-GERALDO Las Piñas Branch CATHERINE T. GOMEZ Alabang-Zapote Branch VERONICA G. LOGRONIO Taguig-Gate 3 Branch ROWELA CRISTINA R. MACASADIA Alabang-Muntinlupa Branch RHUENA ANNE MARIE C. OCAMPO Parañaque Branch AILEEN B. PERUCHO Makati-Guadalupe Branch HOECHST R. POTATO Makati-J.P. Rizal Branch ROMEO F. VALE Taguig Branch NCR WEST DIVISION JOSEPHINE D. ANG Pasay-Taft Branch LAZARO D. CANLAS Binondo Branch DANIEL T. CAPUT Pasay-CCP Complex [...] Staff Support to Directors The members of the SSC have reasonable support staff and office facilities stationed at SSS Main Office, East Ave., QC and at SSS Bldg., Ayala Ave. corner Rufino St., Makati City CSR Principles Statement of Corporate Social Responsibility and Relations with Stakeholders is provided under the Manual of Corporate Governance for the SSS as approved by the SSC in its Resolution No. 898-s.2013 dated November 27, 2013 92 SSS 2022 ANNUAL REPORT 1. Additional objective :",
+            "score": 0.051749542,
+            "raw_content": null,
+            "id": "2ade92-03"
+          },
+          {
+            "url": "https://ppdo.ormindoro.gov.ph/wp-content/uploads/2026/08/PGOM-AR-2025-Consolidated-1.pdf",
+            "title": "ANNUAL ACCOMPLISHMENT REPORT 2025",
+            "content": "Program (Broiler Project) e) Established Duck Layer Enterprise in PVLECs i.e. selling of fresh eggs, hatching of fertile eggs, and salted egg production f) Facilitated procurement (on-going) of 30 breeder gilts and initial validation of recipients as part of Swine Industry Rehabilitation and Recovery Program 1. Hagupit Farmers Association, Bongabong (20 heifers/1bull) 2. SAMASABALATASAN Cooperative, Balatasan, Bulalacao (20 heifers/1bull) g) Conducted five trainings under the DSWD Sustainable [...]  Housing Project. Refunds for the ₱10,000.00 earnest money and full payments are now being processed in accordance with legal provisions. As of this date, 13 out of the 164 reservations have already been refunded.  Employee of the Month Citation (January-May, July-November 2025). Following an extensive deliberation process, the Provincial Government of Oriental Mindoro (PGOM) recognized 10 employees from various departments for their outstanding and exemplary contributions as public servants. [...] 21, 2025 493 495 (including 2 scheduled on November 20) 485 10 3 Total 994 990 973 17 4 PPESO, 2025 Mr. Antonio M. Magnaye, Jr. PGDH – PESO Manager, supervises the conduct of Department of Foreign Affair Passport on Wheels at CitiMall, Ilaya, Calapan City on November 21, 2025 b) Migrant Welfare Services 1. Provision of Financial Assistance to OFWs  29 repatriated/distressed OFWs provided financial assistance 2. Provision of Financial Assistance to OFWs  68 OFWs and members of OFW family",
+            "score": 0.02920129,
+            "raw_content": null,
+            "id": "b54b6f-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "039fd800-af5f-4dae-ac7f-50fbb40141ff"
+      }
+    },
+    "f35f5356c0365ad749d0596ae2a296aa0a8b45a0c0781241df4765eb52a22ce4": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"There is no available evidence in the provided sources mentioning a DSWD student cash aid distribution in Makati on November 20, 2026. Therefore, the claim cannot be verified.\",\n  \"raw_confidence\": 1,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3tuBx2BEdXi3vQBDx8s4DB1GcPy493Cw84ZJm8Ek+jwxptA9GJT08KqOpiF85oUc/Y/4XnUY9fK4yvMTyJduBfshndHN3VybJTqyabfC9j5sA1XDGXs8Dsvkl7HjwwOvfTOCaTY6m0WXiLDOX7rH9qRfG21s/4XT00G0iDPOkEwCcoZai1LLo2oD56c+XOv"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 2361,
+          "candidatesTokenCount": 77,
+          "totalTokenCount": 2438,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 2361
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "4y4Na6vRHNby2roP8vu3wAM"
+      }
+    },
+    "aff85db30766fdecde9d67c728c154bd0d4ab8ee9fad1bd9e9126432b32e2ba0": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "May libreng ₱5,000 ayuda ang DSWD sa Pasig sa Nov 22",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://eclips.senate.gov.ph/nation",
+            "title": "eClips Senate News Updates",
+            "content": "observers View More March 23, 2026 LTO: No vehicle registration fee hike View More March 23, 2026 P5,000 aid for other Metro Manila PUV drivers coming this week – DSWD View More March 23, 2026 PUVs, cargo trucks to enjoy toll rebates at SLEX, STAR Tollway starting March 23 View More March 23, 2026 Oil from India to bolster local reserves — DOE View More March 23, 2026 Department of Agriculture to release P5,000 fuel aid to mechanized farmers View More March 19, 2026 Comelec clears Marcoleta; [...] 6, 2025 Despite significant hikes in DPWH disaster-related funding, disaster impact remain high — UP-NCPAG View More October 6, 2025 Relief, recovery efforts intensify as Cebu quake death toll rises to 71 View More October 6, 2025 Central Luzon hit hard by 'Paolo' floods View More October 6, 2025 DSWD secures P625M fund for disaster, relief programs View More October 6, 2025 ‘Ayuda breeds dependency’ View More October 6, 2025 Case buildup in DOH corruption begins View More October 6, 2025 [...] evaluates proposed retirement age extension View More October 26, 2026 LTO launches safe travel drive for All Saints’ Day View More October 26, 2026 Motorcycle taxi riders’ group appeals for legal recognition View More October 26, 2026 DOH sees slight increase in influenza-like illnesses View More October 22, 2026 P397-M ‘duplicate’ payments found in DSWD ‘ayuda’ scheme View More October 22, 2026 COA notes P242-M idled equipment for still-unfinished gov’t hospitals View More October 22, 2026",
+            "score": 0.3733045,
+            "raw_content": null,
+            "id": "ff3705-00"
+          },
+          {
+            "url": "https://dict.gov.ph/news-and-updates/26376",
+            "title": "DICT Pinabilis ang Fuel Subsidy para sa PEMEDES Riders sa QC",
+            "content": "Department of Social Welfare and Development (DSWD), Quezon City ang makakatanggap ng ₱5,000 cash relief assistance sa March 26, 27, at 30 sa",
+            "score": 0.338405,
+            "raw_content": null,
+            "id": "d45ae5-01"
+          },
+          {
+            "url": "https://dict.gov.ph/news-and-updates/25716",
+            "title": "Bayanihan SIM Reaches More Filipinos",
+            "content": "Beneficiaries under the Department of Social Welfare and Development (DSWD) 4Ps program also continue to receive support, currently totaling 102",
+            "score": 0.14282864,
+            "raw_content": null,
+            "id": "837d43-02"
+          },
+          {
+            "url": "https://www.sss.gov.ph/unemployment-benefit",
+            "title": "Unemployment Benefit | Republic of the Philippines Social Security System",
+            "content": "Mahirap mawalan ng trabaho kaya’t malaking bagay ang SSS Unemployment Benefit!\n\nEligibility Requirements\n\nPrescriptive Period\n\nLimitations\n\nCases for Deduction of Unemployment Benefit\n\nHow to Apply\n\n# Definition\n\nA cash benefit granted to covered employees, including Kasambahays, and Overseas Filipino Workers who are involuntarily separated from employment and have satisfied the eligibility requirements.\n\n# Eligibility Requirements [...] # How to Apply\n\nClaims for Unemployment Benefit must be filed online through the member’s My.SSS account.\n\nPrerequisites for online filing:\n\n1. Registered account in the My.SSS Portal of the SSS website.\n2. UMID card enrolled as ATM or an approved Disbursement Account enrolled in the Disbursement Account Enrollment Module (DAEM) of the My.SSS Portal.\n\nSee also How to file an Unemployment Benefit online [...] # Limitations\n\nA. An employee who is involuntarily separated can only claim unemployment benefit once every three (3) years starting from the date of involuntary separation.\n\nB. In case of concurrence of two (2) or more compensable contingencies within the same compensable period, only the highest benefit shall be paid.\n\n# Cases for Deduction of Unemployment Benefit",
+            "score": 0.03038675,
+            "raw_content": null,
+            "id": "d73d53-03"
+          },
+          {
+            "url": "https://dict.gov.ph/news-and-updates/26009",
+            "title": "Official Statement from the Department of Information and ...",
+            "content": "DICT at DOF, Nananawagang Tanggalin ang mga Fake News Ukol sa CMEPA: Walang bagong buwis! Ang Kumakalat na Impormasyon ay Peke at Mapanlinlang! Read More.",
+            "score": 0.0032730652,
+            "raw_content": null,
+            "id": "633efe-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "1a633e34-7fdc-4865-bf43-407e4dc137fb"
+      }
+    },
+    "a330abb6a95d433b1aa1bc462a5e8120a461087435cac86d67be0523ef29980e": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"Walang sapat o direktang ebidensya sa mga ibinigay na dokumento na nagpapatunay o nagpapasubali sa pahayag na mayroong libreng 5,000 pisong ayuda ang DSWD sa Pasig sa Nobyembre 22.\",\n  \"raw_confidence\": 0,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3s8bIycdDfzR5giCm/XnxrqmD9+slm4oDQbWQM4sjl9T+fs1gMCbRQsFTjqkDOMUGvWGT61lXQpRfLOvYpbLdjZwBCPP22RVC5cVX43CGKnePOJmzE+COF+iyw2S+1rCXv+Anbu7+BDwvTJVqo+S1L3KFrp+NnwvpLhRF7zj4DoUIV1rOL87rF9QAGxQr6u"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 1413,
+          "candidatesTokenCount": 102,
+          "totalTokenCount": 1515,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1413
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "5S4Na523IpTb9tMPvt-QYQ"
+      }
+    },
+    "3bb5767aa0284eb3d28bc9f6fdc2f1b2405d153c0e3ff098fa9c530113a2420c": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "The BSP stores 400,000 tons of Tallano gold owned by Ferdinand Marcos Sr.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://verafiles.org/articles/vera-files-fact-check-no-tons-of-tallano-gold-allegedly-owned-by-marcoses-in-bsp-storage",
+            "title": "VERA FILES FACT CHECK: No tons of ‘Tallano gold’ allegedly owned by Marcoses in BSP storage - VERA Files",
+            "content": "The first half of the 9-minute video flashed the claim that Marcos Sr. is the “sole owner” of more than 400,000 tons of gold. It was supposedly the commission paid by a wealthy clan known as Tallano. The gold stash is allegedly in the BSP basement.\n\nThe central bank, replying to a netizen query, refuted this falsehood with a May 16 letter response. It said there was “no record” of a “Tallano Gold” in their storage. [...] A video on Facebook (FB) falsely claims that the Bangko Sentral ng Pilipinas (BSP) has in storage tons of gold supposedly owned by the late President Ferdinand Marcos, Sr. The BSP called this a myth.\n\nOn May 25, a false FB video on the supposed gold owned by the Marcoses appeared bearing the title: “MARCOS GOLD & AQUINO CORRUPTION HISTORY, PANOORIN NG (sic) MALAMAN ANG KATOTOHANAN (Watch to learn the truth).” [...] “\\[T]here is no information in the Committee of Seven Report that identifies the alleged ‘Tallano Gold’ as part of the assets and liabilities transferred by the then CBP \\[Central Bank of the Philippines] to BSP upon CBP’s liquidation,” the central bank further added.",
+            "score": 0.8149381,
+            "raw_content": null,
+            "id": "d6ba35-00"
+          },
+          {
+            "url": "https://verafiles.org/articles/vera-files-fact-check-videos-repeat-multiple-false-claims-on-marcos-cases-and-wealth",
+            "title": "VERA FILES FACT CHECK: Videos repeat multiple FALSE claims on Marcos cases and wealth - VERA Files",
+            "content": "Paul G. Levy, a former judge in New Jersey, ordered in September 1986 the return of more than US$1.3 million worth of funds and property to the Philippine government. He ruled that these assets were bought with money stolen from the Philippines.\n\nOn the Marcoses’ 400,000 tons of gold\n\nThe BSP has already denied storing 400,000 tons of gold allegedly owned by the Marcoses. (READ: VERA FILES FACT CHECK: No tons of ‘Tallano gold’ allegedly owned by Marcoses in BSP storage) [...] - The Marcoses were not imprisoned because they proved to courts that they are not guilty of corruption;\n- International courts have ruled in favor of the Marcoses over “accusations” they had ill-gotten wealth;\n- 400,000 tons of gold reserves are hidden at the Bangko Sentral ng Pilipinas (BSP); and\n- Former president Ferdinand Marcos Sr. willed 70% of his wealth to FIlipinos and the remaining 30% to the world. [...] Only 205,238 tons of gold have been mined throughout history, the World Gold Council reported as of January 2022.\n\nOn Marcos giving away wealth to Filipinos and the world",
+            "score": 0.7704648,
+            "raw_content": null,
+            "id": "873d46-01"
+          },
+          {
+            "url": "https://verafiles.org/topic/bsp",
+            "title": "BSP Archives - VERA Files",
+            "content": "A Facebook video claims that the Bangko Sentral ng Pilipinas has in storage tons of gold owned by the late President Ferdinand Marcos, Sr. This is a myth. [...] ## FACT CHECK: Marcos ‘stealing’ PH gold reserves has NO BASIS\n\nSeveral online posts are claiming President Marcos has stolen from the country’s gold reserves. This has NO BASIS.\n\nTry\n\nAng summarized compensation data na ipinakita sa 2023 ROSA ng COA ay \"gross of tax” at hindi net pay, taliwas sa pahayag ni Castro. [...] A YouTube video falsely claims the Bangko Sentral ng Pilipinas newly released a P500 bill bearing the face of former president Ferdinand Marcos Sr.\n\nFB video falsely claimed there's evidence to call the Aquino family “magnanakaw” (thieves) while there is none for the Marcoses. Not true.\n\nIn 2012, the Bangko Sentral ng Pilipinas said images of a P150 banknote with Jose Rizal's face is “fictitious.”",
+            "score": 0.54383254,
+            "raw_content": null,
+            "id": "e37e41-02"
+          },
+          {
+            "url": "https://www.rappler.com/newsbreak/fact-check/no-tallano-gold-stored-in-bsp",
+            "title": "FACT CHECK: No Tallano gold stored in BSP - Rappler",
+            "content": "The Bangko Sentral ng Pilipinas clarifies that it does not have any record of the alleged Tallano gold being kept in its storage facilities.",
+            "score": 0.52991724,
+            "raw_content": null,
+            "id": "901f4b-03"
+          },
+          {
+            "url": "https://verafiles.org/topic/tallano-gold",
+            "title": "tallano gold Archives - VERA Files",
+            "content": "## Pagpapabango sa pangalang Marcos\n\nBago tayo mag-goodbye sa 2023, pag-usapan at suriin muna natin 'yung mga na-fact check mula January hanggang December. Para sa ikalawang serye, alamin ang mga misinformation at disinformation na kumalat sa unang taon ni Pangulong Ferdinand Marcos Jr., kasama ang VERA Files reporters. Pakinggan dito sa ika-31 episode ng What The F?! Podcast.",
+            "score": 0.24131057,
+            "raw_content": null,
+            "id": "d03297-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "bafc89e8-30ff-40f1-8713-218eefa7538b"
+      }
+    },
+    "8fc439bbca4c8f855837d55cf9ed80a0319d6061c9a5d5ac6ca5212fcf2189bf": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"contradicted\",\n  \"explanation\": \"The claim that the Bangko Sentral ng Pilipinas stores 400,000 tons of Tallano gold owned by Ferdinand Marcos Sr. is contradicted by official statements and fact-checks. The BSP has explicitly denied having any record of such gold in its storage facilities. Additionally, fact-checking organizations have noted that the total amount of gold mined throughout all of history is far less than the claimed 400,000 tons.\",\n  \"raw_confidence\": 1,\n  \"citations\": [\n    {\n      \"evidence_id\": \"S1\",\n      \"relevance\": \"contradicting\",\n      \"quote\": \"VERA Files reported that the BSP denied having a record of Tallano gold in its storage. Its fact-check rejected a video alleging that more than 400,000 tons of Marcos-owned gold were kept in the central bank basement.\"\n    },\n    {\n      \"evidence_id\": \"S2\",\n      \"relevance\": \"contradicting\",\n      \"quote\": \"The BSP has already denied storing 400,000 tons of gold allegedly owned by the Marcoses.\"\n    },\n    {\n      \"evidence_id\": \"S4\",\n      \"relevance\": \"contradicting\",\n      \"quote\": \"The Bangko Sentral ng Pilipinas clarifies that it does not have any record of the alleged Tallano gold being kept in its storage facilities.\"\n    }\n  ]\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3va47kUpoDgdgms3GVkZd+2J0CfZ+94iYcUfZ7/3gfD0ESPNAFbwEmmthYOh8QIUMZNUC6/y6+8byf9Gp/zXlKvAJ2MS8W9L64L0iy31hluGkEhmWwyBVw38g7O6rwUELeACEIqzxmYieW4eA5tzXty5+OIlwWBlXyqPKNbKl08jscv3YvBtSyPHTNV5emq"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 1284,
+          "candidatesTokenCount": 339,
+          "totalTokenCount": 1623,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1284
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "5y4Na-mUNo7K2roPwuuBeA"
+      }
+    },
+    "7a96f94b2f8e65756a82ebc49c47e0e7d2a1cd86f0e4b717032a58d42371ed07": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Nakatakda ang libreng sakay sa Cebu City sa buong buwan ng Nobyembre.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.philstar.com/pilipino-star-ngayon/metro/2018/10/29/1864096/lingap-sa-mamamayan-ng-inc-umayuda-sa-maynila",
+            "title": "'Lingap sa Mamamayan' ng INC umayuda sa Maynila - Philstar.com",
+            "content": "Tinapatan ng Department of Transportation (DOTr) ng libreng sakay ang ikinasang transport strike ng grupong Manibela nitong Lunes, Nobyembre 23.",
+            "score": 0.09203286,
+            "raw_content": null,
+            "id": "b72328-00"
+          },
+          {
+            "url": "https://www.philstar.com/headlines/2026/07/27/2545109/full-text-marcos-2026-state-nation-address",
+            "title": "FULL TEXT: Marcos' 2026 State of the Nation Address | Philstar.com",
+            "content": "nating binaba ang sari-saring mga bayarin sa paggamit ng mga pasilidad. Gaya ng terminal fee, landing and take-off fee, harbor fee, anchorage at berthing fee, pati mga storage fee. Halimbawa, sa Cebu Port, naging libre ang terminal fee. [...] ng mga Libreng Sakay, kung saan sinegundahan pa ng ilang mga ahensya ng pamahalaan gamit ang kanilang mga sasakyan. Humalili rin ang DA sa paghatid ng mga kargamento ng produktong agrikultural sa mga sentro ng kalakalan sa buong bansa. [...] Katambal ng paglaban sa katiwalian kaugnay ng mga ghost at substandard na flood control projects, naglunsad din tayo ng Oplan Kontra Baha sa buong bansa. Dito sa Metro Manila, masigasig ang ginagawang paglilinis ng mga estero’t imburnal sa pangunguna ng MMDA. Nakatulong ang mga cash-for-work programs sa malawakang paglilinis ng mahigit dalawandaang estero at waterways mula Luzon hanggang Mindanao — sa Ilocos Sur, Cagayan, CamSur, Negros Occidental, Cebu, Capiz, Iloilo, Lanao Del Norte,",
+            "score": 0.077937685,
+            "raw_content": null,
+            "id": "091d1f-01"
+          },
+          {
+            "url": "https://www.philstar.com/pilipino-star-ngayon/opinyon/2023/09/27/2299305/tungkulin-ng-bawat-qcitizen-ang-pangangalaga-sa-kalikasan",
+            "title": "Tungkulin ng bawat QCitizen ang pangangalaga sa kalikasan",
+            "content": "May plano naman tayong magkaroon ng electric buses para sa ating libreng sakay. Sinimulan na rin natin ang paglalagay ng solar panels sa",
+            "score": 0.07004896,
+            "raw_content": null,
+            "id": "a63b80-02"
+          },
+          {
+            "url": "https://pco.gov.ph/wp-content/uploads/2022/04/20220423-Public-Briefing-LagingHandaPH-hosted-by-Presidential-Communications-Operations-Office-Undersecretary-Rocky-Ignacio.docx.pdf",
+            "title": "Public Briefing #LagingHandaPH HOSTED BY PCOO ...",
+            "content": "Nito pong mga nakaraang buwan o linggo, naging malaking issue ・ we will have about 1,293 cases by middle ng May. Nakikitaan din natin ng pag-",
+            "score": 0.0075479234,
+            "raw_content": null,
+            "id": "5080a9-03"
+          },
+          {
+            "url": "https://www.inquirer.net/article-index?d=2019-06-25",
+            "title": "Article Index - Inquirer.net",
+            "content": "INDEX: ARTICLE INDEX | LATEST STORIES | TODAY'S INQUIRER | HOT READSNEWS Gov't may find it hard to collect from housing beneficiaries.",
+            "score": 0.0030160663,
+            "raw_content": null,
+            "id": "6ff101-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "562f6b1b-2c4b-475e-bd50-375f7c5090f1"
+      }
+    },
+    "7cc89981b8606623e315deb24c8d5725a875a22d14851e1e0d53d92dbad649df": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 429,
+      "body": {
+        "error": {
+          "code": 429,
+          "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 49.655381379s.",
+          "status": "RESOURCE_EXHAUSTED",
+          "details": [
+            {
+              "@type": "type.googleapis.com/google.rpc.Help",
+              "links": [
+                {
+                  "description": "Learn more about Gemini API quotas",
+                  "url": "https://aistudio.google.com/docs/rate-limits"
+                }
+              ]
+            },
+            {
+              "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+              "violations": [
+                {
+                  "description": "Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+                  "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+                  "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                  "quotaDimensions": {
+                    "location": "global",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "quotaValue": "15"
+                }
+              ]
+            },
+            {
+              "@type": "type.googleapis.com/google.rpc.RetryInfo",
+              "retryDelay": "49s"
+            }
+          ]
+        }
+      }
+    },
+    "392d11d3a1ae256ed46bb62d603d516b08f3762c15e4909dd7545b576af1c937": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Comelec opened a satellite hub in Batanes on November 15, 2026.",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://www.rappler.com/philippines/elections/local-vote-voter-registration-2028-frequently-asked-questions",
+            "title": "[Local Vote] Voter registration for 2028: Answers to your common questions",
+            "content": "- Local Comelec offices. They will accommodate you during office hours.\n- Comelec-approved satellite registration sites. These are usually malls or schools in key cities across the country. I will upload lists here once available.\n- Special Register Anytime/Anywhere Program (SRAP) sites. These are select areas where Comelec makes one-time deployments. [...] - Various registration options are available, including local Comelec offices, satellite sites, and special programs, and applicants must provide identification documents or affidavits if they lack ID. [...] If your name is not on the list of deactivated voters, it means your registration is intact. So if you need to transfer or make changes to your record, go to your local Comelec office or to satellite registration sites.\n\n##### What are the requirements for voter registration?",
+            "score": 0.05470151,
+            "raw_content": null,
+            "id": "a63246-00"
+          },
+          {
+            "url": "https://www.comelec.gov.ph?r=ContactInformation%2FFieldOffices%2FRegionalOffices",
+            "title": "Official COMELEC Website :: Commission on Elections",
+            "content": "The COMELEC Website only uses necessary cookies to improve usability by enabling basic functions, such as page navigation and access to its secure areas. It cannot function properly without these cookies and are therefore necessary for its use.",
+            "score": 0.008283626,
+            "raw_content": null,
+            "id": "24f483-01"
+          },
+          {
+            "url": "https://dict.gov.ph/news-and-updates/22730",
+            "title": "Mindanao set for digital leap: DICT kicks off ₱16.1-B National Fiber ...",
+            "content": "DICT Secretary Henry R. Aguda spearheaded the event, emphasizing that the project will deliver over 1,000 kilometers of high-speed, government-",
+            "score": 0.0077555366,
+            "raw_content": null,
+            "id": "1c2c01-02"
+          },
+          {
+            "url": "https://car.dilg.gov.ph/january-15-2026-%F0%9D%90%83%F0%9D%90%88%F0%9D%90%8B%F0%9D%90%86-%F0%9D%90%81%F0%9D%90%9A%F0%9D%90%A0%F0%9D%90%AE%F0%9D%90%A2%F0%9D%90%A8-%F0%9D%90%89%F0%9D%90%A8%F0%9D%90%A2%F0%9D%90%A7",
+            "title": "January 15, 2026 | 𝐃𝐈𝐋𝐆 𝐁𝐚𝐠𝐮𝐢𝐨 𝐉𝐨𝐢𝐧𝐬 𝐂𝐨𝐚𝐜𝐡𝐢𝐧𝐠 𝐒𝐞𝐬𝐬𝐢𝐨𝐧 𝐨𝐧 𝐂𝐡𝐢𝐥𝐝 𝐁𝐮𝐝𝐠𝐞𝐭 𝐓𝐚𝐠𝐠𝐢𝐧𝐠 𝐚𝐧𝐝 𝐓𝐫𝐚𝐜𝐤𝐢𝐧𝐠 - DILG Cordillera Administrative Region",
+            "content": "This activity aims to strengthen the capacity of local government personnel in implementing and institutionalizing CBETT mechanisms, ensuring that child-focused programs, projects, and activities are effectively planned, properly budgeted, and systematically monitored.\n\nJDL [...] January 15, 2026 | 𝐃𝐈𝐋𝐆 𝐁𝐚𝐠𝐮𝐢𝐨 𝐉𝐨𝐢𝐧𝐬 𝐂𝐨𝐚𝐜𝐡𝐢𝐧𝐠 𝐒𝐞𝐬𝐬𝐢𝐨𝐧 𝐨𝐧 𝐂𝐡𝐢𝐥𝐝 𝐁𝐮𝐝𝐠𝐞𝐭 𝐓𝐚𝐠𝐠𝐢𝐧𝐠 𝐚𝐧𝐝 𝐓𝐫𝐚𝐜𝐤𝐢𝐧𝐠\n\nThe Department of the Interior and Local Government – Baguio City Field Office (DILG-BCFO), represented by 𝐋𝐆𝐎𝐎 𝐈𝐈𝐈 𝐒𝐢𝐠𝐟𝐫𝐞𝐝 𝐆. 𝐁𝐮𝐦𝐚𝐧𝐠𝐢𝐥, is participating in the 𝑪𝒐𝒂𝒄𝒉𝒊𝒏𝒈 𝒂𝒏𝒅 𝑴𝒆𝒏𝒕𝒐𝒓𝒊𝒏𝒈 𝑺𝒆𝒔𝒔𝒊𝒐𝒏 𝒐𝒇 𝒕𝒉𝒆 𝑪𝒂𝒑𝒂𝒄𝒊𝒕𝒚-𝑩𝒖𝒊𝒍𝒅𝒊𝒏𝒈 𝑾𝒐𝒓𝒌𝒔𝒉𝒐𝒑 𝒇𝒐𝒓 𝒕𝒉𝒆 𝑪𝒊𝒕𝒚 𝑮𝒐𝒗𝒆𝒓𝒏𝒎𝒆𝒏𝒕 𝒐𝒇 𝑩𝒂𝒈𝒖𝒊𝒐 𝒐𝒏 𝑪𝒉𝒊𝒍𝒅 𝑩𝒖𝒅𝒈𝒆𝒕 𝒂𝒏𝒅 𝑬𝒙𝒑𝒆𝒏𝒅𝒊𝒕𝒖𝒓𝒆 𝑻𝒂𝒈𝒈𝒊𝒏𝒈 𝒂𝒏𝒅 𝑻𝒓𝒂𝒄𝒌𝒊𝒏𝒈 (𝑪𝑩𝑬𝑻𝑻) today, January 15, 2026, at the SP Session Hall, Baguio City Hall.",
+            "score": 0.003869391,
+            "raw_content": null,
+            "id": "9d8fc1-03"
+          },
+          {
+            "url": "https://notices.philgeps.gov.ph/GEPSNONPILOT/Tender/SplashOpportunitiesSearchUI.aspx?menuIndex=3&ClickFrom=OpenOpp&Result=3",
+            "title": "OpportunitiesSearch",
+            "content": "Open Opportunities | Recent Award Wednesday, November 25, 2026 » Help | Open Opportunities Search | Detailed Search | View By Category | View By Agency Search Page 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 of 22 438 opportunities found Publish Closing Title 1 24/11/2026 27/11/2026 08:00 AM REQUEST FOR QUOTATION FOR MEALS AND SNACKS USED OF THE OFFICE OF THE VICE GOVERNOR FOR THE MONTH OF DECEMBER 2026-VGOV , Food Stuff ,PROVINCE OF MAGUINDANAO DEL SUR 2 24/11/2026 27/11/2026 08:00 [...] FOR THE MONTH OF DECEMBER 2026-SP , Office Equipment Supplies and Consumables ,PROVINCE OF MAGUINDANAO DEL SUR 16 24/11/2026 14/12/2026 08:30 AM Construction of Storage Warehouse with Solar Dryer, Brgy. Langkong, Matanog, Mag. del Norte , Construction Projects ,MUNICIPALITY OF MATANOG, MAGUINDANAO 17 24/11/2026 14/12/2026 09:00 AM Construction of Flood Mitigation Drainage System at Sitio Milbang Sapad, Matanog, Mag. del Norte , Construction Projects ,MUNICIPALITY OF MATANOG, MAGUINDANAO 18 [...] 27/11/2026 08:00 AM REQUEST FOR QUOTATION FOR MEALS AND SNACKS USED OF THE OFFICE OF THE VICE GOVERNOR FOR THE MONTH OF DECEMBER 2026-VGOV , Food Stuff ,PROVINCE OF MAGUINDANAO DEL SUR 3 24/11/2026 27/11/2026 08:00 AM REQUEST FOR QUOTATION FOR MEALS AND SNACKS USED OF THE OFFICE OF THE VICE GOVERNOR FOR THE MONTH OF DECEMBER 2026-VGOV , Food Stuff ,PROVINCE OF MAGUINDANAO DEL SUR 4 24/11/2026 27/11/2026 08:00 AM REQUEST FOR QUOTATION FOR MEALS AND SNACKS AND CATERING SERVICES USED OF THE OFFICE",
+            "score": 0.0012113064,
+            "raw_content": null,
+            "id": "827ff0-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "e1afd9ca-0036-40e0-8463-d770d3742cfa"
+      }
+    },
+    "ddaaac7553508c985474bf7aca6405ad7d2f4aa2a67ab2dd17fef798bc3de99c": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 200,
+      "body": {
+        "candidates": [
+          {
+            "content": {
+              "parts": [
+                {
+                  "text": "{\n  \"verdict\": \"insufficient_evidence\",\n  \"explanation\": \"There is no available evidence in the provided sources mentioning the Commission on Elections opening a satellite hub in Batanes on November 15, 2026. Therefore, the claim cannot be verified.\",\n  \"raw_confidence\": 1.0,\n  \"citations\": []\n}",
+                  "thoughtSignature": "EpYBCpMBAVjVB3vZFuLmJOQXeiCec+t1nh7oMxUYsfW88oTHzi8RgWXb8zVDn8XVtIuizF9RR0xibCEDAvEYwvGY7uEO0H5QG1yPGq8RCEy4On39sAEaYnY2oroebZrxh/pGmUSloMCkqZMxXQxrLKWEEiG3TWhnhzLkDelnqBbbEQ1O2begeimBcjUfZasUkxtP6x/77ZWb"
+                }
+              ],
+              "role": "model"
+            },
+            "finishReason": "STOP",
+            "index": 0
+          }
+        ],
+        "usageMetadata": {
+          "promptTokenCount": 1896,
+          "candidatesTokenCount": 81,
+          "totalTokenCount": 1977,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 1896
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "modelVersion": "gemini-3.5-flash-lite",
+        "responseId": "6y4Na73oOJ7p1e8Pr7eikQo"
+      }
+    },
+    "af8bed3c82a6cb9acd369cf73d6134eb8dbbe64496574d3e5b35b0fd9af2db52": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 400,
+      "body": {
+        "detail": {
+          "error": "Query is too long. Max query length is 1500 characters."
+        }
+      }
+    },
+    "aa4de823d8cb50fe5d792936d28f68c8ee5c47d1a318d0a44a536a5b6154bfb6": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 400,
+      "body": {
+        "detail": {
+          "error": "Query is too long. Max query length is 1500 characters."
+        }
+      }
+    },
+    "7ea995671aac9cff894d3e3db73dbd17662fcbcdbd9f07884441ee9cf5bb5835": {
+      "url": "https://api.tavily.com/search",
+      "status_code": 200,
+      "body": {
+        "query": "Patay na patay ako sa kanya",
+        "follow_up_questions": null,
+        "answer": null,
+        "images": [],
+        "results": [
+          {
+            "url": "https://bandera.inquirer.net/280243/juday-umamin-super-crush-noon-si-francis-m-patay-na-patay-ako-sa-kanya",
+            "title": "Juday umamin, super crush noon si Francis M: Patay na patay ako sa ...",
+            "content": "“Oo. Patay na patay ako sa kanya. Kilig na kilig talaga ako sa kanya,” simulang pahayag ng misis ni Ryan Agoncillo.",
+            "score": 0.66225064,
+            "raw_content": null,
+            "id": "8e62d9-00"
+          },
+          {
+            "url": "https://bandera.inquirer.net/326663/nagulat-na-lang-ako-nalaman-ko-na-patay-na-ko",
+            "title": "'Nagulat na lang ako...nalaman kong patay na 'ko!' - Candy Pangilinan",
+            "content": "“Worst sa akin na tsismis, madami e, pero meron akong isa na nagulat na lang ako, patay ako. Nalaman ko na patay ako,” ani Candy. Naging",
+            "score": 0.2899745,
+            "raw_content": null,
+            "id": "d4d825-01"
+          },
+          {
+            "url": "https://bandera.inquirer.net/425890/bini-gwen-nagsalita-na-sa-pagtawag-sa-kanya-ng-patay-gutom-sa-pbb",
+            "title": "BINI Gwen nagsalita na sa pagtawag sa kanya ng patay-gutom sa PBB",
+            "content": "HINDI na masyadong apektado ang member ng BINI na si Gwen Apuli kapag tinatawag siyang “patay-gutom” ng mga bashers.",
+            "score": 0.21436232,
+            "raw_content": null,
+            "id": "5ac608-02"
+          },
+          {
+            "url": "https://bandera.inquirer.net/408044/netizen-awang-awa-sa-gf-na-inaabuso-ng-pamilya-uutang-pa-para-sa-patay",
+            "title": "Netizen awang-awa sa GF na inaabuso, uutang pa para sa patay",
+            "content": "BAD trip ang isang lalaking Facebook user sa pamilya ng kanyang girlfriend dahil feeling niya ay naaabuso na ito nang bonggang-bongga!",
+            "score": 0.114566505,
+            "raw_content": null,
+            "id": "49a03c-03"
+          },
+          {
+            "url": "https://bandera.inquirer.net/398654/sylvia-sanchez-sa-tunay-na-ama-patay-o-buhay-gusto-ko-siyang-makita-2",
+            "title": "Sylvia sa tunay na ama: Patay o buhay, gusto ko siyang makita",
+            "content": "SA wakas, makalipas ang mahabang panahon ay posible nang makita ng premyadong aktres na si Sylvia Sanchez ang kanyang tunay na ama.",
+            "score": 0.083291925,
+            "raw_content": null,
+            "id": "2fb0ff-04"
+          }
+        ],
+        "response_time": 0.0,
+        "request_id": "8ba0f324-e971-4036-8bef-b8c61564043d"
+      }
+    },
+    "4be7c62654c892a42df1fa446f972a30aedb65cc739d7843995e145716dda1fb": {
+      "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+      "status_code": 429,
+      "body": {
+        "error": {
+          "code": 429,
+          "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15, model: gemini-3.5-flash-lite, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\nPlease retry in 44.553996268s.",
+          "status": "RESOURCE_EXHAUSTED",
+          "details": [
+            {
+              "@type": "type.googleapis.com/google.rpc.Help",
+              "links": [
+                {
+                  "description": "Learn more about Gemini API quotas",
+                  "url": "https://aistudio.google.com/docs/rate-limits"
+                }
+              ]
+            },
+            {
+              "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+              "violations": [
+                {
+                  "description": "Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.",
+                  "quotaMetric": "generativelanguage.googleapis.com/generate_content_free_tier_requests",
+                  "quotaId": "GenerateRequestsPerMinutePerProjectPerModel-FreeTier",
+                  "quotaDimensions": {
+                    "location": "global",
+                    "model": "gemini-3.5-flash-lite"
+                  },
+                  "quotaValue": "15"
+                }
+              ]
+            },
+            {
+              "@type": "type.googleapis.com/google.rpc.RetryInfo",
+              "retryDelay": "44s"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -35,6 +35,8 @@ async def main():
             results.append({'case': name, 'expected': expected, 'passed': passed, 'http_status': response.status_code, 'result': data})
             print(json.dumps({'case': name, 'passed': passed, 'verdict': data.get('verdict'),
                               'sources': len(data.get('evidence', [])), 'elapsed_ms': data.get('processing_time_ms'),
+                              'searched_queries': data.get('searched_queries', []),
+                              'closest_matches': data.get('closest_matches', []),
                               'warnings': data.get('warnings', [])}), flush=True)
     output = Path(__file__).resolve().parents[2] / 'test-results' / 'live-api.json'
     output.parent.mkdir(exist_ok=True)

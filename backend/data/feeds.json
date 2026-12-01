@@ -1,0 +1,22 @@
+{
+  "version": "2026-11-30",
+  "note": "Public RSS feeds checked on 2026-11-30 with scripts/check_feeds.py. A feed that stops working is disabled here, never guessed. Outlets without a usable feed (ABS-CBN, PNA, VERA Files, Manila Bulletin, AFP Fact Check) are covered by the live-search fallback.",
+  "feeds": [
+    {"publisher": "philstar.com", "url": "https://www.philstar.com/rss/headlines", "enabled": true},
+    {"publisher": "philstar.com", "url": "https://www.philstar.com/rss/nation", "enabled": true},
+    {"publisher": "gmanetwork.com", "url": "https://data.gmanetwork.com/gno/rss/news/feed.xml", "enabled": true},
+    {"publisher": "gmanetwork.com", "url": "https://data.gmanetwork.com/gno/rss/news/nation/feed.xml", "enabled": true},
+    {"publisher": "inquirer.net", "url": "https://newsinfo.inquirer.net/feed", "enabled": true},
+    {"publisher": "inquirer.net", "url": "https://globalnation.inquirer.net/feed", "enabled": true},
+    {"publisher": "rappler.com", "url": "https://www.rappler.com/feed/", "enabled": true},
+    {"publisher": "rappler.com", "url": "https://www.rappler.com/nation/feed/", "enabled": true},
+    {"publisher": "manilatimes.net", "url": "https://www.manilatimes.net/news/feed/", "enabled": true},
+    {"publisher": "tsek.ph", "url": "https://www.tsek.ph/feed/", "enabled": true},
+    {"publisher": "bworldonline.com", "url": "https://www.bworldonline.com/feed/", "enabled": true},
+    {"publisher": "mindanews.com", "url": "https://www.mindanews.com/feed/", "enabled": true},
+    {"publisher": "abs-cbn.com", "url": "", "enabled": false},
+    {"publisher": "pna.gov.ph", "url": "", "enabled": false},
+    {"publisher": "verafiles.org", "url": "https://verafiles.org/feed", "enabled": false},
+    {"publisher": "factcheck.afp.com", "url": "https://factcheck.afp.com/rss.xml", "enabled": false}
+  ]
+}

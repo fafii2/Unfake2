@@ -1,6 +1,21 @@
 # UnFake — Architecture
 
-## Current v0.4.0 flow
+## Current v0.5.0 flow (headline match first)
+
+```
+selection / paste -> (trusted news site only) page context: address, headline, time, selection-in-article
+  -> POST /api/v1/verifications -> normalize + triage
+  -> HEADLINE MATCH: page article | local headline index (RSS, refreshed every 15 min) | one live search
+       strict matcher: wording + numbers + people + outcome + negation + dates + places + fact-check ratings
+       decisive (reported / supported / altered / fact_check / old) -> answer in about 1 second
+  -> otherwise the pipeline below, with close headlines added as extra evidence
+```
+
+Background: `services/feeds.py` downloads the feeds in `data/feeds.json` into `db/headlines.py`
+(tables `headlines` + `headlines_fts`, `PRAGMA user_version=1`). `GET /health` reports the build version
+and index status; the extension warns when its version differs from the backend's.
+
+## v0.4.0 flow
 
 User action grants activeTab access -> scripts are injected on demand -> local normalization
 and triage -> FastAPI repeats validation -> concurrent SQLite archive and Tavily search ->

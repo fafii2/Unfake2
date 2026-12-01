@@ -1,0 +1,18 @@
+{
+  "version": "2026-12-01",
+  "note": "Kind-specific search queries. A template is used only when every {placeholder} has a value.",
+  "scheduled_class": [
+    "class suspension {place} {date_en}",
+    "walang pasok {place} {date_en}",
+    "LIST class suspensions {date_en}"
+  ],
+  "scheduled_other": [
+    "{terms} {place} {date_en} advisory",
+    "{canonical}"
+  ],
+  "ongoing_state": [
+    "{subject} {terms} latest news",
+    "{canonical}"
+  ],
+  "default": []
+}

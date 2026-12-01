@@ -19,7 +19,7 @@ def test_checkable_short_and_qualified_claims(claim):
 
 
 def test_health_endpoint_and_validation_contract(client):
-    assert client.get('/api/v1/health').json()['version'] == '0.4.1'
+    assert client.get('/api/v1/health').json()['version'] == '0.5.0'
     result = client.post('/api/v1/verify', json={'claim': '', 'input_type': 'text'})
     assert result.status_code == 422
     assert result.json()['error_code'] == 'EMPTY_CLAIM'
@@ -36,7 +36,7 @@ def test_triage_never_retrieves(client, monkeypatch):
 def test_pipeline_deadline(client, monkeypatch):
     import asyncio
     from config import settings
-    async def slow(*args):
+    async def slow(*args, **kwargs):
         await asyncio.sleep(1)
     monkeypatch.setattr(settings, 'VERIFY_TIMEOUT_SECONDS', 0.01)
     monkeypatch.setattr('api.router.retrieve_evidence', slow)

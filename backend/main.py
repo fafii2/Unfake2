@@ -5,19 +5,54 @@ Start the server:
     uvicorn main:app --reload --port 8001
 """
 
+import asyncio
+from contextlib import asynccontextmanager
+import logging
 from fastapi import FastAPI, Request, HTTPException
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse, FileResponse
-import logging
 from fastapi.middleware.cors import CORSMiddleware
 
 from config import settings, BASE_DIR
+from version import APP_VERSION
 from api.router import router as api_router
+from db.headlines import get_headline_index
+from services.embeddings import warm_local_model
+from services.feeds import run_refresher
+from services.retrieval import ensure_archive, ensure_archive_vectors
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    """Start the headline-feed refresher; warm the semantic model and re-embed archive records if needed."""
+    stop_feeds = asyncio.Event()
+    feed_task = None
+    if settings.FEEDS_ENABLED:
+        feed_task = asyncio.create_task(run_refresher(get_headline_index(), stop_feeds))
+    try:
+        arch = await asyncio.to_thread(ensure_archive)
+        if settings.EMBEDDING_PROVIDER == "local":
+            await asyncio.to_thread(warm_local_model)
+        if settings.EMBEDDING_PROVIDER in {"local", "gemini"}:
+            await ensure_archive_vectors(arch)
+    except Exception as exc:
+        logging.getLogger("unfake").warning("Startup semantic warmup skipped (%s).", type(exc).__name__)
+    try:
+        yield
+    finally:
+        stop_feeds.set()
+        if feed_task is not None:
+            try:
+                await asyncio.wait_for(feed_task, timeout=5)
+            except (asyncio.TimeoutError, asyncio.CancelledError):
+                feed_task.cancel()
+
 
 app = FastAPI(
     title="UnFake API",
     description="AI-assisted misinformation verification backend",
-    version="0.4.1",
+    version=APP_VERSION,
+    lifespan=lifespan,
 )
 
 # CORS middleware — allows the browser extension to reach the backend.
@@ -66,7 +101,7 @@ async def unexpected_error(request: Request, exc: Exception):
 @app.get("/")
 async def root():
     """Health check endpoint."""
-    return {"service": "unfake-api", "version": "0.4.1", "status": "running"}
+    return {"service": "unfake-api", "version": APP_VERSION, "status": "running"}
 
 
 @app.get('/demo', include_in_schema=False)

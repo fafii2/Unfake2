@@ -18,6 +18,16 @@ BROADCAST_PREFIXES_REGEX = re.compile(
     re.IGNORECASE,
 )
 
+# News datelines pasted with an article lead: "MANILA, Philippines —", "COTABATO CITY —",
+# "BACOOR, Cavite (PNA) —". Requires an all-caps place word (4+ letters) and an em/en dash or "--",
+# so ordinary claims such as "DOH - ..." are untouched.
+DATELINE_REGEX = re.compile(
+    r"^(?=[A-ZÑ .'’-]*[A-ZÑ]{4})[A-ZÑ][A-ZÑ.'’-]+(?: [A-ZÑ][A-ZÑ.'’-]+){0,3}"
+    r"(?:, ?[A-ZÑ][A-Za-zñÑáéíóú.'’ -]{1,40}?)?"
+    r"(?: ?\([A-Za-z. ]{2,20}\))?"
+    r" ?(?:—|–|--) ?"
+)
+
 # Repeated punctuation: ??? -> ?, !!! -> !, .... -> ...
 REPEATED_QUESTION_REGEX = re.compile(r"\?{2,}")
 REPEATED_EXCLAMATION_REGEX = re.compile(r"!{2,}")
@@ -76,6 +86,8 @@ def strip_leading_bullets_and_prefixes(text: str) -> str:
 
     # Remove broadcast labels like "BREAKING NEWS: "
     text = BROADCAST_PREFIXES_REGEX.sub("", text)
+    # Remove a news dateline ("MANILA, Philippines — ") so it is not mistaken for the claim's place.
+    text = DATELINE_REGEX.sub("", text.strip())
     return text.strip()
 
 

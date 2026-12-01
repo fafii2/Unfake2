@@ -20,5 +20,5 @@ jobs:
       - run: node --test tests/extension.test.cjs
       - run: |
           python -m scripts.generate_client_rules
-          git diff --exit-code -- ../extension/shared/rules.js
+          git diff --exit-code -- ../extension/shared/rules.js ../extension/shared/trusted-domains.js
         working-directory: backend

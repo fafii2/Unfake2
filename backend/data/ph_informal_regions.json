@@ -1,0 +1,138 @@
+{
+  "version": "2026-11-30",
+  "approximate": true,
+  "note": "Approximate informal Philippine regions and major islands used for containment checks only (never overrides PSA PSGC mismatches).",
+  "regions": {
+    "central mindanao": {
+      "name": "Central Mindanao",
+      "approximate": true,
+      "aliases": ["central mindanao", "soccsksargen", "region xii", "region 12"],
+      "contains": [
+        "cotabato", "north cotabato", "south cotabato", "sultan kudarat", "sarangani",
+        "general santos", "gensan", "kidapawan", "koronadal", "tacurong", "maguindanao",
+        "cotabato city"
+      ],
+      "parent_regions": ["mindanao"]
+    },
+    "soccsksargen": {
+      "name": "SOCCSKSARGEN",
+      "approximate": true,
+      "aliases": ["soccsksargen", "region xii", "region 12"],
+      "contains": ["cotabato", "south cotabato", "sultan kudarat", "sarangani", "general santos", "koronadal", "kidapawan", "tacurong"],
+      "parent_regions": ["central mindanao", "mindanao"]
+    },
+    "bangsamoro": {
+      "name": "Bangsamoro",
+      "approximate": true,
+      "aliases": ["bangsamoro", "barmm"],
+      "contains": ["maguindanao", "lanao del sur", "basilan", "sulu", "tawi-tawi", "cotabato city", "marawi", "lamitan", "jolo"],
+      "parent_regions": ["mindanao"]
+    },
+    "mindanao": {
+      "name": "Mindanao",
+      "approximate": true,
+      "aliases": ["mindanao"],
+      "contains": [
+        "central mindanao", "soccsksargen", "bangsamoro", "barmm", "davao", "davao city",
+        "cagayan de oro", "cdo", "zamboanga", "butuan", "iligan", "general santos",
+        "cotabato", "bukidnon", "misamis", "agusan", "surigao", "sultan kudarat",
+        "sarangani", "lanao", "maguindanao", "basilan", "sulu", "tawi-tawi"
+      ],
+      "parent_regions": []
+    },
+    "visayas": {
+      "name": "Visayas",
+      "approximate": true,
+      "aliases": ["visayas", "central visayas", "western visayas", "eastern visayas"],
+      "contains": [
+        "cebu", "cebu city", "iloilo", "iloilo city", "bacolod", "tacloban", "ormoc",
+        "dumaguete", "tagbilaran", "bohol", "leyte", "samar", "negros", "panay", "aklan",
+        "antique", "capiz", "guimaras", "siquijor", "biliran"
+      ],
+      "parent_regions": []
+    },
+    "luzon": {
+      "name": "Luzon",
+      "approximate": true,
+      "aliases": ["luzon", "central luzon", "northern luzon", "southern luzon"],
+      "contains": [
+        "metro manila", "ncr", "manila", "quezon city", "makati", "pasig", "calabarzon",
+        "mimaropa", "bicol", "cordillera", "cavite", "bacoor", "laguna", "batangas",
+        "rizal", "quezon", "bulacan", "malolos", "pampanga", "tarlac", "pangasinan",
+        "dagupan", "ilocos", "cagayan", "isabela", "bataan", "zambales", "nueva ecija",
+        "baguio", "palawan", "mindoro", "albay", "camarines sur", "naga city"
+      ],
+      "parent_regions": []
+    },
+    "bicol": {
+      "name": "Bicol",
+      "approximate": true,
+      "aliases": ["bicol", "bicol region", "region v", "region 5"],
+      "contains": ["albay", "camarines norte", "camarines sur", "catanduanes", "masbate", "sorsogon", "legazpi", "naga city"],
+      "parent_regions": ["luzon"]
+    },
+    "calabarzon": {
+      "name": "Calabarzon",
+      "approximate": true,
+      "aliases": ["calabarzon", "region iv-a", "region 4a"],
+      "contains": ["cavite", "bacoor", "laguna", "batangas", "rizal", "quezon", "lucena", "antipolo", "calamba", "santa rosa", "dasmariñas", "dasmarinas"],
+      "parent_regions": ["luzon"]
+    },
+    "mimaropa": {
+      "name": "Mimaropa",
+      "approximate": true,
+      "aliases": ["mimaropa", "region iv-b", "region 4b"],
+      "contains": ["occidental mindoro", "oriental mindoro", "mindoro", "marinduque", "romblon", "palawan", "puerto princesa", "calapan"],
+      "parent_regions": ["luzon"]
+    },
+    "cordillera": {
+      "name": "Cordillera",
+      "approximate": true,
+      "aliases": ["cordillera", "car", "cordillera administrative region"],
+      "contains": ["abra", "apayao", "benguet", "baguio", "ifugao", "kalinga", "mountain province"],
+      "parent_regions": ["luzon"]
+    },
+    "metro manila": {
+      "name": "Metro Manila",
+      "approximate": true,
+      "aliases": ["metro manila", "ncr", "national capital region"],
+      "contains": ["manila", "quezon city", "qc", "makati", "pasig", "taguig", "caloocan", "las piñas", "las pinas", "parañaque", "paranaque", "mandaluyong", "marikina", "pasay", "muntinlupa", "valenzuela", "malabon", "navotas", "san juan", "pateros"],
+      "parent_regions": ["luzon"]
+    },
+    "mindoro": {
+      "name": "Mindoro",
+      "approximate": true,
+      "aliases": ["mindoro"],
+      "contains": ["occidental mindoro", "oriental mindoro", "calapan", "san jose, occidental mindoro", "mamburao"],
+      "parent_regions": ["mimaropa", "luzon"]
+    },
+    "panay": {
+      "name": "Panay",
+      "approximate": true,
+      "aliases": ["panay", "panay island"],
+      "contains": ["aklan", "antique", "capiz", "iloilo", "iloilo city", "roxas city", "kalibo"],
+      "parent_regions": ["visayas"]
+    },
+    "negros": {
+      "name": "Negros",
+      "approximate": true,
+      "aliases": ["negros", "negros island"],
+      "contains": ["negros occidental", "negros oriental", "bacolod", "dumaguete"],
+      "parent_regions": ["visayas"]
+    },
+    "leyte": {
+      "name": "Leyte",
+      "approximate": true,
+      "aliases": ["leyte"],
+      "contains": ["tacloban", "ormoc", "southern leyte", "maasin"],
+      "parent_regions": ["visayas"]
+    },
+    "samar": {
+      "name": "Samar",
+      "approximate": true,
+      "aliases": ["samar"],
+      "contains": ["catbalogan", "calbayog", "northern samar", "eastern samar", "borongan", "catarman"],
+      "parent_regions": ["visayas"]
+    }
+  }
+}

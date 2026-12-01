@@ -44,6 +44,16 @@ const claim = 'The BSP stores 400,000 tons of Tallano gold owned by Ferdinand Ma
     assert.ok((await page.locator('.unfake-evidence-link').first().getAttribute('href')).startsWith('https://verafiles.org/'));
     await page.screenshot({path:path.join(artifacts,'verification-result.png')});
     console.log('PASS: real extension -> local FastAPI -> SQLite archive -> sourced verdict modal');
+    // Verify Phase G slot checklist, collapsed details, and "Edit assumptions & re-verify" flow.
+    await page.locator('.unfake-slot-checklist').waitFor();
+    assert.ok((await page.locator('.unfake-details').count()) >= 1);
+    assert.equal(await page.locator('.unfake-details').evaluate(d => d.open), false);
+    await page.locator('#unfake-edit-assumptions-btn').click();
+    await page.locator('#unfake-override-place').fill('Manila');
+    await page.locator('#unfake-override-date').fill('2021-01-01');
+    await page.locator('#unfake-reverify-btn').click();
+    await page.locator('.unfake-user-badge').first().waitFor();
+    console.log('PASS: Edit assumptions & re-verify sends overrides and labels user-specified');
     await page.locator('#unfake-close').click();
 
     const rejected = await worker.evaluate(async id => handleVerifyClaim({claim:'In my opinion, adobo is the best dish.',tabId:id},{}), tabId);
@@ -52,11 +62,31 @@ const claim = 'The BSP stores 400,000 tons of Tallano gold owned by Ferdinand Ma
     console.log('PASS: client-side opinion triage rendered in actual page');
     await page.locator('#unfake-close').click();
 
-    // Exercise untrusted provider strings in the actual renderer.
-    await worker.evaluate(async id => chrome.tabs.sendMessage(id,{action:'show_result',result:{status:'completed',verdict:'insufficient_evidence',explanation:'<img src=x onerror=alert(1)>',evidence:[{id:'test',title:'Untrusted title',source_url:'javascript:alert(1)',publisher:'Test',snippet:'<script>window.injected=true</script>',relevance:'contextual'}]}}),tabId);
+    // Exercise untrusted provider strings in ALL Phase G & evidence fields in the actual renderer.
+    await worker.evaluate(async id => chrome.tabs.sendMessage(id,{action:'show_result',result:{
+      status:'completed',
+      verdict:'insufficient_evidence',
+      original_claim:'Marcos patay na',
+      explanation:'<img src=x onerror="window.__xssImg=1">',
+      slot_outcomes:{
+        what:{slot:'what',claim_value:'<script>window.__xss=1</script>',status:'unknown',user_specified:false},
+        where:{slot:'where',claim_value:'javascript:alert(1)',status:'mismatch',user_specified:true},
+        when:{slot:'when',claim_value:'<img src=x onerror=alert(1)>',status:'unknown',user_specified:false},
+        subject:{slot:'subject',claim_value:'<b>Marcos</b>',status:'partial',user_specified:false},
+      },
+      assumptions:[{field:'when',raw:'11/12/2026',resolved:'<script>window.__xss=2</script>',ambiguous:true,note:'<img src=x onerror=alert(2)>',user_specified:false}],
+      searched_queries:['<script>window.__xss=3</script>','javascript:alert(3)'],
+      missing_slots:['<img src=x onerror=alert(4)>'],
+      discarded_summary:{count:1,reasons:['<script>window.__xss=4</script>']},
+      evidence_spans:[{evidence_id:'S1',place:'Manila',place_span:'<img src=x onerror=alert(5)>',event_date:'2026-11-10',event_date_span:'<script>alert(6)</script>',event_type:'event',subject:'Marcos'}],
+      evidence:[{id:'test',title:'<img src=x onerror="window.__xssTitle=1"> Untrusted title',source_url:'javascript:alert(1)',publisher:'Test',snippet:'<script>window.injected=true</script>',relevance:'contextual'}]
+    }}),tabId);
     assert.equal(await page.locator('.unfake-evidence-link').getAttribute('href'),'#');
     assert.equal(await page.locator('#unfake-modal script').count(),0);
-    console.log('PASS: unsafe citation scheme and provider HTML remain inert');
+    assert.equal(await page.locator('#unfake-modal img').count(),0);
+    assert.equal(await page.evaluate(() => Boolean(window.injected || window.__xss || window.__xssImg || window.__xssTitle)), false);
+    assert.ok((await page.locator('.unfake-slot-checklist').innerText()).includes('<script>window.__xss=1</script>'));
+    console.log('PASS: unsafe citation scheme and hostile HTML in Phase G fields remain inert');
     await page.locator('#unfake-close').click();
 
     // Real crop overlay coordinates, offscreen page, local WASM worker, and OCR review.

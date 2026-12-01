@@ -6,8 +6,12 @@ UnFake combines a Chromium Manifest V3 extension with a local FastAPI backend. S
 text or crop a screenshot region, review the extracted claim, and see a verdict with
 dated evidence links on the page you are reading.
 
-## Current build: v0.4.1
+## Current build: v0.5.0
 
+- **Everyday claims:** Taglish, typos and short text are interpreted first ("Checked as: ..." in the popup, editable),
+  then verified against news with kind-specific rules (ongoing states, announcements for a date).
+- **Headline match:** text that matches a headline published by a trusted outlet is answered in
+  about a second ("Matches a published report"), including altered-headline and fact-check detection.
 - Text selection and manual popup input.
 - Local screenshot cropping and Tesseract.js OCR with editable text review.
 - Saved PNG/JPEG/WebP screenshot input, processed locally before text review.
@@ -106,6 +110,12 @@ the visible viewport inside the extension and then crops it; images are not uplo
 the backend. After review, the claim text goes to the local backend. Configured providers
 receive the claim and relevant source excerpts as described in the implementation guide.
 No browsing-history collection, cookie access, or continuous webpage scanning is implemented.
+
+Headline matching: when you verify text selected on a trusted news site, the extension also sends
+that page's address, headline and publication time (and whether your selection is inside the
+article) to your local backend. Nothing is sent for other sites such as Facebook. While it runs,
+the backend downloads public RSS headline feeds of the listed outlets (`backend/data/feeds.json`)
+into a local database; set `FEEDS_ENABLED=false` to turn this off.
 
 Supported, contradicted, mixed, and insufficient-evidence results are assistive assessments.
 Check source dates and context. OCR recognition confidence is separate from calibrated

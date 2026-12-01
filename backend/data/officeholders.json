@@ -1,0 +1,92 @@
+{
+  "as_of_date": "2026-11-30",
+  "source": "Philippine national executive and legislative leadership reference",
+  "entries": {
+    "marcos": {
+      "assumed_name": "Ferdinand Marcos Jr.",
+      "role": "President of the Philippines",
+      "since": "2022-06-30",
+      "search_name": "Ferdinand Marcos Jr.",
+      "candidates": [
+        "Ferdinand Marcos Jr.",
+        "Ferdinand Marcos Sr.",
+        "Imee Marcos",
+        "Imelda Marcos"
+      ],
+      "disambiguators": [
+        "jr", "jr.", "sr", "sr.", "ferdinand", "bongbong", "bbm", "pbbm",
+        "president", "pangulong", "pres.", "imee", "imelda", "sandro",
+        "1989", "1972", "martial law"
+      ],
+      "note": "Bare 'Marcos' could refer to President Ferdinand Marcos Jr., Ferdinand Marcos Sr. (died 1989), or another Marcos family member."
+    },
+    "duterte": {
+      "assumed_name": "Sara Duterte",
+      "role": "Vice President of the Philippines",
+      "since": "2022-06-30",
+      "search_name": "Rodrigo Duterte Sara Duterte",
+      "candidates": [
+        "Sara Duterte",
+        "Rodrigo Duterte",
+        "Sebastian Duterte",
+        "Paolo Duterte"
+      ],
+      "disambiguators": [
+        "rodrigo", "rody", "digong", "sara", "inday", "baste", "sebastian",
+        "paolo", "president", "pangulong", "pres.", "vice president", "vp", "mayor"
+      ],
+      "note": "Bare 'Duterte' could refer to Vice President Sara Duterte, former President Rodrigo Duterte, or another Duterte."
+    },
+    "aquino": {
+      "assumed_name": "Bam Aquino",
+      "role": "Philippine political figure",
+      "since": "2025-06-30",
+      "search_name": "Aquino",
+      "candidates": [
+        "Benigno Aquino III",
+        "Corazon Aquino",
+        "Ninoy Aquino",
+        "Bam Aquino"
+      ],
+      "disambiguators": [
+        "benigno", "noynoy", "pnoy", "corazon", "cory", "ninoy", "bam", "kris",
+        "president", "pangulong", "pres.", "senator", "sen."
+      ],
+      "note": "Bare 'Aquino' could refer to multiple political figures."
+    }
+  },
+  "people": {
+    "sara_duterte": {
+      "canonical": "Sara Duterte",
+      "aliases": ["Sara Duterte", "Sara Z. Duterte", "Sara Duterte-Carpio", "Sara Zimmerman Duterte",
+                  "VP Sara", "Inday Sara", "Vice President Sara", "Vice President Duterte", "VP Duterte",
+                  "Bise Presidente Sara"]
+    },
+    "rodrigo_duterte": {
+      "canonical": "Rodrigo Duterte",
+      "aliases": ["Rodrigo Duterte", "Rodrigo Roa Duterte", "Rody Duterte", "Digong", "Digong Duterte",
+                  "PRRD", "former President Duterte", "former President Rodrigo Duterte", "Tatay Digong"]
+    },
+    "ferdinand_marcos_jr": {
+      "canonical": "Ferdinand Marcos Jr.",
+      "aliases": ["Ferdinand Marcos Jr", "Ferdinand R. Marcos Jr", "Bongbong Marcos", "Bongbong", "BBM", "PBBM",
+                  "President Marcos", "Marcos Jr", "President Ferdinand Marcos Jr", "Pangulong Marcos"]
+    },
+    "ferdinand_marcos_sr": {
+      "canonical": "Ferdinand Marcos Sr.",
+      "aliases": ["Ferdinand Marcos Sr", "Ferdinand E. Marcos Sr", "Marcos Sr", "former President Ferdinand Marcos Sr"]
+    },
+    "imee_marcos": {
+      "canonical": "Imee Marcos",
+      "aliases": ["Imee Marcos", "Senator Imee Marcos", "Sen. Imee", "Senator Imee"]
+    },
+    "bam_aquino": {
+      "canonical": "Bam Aquino",
+      "aliases": ["Bam Aquino", "Paolo Benigno Aquino IV", "Senator Bam Aquino", "Sen. Bam"]
+    },
+    "benigno_aquino_iii": {
+      "canonical": "Benigno Aquino III",
+      "aliases": ["Benigno Aquino III", "Noynoy Aquino", "PNoy", "Noynoy"]
+    }
+  }
+}

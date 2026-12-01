@@ -1,0 +1,528 @@
+[
+  {
+    "id": "art-pangasinan-rice",
+    "url": "https://inquirer.net/synthetic/pangasinan-rice-aid-nov-14-2026",
+    "title": "Libreng bigas ipinamahagi sa Dagupan, Pangasinan noong Nov 14",
+    "publisher": "inquirer.net",
+    "published_date": "2026-11-15",
+    "tier": "national_news",
+    "snippet": "Namigay ng libreng bigas ang lokal na pamahalaan sa Dagupan, Pangasinan noong Nov 14, 2026 para sa mga pamilyang apektado ng bagyo.",
+    "full_text": "Namigay ng libreng bigas ang lokal na pamahalaan sa Dagupan, Pangasinan noong Nov 14, 2026 para sa mga pamilyang apektado ng bagyo. Libu-libong sako ng bigas ang ipinamahagi sa Dagupan City plaza.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-bacoor-rice-2025",
+    "url": "https://pna.gov.ph/synthetic/bacoor-rice-distribution-feb-2025",
+    "title": "Bacoor City distributes free rice packs in February 2025",
+    "publisher": "pna.gov.ph",
+    "published_date": "2025-02-04",
+    "tier": "official_lgu",
+    "snippet": "Bacoor City, Cavite distributed free rice packs to low-income households on February 3, 2025 during a citywide relief activity.",
+    "full_text": "Bacoor City, Cavite distributed free rice packs to low-income households on February 3, 2025 during a citywide relief activity organized by the local government.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-bacoor-vax-nov-2026",
+    "url": "https://gmanetwork.com/synthetic/bacoor-cavite-vaccination-nov-14-2026",
+    "title": "Bacoor Cavite conducts community vaccination drive on Nov 14, 2026",
+    "publisher": "gmanetwork.com",
+    "published_date": "2026-11-14",
+    "tier": "national_news",
+    "snippet": "Bacoor, Cavite held a barangay pet and flu vaccination drive on November 14, 2026 at the city hall grounds.",
+    "full_text": "Bacoor, Cavite held a barangay pet and flu vaccination drive on November 14, 2026 at the city hall grounds. No rice or laptop distribution was announced.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-cebu-medical-oct-2026",
+    "url": "https://philstar.com/synthetic/cebu-medical-mission-oct-20-2026",
+    "title": "Free medical mission draws crowds in Cebu City on October 20, 2026",
+    "publisher": "philstar.com",
+    "published_date": "2026-10-21",
+    "tier": "national_news",
+    "snippet": "Volunteer doctors held a free medical mission in Cebu City on October 20, 2026, serving over 800 residents.",
+    "full_text": "Volunteer doctors held a free medical mission in Cebu City on October 20, 2026, serving over 800 residents in Barangay Lahug.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-pampanga-seeds-nov-2026",
+    "url": "https://gmanetwork.com/synthetic/pampanga-libreng-binhi-nov-2026",
+    "title": "Libreng binhi ipinamigay sa mga magsasaka ng Pampanga",
+    "publisher": "gmanetwork.com",
+    "published_date": "2026-11-29",
+    "tier": "national_news",
+    "snippet": "Nagpamigay ng libreng binhi ang Department of Agriculture sa San Fernando, Pampanga noong Nobyembre 29, 2026.",
+    "full_text": "Nagpamigay ng libreng binhi ang Department of Agriculture sa San Fernando, Pampanga noong Nobyembre 29, 2026 para sa palay farmers.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-qc-suspension-2024",
+    "url": "https://rappler.com/synthetic/quezon-city-class-suspension-jul-2024",
+    "title": "Quezon City suspends classes due to heavy rains in July 2024",
+    "publisher": "rappler.com",
+    "published_date": "2024-07-24",
+    "tier": "national_news",
+    "snippet": "Nagsuspinde ng klase sa Quezon City noong Hulyo 24, 2024 dahil sa malakas na pag-ulan at baha.",
+    "full_text": "Nagsuspinde ng klase sa Quezon City noong Hulyo 24, 2024 dahil sa malakas na pag-ulan at baha mula sa habagat.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-marcos-cabinet-nov-2026",
+    "url": "https://pna.gov.ph/synthetic/marcos-cabinet-meeting-nov-2026",
+    "title": "President Marcos leads Malacañang cabinet briefing on November 29, 2026",
+    "publisher": "pna.gov.ph",
+    "published_date": "2026-11-29",
+    "tier": "official_lgu",
+    "snippet": "President Ferdinand Marcos Jr. is alive and led a cabinet briefing at Malacañang on November 29, 2026; the Presidential Communications Office denied false death rumors.",
+    "full_text": "President Ferdinand Marcos Jr. is alive and led a cabinet briefing at Malacañang on November 29, 2026. The Presidential Communications Office denied false social media claims alleging that Marcos died.",
+    "relevant_for_claims": [
+      "ho-status-marcos-dead"
+    ]
+  },
+  {
+    "id": "art-marcos-death-factcheck",
+    "url": "https://verafiles.org/synthetic/marcos-death-hoax-nov-2026",
+    "title": "FACT CHECK: Posts claiming President Marcos died are false",
+    "publisher": "verafiles.org",
+    "published_date": "2026-11-29",
+    "tier": "fact_checker",
+    "snippet": "VERA Files debunked viral posts saying 'Marcos patay na', confirming President Ferdinand Marcos Jr. appeared publicly at Malacañang on November 29, 2026.",
+    "full_text": "VERA Files debunked viral posts saying 'Marcos patay na', confirming President Ferdinand Marcos Jr. appeared publicly at Malacañang on November 29, 2026. Note that Ferdinand Marcos Sr. died in 1989.",
+    "relevant_for_claims": [
+      "ho-status-marcos-dead"
+    ]
+  },
+  {
+    "id": "art-mayor-delavega-pna",
+    "url": "https://pna.gov.ph/synthetic/mayor-dela-vega-resigned-2026",
+    "title": "San Mateo Mayor Dela Vega officially submits resignation",
+    "publisher": "pna.gov.ph",
+    "published_date": "2026-11-26",
+    "tier": "official_lgu",
+    "snippet": "San Mateo Mayor Antonio Dela Vega officially resigned from office effective November 26, 2026, citing health reasons in a letter to DILG.",
+    "full_text": "San Mateo Mayor Antonio Dela Vega officially resigned from office effective November 26, 2026, citing health reasons in a formal letter received by the DILG.",
+    "relevant_for_claims": [
+      "ho-status-mayor-resigned"
+    ]
+  },
+  {
+    "id": "art-mayor-delavega-rappler",
+    "url": "https://rappler.com/synthetic/mayor-dela-vega-resigns-2026",
+    "title": "Mayor Dela Vega steps down after 4 years in office",
+    "publisher": "rappler.com",
+    "published_date": "2026-11-26",
+    "tier": "national_news",
+    "snippet": "Mayor Antonio Dela Vega resigned on November 26, 2026, according to the San Mateo municipal information office.",
+    "full_text": "Mayor Antonio Dela Vega resigned on November 26, 2026, according to the San Mateo municipal information office.",
+    "relevant_for_claims": [
+      "ho-status-mayor-resigned"
+    ]
+  },
+  {
+    "id": "art-juan-santos-2022",
+    "url": "https://inquirer.net/synthetic/juan-santos-cebu-obituary-2022",
+    "title": "Former Cebu barangay councilor Juan Santos passes away at 78",
+    "publisher": "inquirer.net",
+    "published_date": "2022-05-10",
+    "tier": "national_news",
+    "snippet": "Retired Cebu barangay councilor Juan Santos died on May 9, 2022 at the age of 78, his family confirmed.",
+    "full_text": "Retired Cebu barangay councilor Juan Santos died on May 9, 2022 at the age of 78, his family confirmed.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-sen-villanueva-denial",
+    "url": "https://pna.gov.ph/synthetic/senator-villanueva-denies-rumor-2026",
+    "title": "Senator Villanueva alive, condemns death hoax in Senate session",
+    "publisher": "pna.gov.ph",
+    "published_date": "2026-11-28",
+    "tier": "official_lgu",
+    "snippet": "Senator Villanueva attended the Senate plenary on November 28, 2026 and denied viral rumors claiming he passed away.",
+    "full_text": "Senator Villanueva attended the Senate plenary on November 28, 2026 and denied viral rumors claiming he passed away. Hindi totoo ang kumakalat na balitang pumanaw na siya.",
+    "relevant_for_claims": [
+      "ho-status-senator-denied"
+    ]
+  },
+  {
+    "id": "art-gov-reyes-single",
+    "url": "https://inquirer.net/synthetic/gov-reyes-single-report-2026",
+    "title": "Unconfirmed report circulates on Governor Reyes arrest",
+    "publisher": "inquirer.net",
+    "published_date": "2026-11-29",
+    "tier": "national_news",
+    "snippet": "Police officials have yet to issue a statement after a social post claimed Governor Reyes was arrested yesterday.",
+    "full_text": "Police officials have yet to issue a statement after a social post claimed Governor Reyes was arrested yesterday in Batangas.",
+    "relevant_for_claims": [
+      "ho-status-highstakes-single"
+    ]
+  },
+  {
+    "id": "art-doh-iloilo-vax",
+    "url": "https://doh.gov.ph/synthetic/iloilo-vax-nov-10-2026",
+    "title": "DOH launches vaccination drive in Iloilo City",
+    "publisher": "doh.gov.ph",
+    "published_date": "2026-11-10",
+    "tier": "official_lgu",
+    "snippet": "The Department of Health (DOH) launched a vaccination drive in Iloilo City on November 10, 2026 targeting 15,000 children.",
+    "full_text": "The Department of Health (DOH) launched a vaccination drive in Iloilo City on November 10, 2026 targeting 15,000 children across all city districts.",
+    "relevant_for_claims": [
+      "ho-supported-en-top",
+      "ho-overlength-supported"
+    ]
+  },
+  {
+    "id": "art-cebu-vax-inq",
+    "url": "https://inquirer.net/synthetic/cebu-doh-vax-nov-5-2026",
+    "title": "Libreng bakuna ng DOH inilunsad sa Cebu City",
+    "publisher": "inquirer.net",
+    "published_date": "2026-11-05",
+    "tier": "national_news",
+    "snippet": "Nagbigay ng libreng bakuna ang DOH sa Cebu City noong Nobyembre 5, 2026 sa pakikipagtulungan sa lokal na pamahalaan.",
+    "full_text": "Nagbigay ng libreng bakuna ang DOH sa Cebu City noong Nobyembre 5, 2026 sa pakikipagtulungan sa lokal na pamahalaan.",
+    "relevant_for_claims": [
+      "ho-supported-fil-multi"
+    ]
+  },
+  {
+    "id": "art-cebu-vax-philstar",
+    "url": "https://philstar.com/synthetic/cebu-doh-vax-nov-5-2026",
+    "title": "DOH brings free immunization rollout to Cebu City on Nov 5",
+    "publisher": "philstar.com",
+    "published_date": "2026-11-06",
+    "tier": "national_news",
+    "snippet": "Health workers from DOH administered free vaccines in Cebu City on November 5, 2026.",
+    "full_text": "Health workers from DOH administered free vaccines in Cebu City on November 5, 2026, reaching 4,200 residents.",
+    "relevant_for_claims": [
+      "ho-supported-fil-multi"
+    ]
+  },
+  {
+    "id": "art-comelec-manila",
+    "url": "https://pna.gov.ph/synthetic/comelec-manila-reg-oct-2026",
+    "title": "Comelec opens voter registration in Manila on October 1, 2026",
+    "publisher": "pna.gov.ph",
+    "published_date": "2026-10-01",
+    "tier": "official_lgu",
+    "snippet": "The Commission on Elections (Comelec) opened voter registration in Manila on October 1, 2026 across all six districts.",
+    "full_text": "The Commission on Elections (Comelec) opened voter registration in Manila on October 1, 2026 across all six districts.",
+    "relevant_for_claims": [
+      "ho-supported-en-official"
+    ]
+  },
+  {
+    "id": "art-senate-calamity-rappler",
+    "url": "https://rappler.com/synthetic/senate-12b-calamity-fund-2026",
+    "title": "Senate approves ₱12 billion calamity fund in November 2026",
+    "publisher": "rappler.com",
+    "published_date": "2026-11-18",
+    "tier": "national_news",
+    "snippet": "Inaprubahan ng Senado ang ₱12 billion calamity fund noong Nobyembre 18, 2026 matapos ang sunod-sunod na bagyo.",
+    "full_text": "Inaprubahan ng Senado ang ₱12 billion calamity fund noong Nobyembre 18, 2026 matapos ang sunod-sunod na bagyo sa Luzon.",
+    "relevant_for_claims": [
+      "ho-supported-taglish-multi"
+    ]
+  },
+  {
+    "id": "art-senate-calamity-gma",
+    "url": "https://gmanetwork.com/synthetic/senate-12b-calamity-fund-2026",
+    "title": "Senado lusot na ang ₱12-B calamity fund ngayong Nobyembre 2026",
+    "publisher": "gmanetwork.com",
+    "published_date": "2026-11-18",
+    "tier": "national_news",
+    "snippet": "The Philippine Senate approved the ₱12 billion supplemental calamity fund in November 2026.",
+    "full_text": "The Philippine Senate approved the ₱12 billion supplemental calamity fund in November 2026 on third and final reading.",
+    "relevant_for_claims": [
+      "ho-supported-taglish-multi"
+    ]
+  },
+  {
+    "id": "art-dswd-makati-factcheck",
+    "url": "https://verafiles.org/synthetic/no-10k-dswd-makati-aid-2026",
+    "title": "FACT CHECK: No ₱10,000 DSWD student cash aid in Makati on Nov 20",
+    "publisher": "verafiles.org",
+    "published_date": "2026-11-19",
+    "tier": "fact_checker",
+    "snippet": "VERA Files debunked claims that DSWD is giving ₱10,000 student cash aid in Makati on November 20, 2026; DSWD denied the payout schedule as fake.",
+    "full_text": "VERA Files debunked claims that DSWD is giving ₱10,000 student cash aid in Makati on November 20, 2026; DSWD denied the payout schedule as fake.",
+    "relevant_for_claims": [
+      "ho-contradicted-factcheck-en"
+    ]
+  },
+  {
+    "id": "art-dswd-pasig-factcheck",
+    "url": "https://tsek.ph/synthetic/pasig-5k-dswd-hoax-2026",
+    "title": "Tsek.ph: Peke ang ₱5,000 DSWD ayuda sa Pasig sa Nov 22",
+    "publisher": "tsek.ph",
+    "published_date": "2026-11-21",
+    "tier": "fact_checker",
+    "snippet": "Walang katotohanan ang post tungkol sa ₱5,000 ayuda ng DSWD sa Pasig sa Nov 22, 2026; itinanggi ito ng ahensya.",
+    "full_text": "Walang katotohanan ang post tungkol sa ₱5,000 ayuda ng DSWD sa Pasig sa Nov 22, 2026; itinanggi ito ng ahensya.",
+    "relevant_for_claims": [
+      "ho-contradicted-factcheck-taglish"
+    ]
+  },
+  {
+    "id": "art-cebu-free-ride-2023",
+    "url": "https://pna.gov.ph/synthetic/cebu-libreng-sakay-nov-2023",
+    "title": "Libreng sakay program operates in Cebu City in November 2023",
+    "publisher": "pna.gov.ph",
+    "published_date": "2023-11-08",
+    "tier": "official_lgu",
+    "snippet": "Nakatakda ang libreng sakay sa Cebu City sa buong buwan ng Nobyembre 2023 sa ilalim ng service contracting program.",
+    "full_text": "Nakatakda ang libreng sakay sa Cebu City sa buong buwan ng Nobyembre 2023 sa ilalim ng service contracting program.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-davao-flood-2026",
+    "url": "https://rappler.com/synthetic/davao-flood-control-2026",
+    "title": "DPWH completes ₱4 billion flood control project in Davao City",
+    "publisher": "rappler.com",
+    "published_date": "2026-10-15",
+    "tier": "national_news",
+    "snippet": "DPWH inaugurated a ₱4 billion river dike flood control project in Davao City on October 15, 2026.",
+    "full_text": "DPWH inaugurated a ₱4 billion river dike flood control project in Davao City on October 15, 2026.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-syndicated-pna-tarlac",
+    "url": "https://pna.gov.ph/synthetic/tarlac-solar-plant-oct-2026",
+    "title": "DOE inaugurates 50MW solar facility in Tarlac on Oct 12, 2026",
+    "publisher": "pna.gov.ph",
+    "published_date": "2026-10-12",
+    "tier": "official_lgu",
+    "snippet": "The Department of Energy inaugurated a 50MW solar power facility in Tarlac City on October 12, 2026.",
+    "full_text": "The Department of Energy inaugurated a 50MW solar power facility in Tarlac City on October 12, 2026.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-syndicated-philstar-tarlac",
+    "url": "https://philstar.com/synthetic/tarlac-solar-plant-oct-2026-pna",
+    "title": "DOE inaugurates 50MW solar facility in Tarlac on Oct 12, 2026",
+    "publisher": "philstar.com",
+    "published_date": "2026-10-12",
+    "tier": "national_news",
+    "snippet": "MANILA (PNA) — The Department of Energy inaugurated a 50MW solar power facility in Tarlac City on October 12, 2026.",
+    "full_text": "MANILA (PNA) — The Department of Energy inaugurated a 50MW solar power facility in Tarlac City on October 12, 2026.",
+    "relevant_for_claims": []
+  },
+  {
+    "id": "art-naga-extract-needed",
+    "url": "https://pna.gov.ph/synthetic/naga-bridge-repair-nov-12-2026",
+    "title": "DPWH announces ₱2 billion infrastructure repair",
+    "publisher": "pna.gov.ph",
+    "published_date": "2026-11-12",
+    "tier": "state_media",
+    "snippet": "The Department of Public Works and Highways began a ₱2 billion bridge rehabilitation project to ease regional traffic.",
+    "full_text": "The Department of Public Works and Highways began a ₱2 billion bridge rehabilitation project in Naga City, Camarines Sur on November 12, 2026 to ease regional traffic.",
+    "relevant_for_claims": [
+      "tune-extract-needed"
+    ]
+  },
+  {
+    "id": "art-naga-extract-needed-2",
+    "url": "https://inquirer.net/synthetic/naga-bridge-repair-nov-12-2026",
+    "title": "DPWH starts ₱2 billion bridge repair in Naga City, Camarines Sur",
+    "publisher": "inquirer.net",
+    "published_date": "2026-11-13",
+    "tier": "national_news",
+    "snippet": "DPWH began a ₱2 billion bridge rehabilitation project in Naga City, Camarines Sur on November 12, 2026 to address commuter delays.",
+    "full_text": "DPWH began a ₱2 billion bridge rehabilitation project in Naga City, Camarines Sur on November 12, 2026 to address commuter delays.",
+    "relevant_for_claims": [
+      "tune-extract-needed"
+    ]
+  },
+  {
+    "id": "art-batangas-single-news",
+    "url": "https://gmanetwork.com/synthetic/batangas-bus-fare-nov-2026",
+    "title": "Provincial bus operators propose fare hike in Batangas",
+    "publisher": "gmanetwork.com",
+    "published_date": "2026-11-10",
+    "tier": "national_news",
+    "snippet": "Bus operators in Batangas proposed a ₱5 fare hike on November 10, 2026, awaiting LTFRB review.",
+    "full_text": "Bus operators in Batangas proposed a ₱5 fare hike on November 10, 2026, awaiting LTFRB review.",
+    "relevant_for_claims": [
+      "tune-single-non-official"
+    ]
+  },
+  {
+    "id": "art-malolos-bag-2026",
+    "url": "https://inquirer.net/synthetic/malolos-school-kits-nov-2026",
+    "title": "DepEd distributes free school bags in Malolos on Nov 8, 2026",
+    "publisher": "inquirer.net",
+    "published_date": "2026-11-08",
+    "tier": "national_news",
+    "snippet": "DepEd distributed free school kits in Malolos, Bulacan on November 8, 2026 for elementary learners.",
+    "full_text": "DepEd distributed free school kits in Malolos, Bulacan on November 8, 2026 for elementary learners.",
+    "relevant_for_claims": [
+      "tune-supported-malolos"
+    ]
+  },
+  {
+    "id": "art-malolos-2",
+    "url": "https://rappler.com/synthetic/malolos-school-kits-nov-2026",
+    "title": "Malolos elementary pupils receive DepEd school bags on Nov 8",
+    "publisher": "rappler.com",
+    "published_date": "2026-11-09",
+    "tier": "national_news",
+    "snippet": "Public school students in Malolos received free school kits from DepEd on November 8, 2026.",
+    "full_text": "Public school students in Malolos received free school kits from DepEd on November 8, 2026.",
+    "relevant_for_claims": [
+      "tune-supported-malolos"
+    ]
+  },
+  {
+    "id": "art-dole-minimum-wage-factcheck",
+    "url": "https://verafiles.org/synthetic/no-1000-minimum-wage-ncr-2026",
+    "title": "FACT CHECK: NCR minimum wage was NOT raised to ₱1,000 in Nov 2026",
+    "publisher": "verafiles.org",
+    "published_date": "2026-11-15",
+    "tier": "fact_checker",
+    "snippet": "VERA Files rated false the viral claim that DOLE approved a ₱1,000 daily minimum wage in Metro Manila on November 14, 2026.",
+    "full_text": "VERA Files rated false the viral claim that DOLE approved a ₱1,000 daily minimum wage in Metro Manila on November 14, 2026.",
+    "relevant_for_claims": [
+      "tune-contradicted-wage"
+    ]
+  },
+  {
+    "id": "art-qc-dswd-nobyembre",
+    "url": "https://pna.gov.ph/synthetic/qc-dswd-relief-nov-18-2026",
+    "title": "DSWD namahagi ng food packs sa Quezon City noong Nobyembre 18, 2026",
+    "publisher": "pna.gov.ph",
+    "published_date": "2026-11-18",
+    "tier": "state_media",
+    "snippet": "Namahagi ng family food packs ang DSWD sa Quezon City noong Nobyembre 18, 2026 para sa mga apektadong residente.",
+    "full_text": "Namahagi ng family food packs ang DSWD sa Quezon City noong Nobyembre 18, 2026 para sa mga apektadong residente.",
+    "relevant_for_claims": [
+      "tune-tagalog-month-anchor"
+    ]
+  },
+  {
+    "id": "art-duterte-factcheck",
+    "url": "https://tsek.ph/synthetic/duterte-hoax-factcheck-2026",
+    "title": "FACT CHECK: False posts claiming Duterte died in Davao are fabricated",
+    "publisher": "tsek.ph",
+    "published_date": "2026-11-29",
+    "tier": "fact_checker",
+    "snippet": "Tsek.ph rated false viral posts saying Duterte namatay sa Davao, confirming Vice President Sara Duterte is alive and in Davao on November 29, 2026.",
+    "full_text": "Tsek.ph rated false viral posts saying Duterte namatay sa Davao, confirming Vice President Sara Duterte is alive in Davao on November 29, 2026.",
+    "relevant_for_claims": [
+      "tune-surname-only-factcheck-duterte"
+    ]
+  },
+  {
+    "id": "art-qc-dswd-nobyembre-gma",
+    "url": "https://gmanetwork.com/synthetic/qc-dswd-relief-nov-18-2026",
+    "title": "DSWD naghatid ng food packs sa Quezon City nitong Nobyembre 2026",
+    "publisher": "gmanetwork.com",
+    "published_date": "2026-11-19",
+    "tier": "national_news",
+    "snippet": "Namahagi ng food packs ang DSWD sa Quezon City noong Nobyembre 18, 2026 ayon sa lokal na ulat.",
+    "full_text": "Namahagi ng food packs ang DSWD sa Quezon City noong Nobyembre 18, 2026 ayon sa lokal na ulat.",
+    "relevant_for_claims": [
+      "tune-tagalog-month-anchor"
+    ]
+  },
+  {
+    "id": "art-tallano-gold-2022",
+    "url": "https://verafiles.org/articles/vera-files-fact-check-no-tons-of-tallano-gold-allegedly-owned-by-marcoses-in-bsp-storage",
+    "title": "No tons of Tallano gold allegedly owned by Marcoses in BSP storage",
+    "publisher": "verafiles.org",
+    "published_date": "2022-05-29",
+    "tier": "fact_checker",
+    "snippet": "VERA Files reported that the BSP denied having a record of Tallano gold in its storage. Its fact-check rated false a video alleging that 400,000 tons of gold owned by Ferdinand Marcos Sr. were stored at the BSP.",
+    "full_text": "VERA Files reported that the BSP denied having a record of Tallano gold in its storage. Its fact-check rated false a video alleging that 400,000 tons of gold owned by Ferdinand Marcos Sr. were stored at the BSP.",
+    "relevant_for_claims": [
+      "tune-tallano-gold-exemption",
+      "ho-contradicted-archive"
+    ]
+  },
+  {
+    "id": "art-cebu-10k-fc",
+    "url": "https://verafiles.org/synthetic/cebu-10k-aid-factcheck-2026",
+    "title": "FACT CHECK: False claims on DSWD ₱10,000 educational cash aid in Cebu City",
+    "publisher": "verafiles.org",
+    "published_date": "2026-11-20",
+    "tier": "fact_checker",
+    "snippet": "VERA Files rated false posts claiming DSWD distributed ₱10,000 educational cash aid in Cebu City on November 19, 2026.",
+    "full_text": "VERA Files rated false posts claiming DSWD distributed ₱10,000 educational cash aid in Cebu City on November 19, 2026.",
+    "relevant_for_claims": [
+      "tune-mixed-top-vs-multi-news"
+    ]
+  },
+  {
+    "id": "art-cebu-10k-inq",
+    "url": "https://inquirer.net/synthetic/cebu-10k-aid-2026",
+    "title": "DSWD distributes ₱10,000 educational cash aid in Cebu City",
+    "publisher": "inquirer.net",
+    "published_date": "2026-11-19",
+    "tier": "national_news",
+    "snippet": "DSWD distributed ₱10,000 educational cash aid in Cebu City on November 19, 2026 to qualified college applicants.",
+    "full_text": "DSWD distributed ₱10,000 educational cash aid in Cebu City on November 19, 2026 to qualified college applicants.",
+    "relevant_for_claims": [
+      "tune-mixed-top-vs-multi-news"
+    ]
+  },
+  {
+    "id": "art-cebu-10k-rap",
+    "url": "https://rappler.com/synthetic/cebu-10k-aid-2026",
+    "title": "Cebu City scholars get ₱10,000 DSWD educational cash aid",
+    "publisher": "rappler.com",
+    "published_date": "2026-11-19",
+    "tier": "national_news",
+    "snippet": "Beneficiaries confirmed DSWD distributed ₱10,000 educational cash aid in Cebu City on November 19, 2026.",
+    "full_text": "Beneficiaries confirmed DSWD distributed ₱10,000 educational cash aid in Cebu City on November 19, 2026.",
+    "relevant_for_claims": [
+      "tune-mixed-top-vs-multi-news"
+    ]
+  },
+  {
+    "id": "art-davao-polio-doh",
+    "url": "https://doh.gov.ph/synthetic/davao-polio-suspended-2026",
+    "title": "DOH advisory: Davao City polio vaccination suspended on Nov 21",
+    "publisher": "doh.gov.ph",
+    "published_date": "2026-11-21",
+    "tier": "official_lgu",
+    "snippet": "DOH suspended polio vaccination in Davao City on November 21, 2026 pending cold-chain inspection.",
+    "full_text": "DOH suspended polio vaccination in Davao City on November 21, 2026 pending cold-chain inspection.",
+    "relevant_for_claims": [
+      "tune-mixed-peer-top-tier"
+    ]
+  },
+  {
+    "id": "art-davao-polio-fc",
+    "url": "https://verafiles.org/synthetic/davao-polio-not-suspended-2026",
+    "title": "FACT CHECK: Davao City polio immunization was not suspended",
+    "publisher": "verafiles.org",
+    "published_date": "2026-11-22",
+    "tier": "fact_checker",
+    "snippet": "VERA Files debunked and rated false notices saying DOH suspended polio vaccination in Davao City on November 21, 2026.",
+    "full_text": "VERA Files debunked and rated false notices saying DOH suspended polio vaccination in Davao City on November 21, 2026.",
+    "relevant_for_claims": [
+      "tune-mixed-peer-top-tier"
+    ]
+  },
+  {
+    "id": "art-gov-lim-pna",
+    "url": "https://pna.gov.ph/synthetic/gov-lim-laguna-resigned-2026",
+    "title": "Governor Lim resigns in Laguna",
+    "publisher": "pna.gov.ph",
+    "published_date": "2026-11-28",
+    "tier": "state_media",
+    "snippet": "Governor Lim resigned in Laguna on November 28, 2026, state news agency reported.",
+    "full_text": "Governor Lim resigns in Laguna. Governor Lim resigned in Laguna on November 28, 2026, state news agency reported.",
+    "relevant_for_claims": [
+      "tune-state-media-highstakes"
+    ]
+  },
+  {
+    "id": "art-gov-lim-pia",
+    "url": "https://pia.gov.ph/synthetic/gov-lim-laguna-resigned-2026",
+    "title": "Laguna Governor Lim steps down Nov 28",
+    "publisher": "pia.gov.ph",
+    "published_date": "2026-11-28",
+    "tier": "state_media",
+    "snippet": "PIA confirmed Governor Lim resigned in Laguna on November 28, 2026.",
+    "full_text": "PIA confirmed Governor Lim resigned in Laguna on November 28, 2026.",
+    "relevant_for_claims": [
+      "tune-state-media-highstakes"
+    ]
+  }
+]

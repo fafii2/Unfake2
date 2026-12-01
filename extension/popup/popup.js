@@ -26,6 +26,12 @@ async function checkBackendStatus() {
     const response = await fetch(`${API_BASE}/api/v1/health`, {signal: AbortSignal.timeout(3000)});
     if (!response.ok) throw new Error('Backend returned an error');
     const data = await response.json();
+    const extensionVersion = chrome.runtime.getManifest().version;
+    const backendVersion = data.build?.version || data.version;
+    if (backendVersion !== extensionVersion) {
+      setStatus(`Backend is v${backendVersion || 'unknown'} but the extension is v${extensionVersion} · close the old UnFake window and run Start-UnFake.cmd`, 'offline');
+      return;
+    }
     if (data.live_check && Date.now() / 1000 - data.live_check.checked_at < 300) {
       showLiveStatus(data.live_check);
     } else if (data.live_search_configured && data.evaluation_configured) {
